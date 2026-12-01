@@ -222,7 +222,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "lithium-salt-fuel-seperation2",
-    category = "fluid-separator",
+    categories = {"fluid-separator"},
     enabled = false,
     energy_required = 20,
     ingredients = {
@@ -247,7 +247,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "lithium-salt-fuel-seperation3",
-    category = "fluid-separator",
+    categories = {"fluid-separator"},
     enabled = false,
     energy_required = 20,
     ingredients = {
@@ -272,7 +272,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "lithium-salt-fuel-seperation4",
-    category = "fluid-separator",
+    categories = {"fluid-separator"},
     enabled = false,
     energy_required = 20,
     ingredients = {

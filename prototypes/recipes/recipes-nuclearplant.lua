@@ -17,7 +17,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "nuclear-molten-salt-02",
-    category = "nuclear-fission-2",
+    categories = {"nuclear-fission-2"},
     enabled = false,
     energy_required = 20,
     ingredients = {
@@ -38,7 +38,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "nuclear-molten-salt-03",
-    category = "nuclear-fission-3",
+    categories = {"nuclear-fission-3"},
     enabled = false,
     energy_required = 20,
     ingredients = {
@@ -59,7 +59,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "nuclear-molten-salt-04",
-    category = "nuclear-fission-4",
+    categories = {"nuclear-fission-4"},
     enabled = false,
     energy_required = 20,
     ingredients = {
@@ -96,7 +96,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "mox-molten-salt-02",
-    category = "nuclear-mox-fission-2",
+    categories = {"nuclear-mox-fission-2"},
     enabled = false,
     energy_required = 20,
     ingredients = {
@@ -117,7 +117,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "mox-molten-salt-03",
-    category = "nuclear-mox-fission-3",
+    categories = {"nuclear-mox-fission-3"},
     enabled = false,
     energy_required = 20,
     ingredients = {
@@ -138,7 +138,7 @@ RECIPE {
 RECIPE {
     type = "recipe",
     name = "mox-molten-salt-04",
-    category = "nuclear-mox-fission-4",
+    categories = {"nuclear-mox-fission-4"},
     enabled = false,
     energy_required = 20,
     ingredients = {

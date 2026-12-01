@@ -12,7 +12,7 @@ for i = 1, 4 do
                 icon_size = 64,
             }
         },
-        category = "powerplant-mk0" .. i,
+        categories = {"powerplant-mk0" .. i},
         enabled = false,
         energy_required = 20,
         ingredients = {
@@ -40,7 +40,7 @@ for i = 1, 4 do
                 icon_size = 64,
             }
         },
-        category = "powerplant-mk0" .. i,
+        categories = {"powerplant-mk0" .. i},
         enabled = false,
         energy_required = 20,
         ingredients = {
