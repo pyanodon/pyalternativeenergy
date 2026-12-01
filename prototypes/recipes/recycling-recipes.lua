@@ -414,8 +414,8 @@ RECIPE {
         {type = "fluid", name = "steam",      amount = 50, minimum_temperature = 250},
     },
     results = {
-        {type = "fluid", name = "carbolic-oil",    amount = 100},
-        {type = "fluid", name = "naphthalene-oil", amount = 50},
+        {type = "fluid", name = "carbolic-oil",    amount = 100, fluidbox_index = 3},
+        {type = "fluid", name = "naphthalene-oil", amount = 50, fluidbox_index = 4},
     },
     allow_productivity = true,
     main_product = "carbolic-oil",
@@ -796,8 +796,8 @@ RECIPE {
     enabled = false,
     energy_required = 6,
     ingredients = {
-        {type = "fluid", name = "polybutadiene", amount = 20},
         {type = "fluid", name = "oleochemicals", amount = 350},
+        {type = "fluid", name = "polybutadiene", amount = 20},
         {type = "item",  name = "carbon-black",  amount = 10},
         {type = "item",  name = "latex",         amount = 1},
         {type = "item",  name = "sulfur",        amount = 2},
