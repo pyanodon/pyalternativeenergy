@@ -272,8 +272,7 @@ for i = 1, 4 do
     }
 
     if not mods["pystellarexpedition"] then
-        local legacy_entity = table.deepcopy(entity)
-        legacy_entity.name = "antimonium-drill-mk0" .. i
+        local legacy_entity = entity:copy("antimonium-drill-mk0" .. i)
         legacy_entity.energy_source = old_energy_source()
         legacy_entity.energy_usage = (500 * i) .. "kW"
         legacy_entity.localised_name = {"", {"entity-name.antimony-drill-mk0" .. i}, " (Legacy)"}
@@ -283,6 +282,6 @@ for i = 1, 4 do
         legacy_entity.resource_searching_radius = 4.49
         legacy_entity.effect_receiver = nil
         legacy_entity.localised_description = {"entity-description.antimony-drill-mk0" .. i}
-        data:extend {legacy_entity--[[@as data.EntityPrototype]]}
+        entity:extend()
     end
 end
