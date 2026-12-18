@@ -2,7 +2,7 @@
 Version: 3.2.13
 Date: ???
   Changes:
-    - Revised and fixed inaccuracies in MHD and Wind codex pages (thanks, XayadSC!)
+    - Revised and fixed inaccuracies in MHD, Wind, and Microwave codex pages (thanks, XayadSC!)
 ---------------------------------------------------------------------------------------------------
 Version: 3.2.12
 Date: 2026-11-16
