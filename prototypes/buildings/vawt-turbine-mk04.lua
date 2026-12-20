@@ -212,6 +212,7 @@ data:extend {{
     selection_box = {{-2.5, -2.5}, {2.5, 2.5}},
     selectable_in_game = false,
     hidden = true,
+    hidden_in_factoriopedia = true,
     picture = {
         filename = "__pyalternativeenergygraphics__/graphics/icons/filler.png",
         width = 4,

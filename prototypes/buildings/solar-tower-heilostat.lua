@@ -90,6 +90,7 @@ do
                 impact_category        = panel.impact_category,
                 localised_name         = {"entity-name.solar-tower-panel"},
                 hidden                 = true,
+                hidden_in_factoriopedia = true,
                 factoriopedia_alternative = "solar-tower-panel0"
             }
             i = i + 1
