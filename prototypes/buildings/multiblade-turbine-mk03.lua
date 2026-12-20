@@ -95,6 +95,7 @@ local proto = ENTITY {
 local new_proto = proto:copy()
 new_proto.name = proto.name .. "-blank"
 new_proto.picture = table.deepcopy(proto.picture--[[@cast -?]].layers--[[@cast -?]][1])
+new_proto.factoriopedia_alternative = proto.name
 new_proto:extend()
 
 data:extend {{
@@ -108,6 +109,8 @@ data:extend {{
     collision_mask = {layers = {wind_layer = true}},
     selection_box = {{-4.5, -4.5}, {4.5, 4.5}},
     selectable_in_game = false,
+    hidden = true,
+    hidden_in_factoriopedia = true,
     picture = {
         filename = "__pyalternativeenergygraphics__/graphics/entity/multiblade-turbine-mk03/ground.png",
         width = 288,

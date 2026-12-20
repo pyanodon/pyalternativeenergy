@@ -21,7 +21,7 @@ ITEM {
     icon_size = 64,
     flags = {},
     subgroup = "py-alternativeenergy-buildings-mk04",
-    order = "d",
+    order = "fc",
     place_result = "hawt-turbine-mk04",
     stack_size = 10
 }
@@ -110,6 +110,8 @@ data:extend {{
     collision_mask = {layers = {wind_layer = true}},
     selection_box = {{-4.5, -4.5}, {4.5, 4.5}},
     selectable_in_game = false,
+    hidden = true,
+    hidden_in_factoriopedia = true,
     picture = {
         filename = "__pyalternativeenergygraphics__/graphics/icons/filler.png",
         width = 4,
