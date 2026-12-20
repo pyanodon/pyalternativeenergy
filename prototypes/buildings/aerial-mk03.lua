@@ -44,6 +44,7 @@ data:extend
     {
         ai_settings = {do_separation = false, path_resolution_modifier = -5},
         type = "unit",
+        tall = true,
         additional_pastable_entities = {"aerial-blimp-mk01", "aerial-blimp-mk02", "aerial-blimp-mk03", "aerial-blimp-mk04"},
         name = "aerial-blimp-mk03",
         selection_priority = 49,
@@ -77,6 +78,7 @@ data:extend
         vision_distance = 0,
         movement_speed = 0.06,
         distance_per_frame = 0.18,
+        has_belt_immunity = true,
         absorptions_to_join_attack = {pollution = 0},
         distraction_cooldown = 0,
         dying_explosion = "blood-explosion-small",

@@ -38,6 +38,7 @@ RECIPE("tholin-atm-mk02"):add_ingredient {type = "item", name = "self-assembly-m
 RECIPE("tholin-plant-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 10}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
 RECIPE("upgrader-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 10}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
 RECIPE("guar-gum-plantation-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 10}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
+RECIPE("oil-boiler-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 5}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
 
 RECIPE("natural-gas-derrick-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 4}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
 RECIPE("oil-derrick-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 5}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
@@ -54,6 +55,7 @@ RECIPE("tholin-atm-mk03"):add_ingredient {type = "item", name = "ns-material", a
 RECIPE("tholin-plant-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 10}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
 RECIPE("upgrader-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 10}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
 RECIPE("guar-gum-plantation-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 8}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
+RECIPE("oil-boiler-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 5}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}:add_ingredient {type="item", name = "acrylic", amount = 15}
 
 
 RECIPE("natural-gas-derrick-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 4}:add_ingredient {type = "item", name = "sc-engine", amount = 1}:add_ingredient {type = "item", name = "mechanical-parts-04", amount = 1}
@@ -72,18 +74,26 @@ RECIPE("tholin-plant-mk04"):add_ingredient {type = "item", name = "metastable-qu
 RECIPE("upgrader-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 10}:add_ingredient {type = "item", name = "sc-engine", amount = 3}:add_ingredient {type = "item", name = "mechanical-parts-04", amount = 1}
 RECIPE("fracking-rig"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 30}:add_ingredient {type = "item", name = "sc-engine", amount = 6}:add_ingredient {type = "item", name = "mechanical-parts-04", amount = 5}
 RECIPE("guar-gum-plantation-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 10}:add_ingredient {type = "item", name = "sc-engine", amount = 3}:add_ingredient {type = "item", name = "mechanical-parts-04", amount = 1}
+RECIPE("oil-boiler-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 5}:add_ingredient {type = "item", name = "sc-engine", amount = 5}:add_ingredient {type = "item", name = "mechanical-parts-04", amount = 2}:add_ingredient {type = "item", name = "nxzngd", amount = 10}
 
+--ITEMS--
+
+RECIPE("crude-to-fuel-oil"):hide()
+RECIPE("scrude-to-fuel-oil"):hide()
+RECIPE("scrude-to-hydrogen"):hide()
+FLUID("processed-light-oil"):hide()
+FLUID("hot-reaction-gas"):hide()
 --RECIPES --
 
 RECIPE("tholin-capsule"):add_ingredient {type = "item", name = "cf", amount = 30}
 RECIPE("small-parts-03"):replace_ingredient("rubber", {type = "item", name = "cf", amount = 1})
 
 RECIPE("reheat-coke-gas"):replace_ingredient("combustion-mixture1", {type = "fluid", name = "hot-molten-salt", amount = 50, minimum_temperature = 950})
-table.insert(RECIPE("reheat-coke-gas").results, {type = "fluid", name = "molten-salt", amount = 50})
+table.insert(data.raw.recipe["reheat-coke-gas"].results--[[@cast -?]], {type = "fluid", name = "molten-salt", amount = 50})
 
-RECIPE("reheat-outlet-gas-1"):remove_unlock("hot-air-mk03"):set_fields {hidden = true}
+RECIPE("reheat-outlet-gas-1"):remove_unlock("hot-air-mk03"):hide()
 RECIPE("reheat-outlet-gas-2"):replace_ingredient("combustion-mixture1", {type = "fluid", name = "hot-molten-salt", amount = 50, minimum_temperature = 1950})
-table.insert(RECIPE("reheat-outlet-gas-2").results, {type = "fluid", name = "molten-salt", amount = 50})
+table.insert(data.raw.recipe["reheat-outlet-gas-2"].results--[[@cast -?]], {type = "fluid", name = "molten-salt", amount = 50})
 
 RECIPE("fast-inserter-2"):replace_ingredient("electronic-circuit", {type = "item", name = "controler-mk01", amount = 2}):add_ingredient {type = "item", name = "electronics-mk01", amount = 2}:add_ingredient {type = "item", name = "gearbox-mk01", amount = 1}:replace_ingredient("steel-plate", "nbfe-alloy")
 RECIPE("long-handed-inserter-2"):replace_ingredient("duralumin", "fenxsb-alloy"):add_ingredient {type = "item", name = "nichrome", amount = 2}

@@ -84,6 +84,7 @@ RECIPE("copper-mine"):add_ingredient {type = "item", name = "mechanical-parts-02
 RECIPE("iron-mine"):add_ingredient {type = "item", name = "mechanical-parts-02", amount = 10}
 RECIPE("lead-mine"):add_ingredient {type = "item", name = "mechanical-parts-02", amount = 10}
 RECIPE("nexelit-mine"):add_ingredient {type = "item", name = "mechanical-parts-02", amount = 10}
+ITEM("nexelit-mine"):hide()
 RECIPE("nickel-mine"):add_ingredient {type = "item", name = "mechanical-parts-02", amount = 10}
 RECIPE("phosphate-mine-02"):add_ingredient {type = "item", name = "mechanical-parts-02", amount = 10}
 RECIPE("quartz-mine"):add_ingredient {type = "item", name = "mechanical-parts-02", amount = 10}
@@ -106,14 +107,28 @@ RECIPE("gravel-saline-water"):remove_unlock("electrolysis"):add_unlock("crusher"
 RECIPE("p2s5"):remove_unlock("additives"):add_unlock("intermetallics-mk02")
 RECIPE("p2s5-2"):remove_unlock("additives"):add_unlock("intermetallics-mk02")
 
+--Removing unused items
+ITEM("grade-4-iron"):hide()
+ITEM("grade-4-lead"):hide()
+
+--Removing unused isotopes
+ITEM("u-239"):hide()
+ITEM("u-240"):hide()
+ITEM("th-233"):hide()
+ITEM("thorium-232"):hide()
+
 --removing old nuclear reactor fuel cells as they wont do anything now.
 RECIPE("uranium-fuel-cell"):remove_unlock("uranium-mk01"):add_unlock("uranium-processing")
-RECIPE("uranium-fuel-cell-mk02"):remove_unlock("uranium-mk01")
+RECIPE("uranium-fuel-cell-mk02"):remove_unlock("uranium-mk01"):hide()
 RECIPE("uranium-fuel-cell-mk03"):remove_unlock("uranium-mk02")
 RECIPE("uranium-fuel-cell-mk04"):remove_unlock("uranium-mk03")
-RECIPE("uranium-fuel-cell-mk05"):remove_unlock("uranium-mk04")
-RECIPE("nuclear-fuel-reprocessing-mk04"):remove_unlock("uranium-mk03")
-RECIPE("nuclear-fuel-reprocessing-mk05"):remove_unlock("uranium-mk04")
+RECIPE("uranium-fuel-cell-mk05"):remove_unlock("uranium-mk04"):hide()
+ITEM("uranium-fuel-cell-mk02"):hide()
+ITEM("used-up-uranium-fuel-cell-mk02"):hide()
+ITEM("uranium-fuel-cell-mk05"):hide()
+ITEM("used-up-uranium-fuel-cell-mk05"):hide()
+RECIPE("nuclear-fuel-reprocessing-mk04"):remove_unlock("uranium-mk03"):hide()
+RECIPE("nuclear-fuel-reprocessing-mk05"):remove_unlock("uranium-mk04"):hide()
 
 --tweaked by pyal from fuel production to uranium techs. now removing completely
 RECIPE("fuelrod-mk01-1"):remove_unlock("uranium-mk01")
@@ -121,8 +136,9 @@ RECIPE("fuelrod-mk02"):remove_unlock("uranium-mk01")
 RECIPE("fuelrod-mk03"):remove_unlock("uranium-mk02")
 RECIPE("fuelrod-mk04"):remove_unlock("uranium-mk03")
 RECIPE("fuelrod-mk05"):remove_unlock("uranium-mk04")
-RECIPE("nuclear-fuel-reprocessing-mk02"):remove_unlock("nuclear-fuel-reprocessing")
-RECIPE("nuclear-fuel-reprocessing-mk03"):remove_unlock("nuclear-fuel-reprocessing")
+RECIPE("nuclear-fuel-reprocessing-mk02"):remove_unlock("nuclear-fuel-reprocessing"):hide()
+RECIPE("nuclear-fuel-reprocessing-mk03"):remove_unlock("nuclear-fuel-reprocessing"):hide()
+RECIPE("nuclear-fuel-reprocessing"):hide()
 --TODO:update recipes using the different rods to use different nuclear waste products. aka pu, am, cm
 
 RECIPE("fuelrod-mk01-1"):add_ingredient {type = "item", name = "pu-239", amount = 1}:replace_ingredient("coke", "graphite"):add_unlock("uranium-processing"):set_fields {categories = {"crafting"}}
@@ -237,13 +253,13 @@ RECIPE {
     }
 }:add_unlock("nuclear-power-mk02")
 
-table.insert(data.raw.locomotive.locomotive.energy_source.fuel_categories, "nuke")
-table.insert(data.raw.locomotive["mk02-locomotive"].energy_source.fuel_categories, "nuke")
-table.insert(data.raw["assembling-machine"]["assembling-machine-3"].energy_source.fuel_categories, "nuke")
-table.insert(data.raw["assembling-machine"]["atomizer-mk03"].energy_source.fuel_categories, "nuke")
-table.insert(data.raw["assembling-machine"]["atomizer-mk04"].energy_source.fuel_categories, "nuke")
-table.insert(data.raw["assembling-machine"]["sinter-unit"].energy_source.fuel_categories, "nuke")
-table.insert(data.raw["furnace"]["py-burner"].energy_source.fuel_categories, "nuke")
+table.insert(data.raw.locomotive.locomotive.energy_source.fuel_categories--[[@cast -?]], "nuke")
+table.insert(data.raw.locomotive["mk02-locomotive"].energy_source.fuel_categories--[[@cast -?]], "nuke")
+table.insert(data.raw["assembling-machine"]["assembling-machine-3"].energy_source.fuel_categories--[[@cast -?]], "nuke")
+table.insert(data.raw["assembling-machine"]["atomizer-mk03"].energy_source.fuel_categories--[[@cast -?]], "nuke")
+table.insert(data.raw["assembling-machine"]["atomizer-mk04"].energy_source.fuel_categories--[[@cast -?]], "nuke")
+table.insert(data.raw["assembling-machine"]["sinter-unit"].energy_source.fuel_categories--[[@cast -?]], "nuke")
+table.insert(data.raw["furnace"]["py-burner"].energy_source.fuel_categories--[[@cast -?]], "nuke")
 
 --move uranium ore processing recipes
 RECIPE("grade-1-u"):remove_unlock("uranium-mk01"):add_unlock("uranium-processing")
@@ -326,7 +342,7 @@ RECIPE {
     order = "q-2"
 }:remove_unlock("uranium-mk02"):add_unlock("uranium-processing")
 
-RECIPE("u235-pulp-01"):remove_unlock("uranium-mk01")
+RECIPE("u235-pulp-01"):remove_unlock("uranium-mk01"):hide()
 RECIPE("heavy-fermion"):remove_ingredient("40-u-powder")
 
 RECIPE("space-science-pack"):replace_ingredient("yellow-cake", "pu-238")
@@ -576,11 +592,12 @@ data.raw["assembling-machine"]["wet-scrubber-mk02"].energy_usage = "2MW"
 data.raw["assembling-machine"]["wet-scrubber-mk03"].energy_usage = "3MW"
 data.raw["assembling-machine"]["wet-scrubber-mk04"].energy_usage = "4MW"
 
-if data.raw.resource["uranium-ore"] then
+if data.raw.resource["uranium-ore"]and data.raw.resource["uranium-ore"].minable then
     data.raw.resource["uranium-ore"].minable.required_fluid = nil
     data.raw.resource["uranium-ore"].minable.fluid_amount = nil
     data.raw.resource["uranium-ore"].minable.mining_time = 1
 end
+if data.raw.resource["uranium-rock"].minable == nil then error() end
 data.raw.resource["uranium-rock"].minable.required_fluid = nil
 data.raw.resource["uranium-rock"].minable.fluid_amount = nil
 data.raw.resource["uranium-rock"].minable.mining_time = 1
@@ -600,7 +617,7 @@ data.raw["item"]["uranium-mine"].icon = "__pyalternativeenergygraphics__/graphic
 data.raw["item"]["uranium-mine"].icon_size = 64
 RECIPE("uranium-mine"):remove_unlock("big-mines"):add_unlock("nuclear-power-mk02")
 RECIPE("uranium-mine"):remove_ingredient("electric-mining-drill"):add_ingredient {type = "item", name = "uranium-mining-drill", amount = 1}
-for _, layer in pairs(data.raw["mining-drill"]["uranium-mine"].graphics_set.animation.layers) do
+for _, layer in pairs(data.raw["mining-drill"]["uranium-mine"].graphics_set--[[@cast -?]].animation--[[@cast -?]].layers--[[@as data.Animation[] ]]) do
     layer.animation_speed = 0.3
 end
 data.raw["mining-drill"]["uranium-mine"].input_fluid_box = nil

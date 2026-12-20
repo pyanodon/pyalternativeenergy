@@ -1,3 +1,13 @@
+---@namespace PyAlternativeenergy
+---@type PyAlternativeenergyStorage
+storage = storage --[[@as PyAlternativeenergyStorage]]
+
+---@class (partial) PyAlternativeenergyStorage
+---@field _last_cancel_creation_message number
+---@field _last_failed_airspace string
+---@field windmill table
+---@field last_windmill int?
+
 Wind = {}
 Wind.events = {}
 
@@ -33,6 +43,7 @@ local function seconds(n)
     return 60 * n
 end
 
+---@param event EventData.on_built_entity|EventData.on_robot_built_entity|EventData.on_space_platform_built_entity|EventData.script_raised_built|EventData.script_raised_revive
 Wind.events.on_built = function(event)
     local entity = event.entity
     local turbine_type = entity.valid and managed_turbines[entity.name]
@@ -86,7 +97,7 @@ Wind.events.on_built = function(event)
                 create_at_cursor = not not player_index
             }
             if player_index then
-                game.get_player(player_index).create_local_flying_text(cant_build_message)
+                game.get_player(player_index)--[[@cast -?]].create_local_flying_text(cant_build_message)
             else
                 for _, player in pairs(game.connected_players) do
                     player.create_local_flying_text(cant_build_message)
@@ -182,6 +193,7 @@ Wind.events.on_script_trigger_effect = function(event)
     end
 end
 
+---@param event EventData.on_player_mined_entity|EventData.on_robot_mined_entity|EventData.on_space_platform_mined_entity|EventData.script_raised_destroy|EventData.on_entity_died
 Wind.events.on_destroyed = function(event)
     local entity = event.entity
     if not managed_turbines[entity.name] then return end
@@ -196,9 +208,9 @@ py.on_event(py.events.on_init(), function(event)
     for _, planet in pairs(game.planets) do
         -- reset properties
         if planet.surface then
-            planet.surface.set_property("py-wind-speed-variance", planet.prototype.surface_properties["py-wind-speed-variance"] or planet.surface.get_property("py-wind-speed-variance"))
-            planet.surface.set_property("py-wind-speed-min", planet.prototype.surface_properties["py-wind-speed-min"] or planet.surface.get_property("py-wind-speed-min"))
-            planet.surface.set_property("py-wind-speed-max", planet.prototype.surface_properties["py-wind-speed-max"] or planet.surface.get_property("py-wind-speed-max"))
+            planet.surface.set_property("py-wind-speed-variance", planet.prototype.surface_properties--[[@cast -?]]["py-wind-speed-variance"] or planet.surface.get_property("py-wind-speed-variance"))
+            planet.surface.set_property("py-wind-speed-min", planet.prototype.surface_properties--[[@cast -?]]["py-wind-speed-min"] or planet.surface.get_property("py-wind-speed-min"))
+            planet.surface.set_property("py-wind-speed-max", planet.prototype.surface_properties--[[@cast -?]]["py-wind-speed-max"] or planet.surface.get_property("py-wind-speed-max"))
         end
     end
 end)

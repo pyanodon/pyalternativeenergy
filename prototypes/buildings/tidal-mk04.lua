@@ -282,12 +282,12 @@ local tidal = ENTITY {
     }
 }
 
-local solar_panel = table.deepcopy(tidal)
+local solar_panel = tidal:copy()
 solar_panel.hidden = true
 solar_panel.animation = nil
 solar_panel.minable = nil
 solar_panel.fast_replaceable_group = nil
-table.insert(solar_panel.flags, "not-blueprintable")
+table.insert(solar_panel.flags--[[@cast -?]], "not-blueprintable")
 solar_panel.collision_box = {{-5.3, -5.3}, {5.3, 5.3}}
 solar_panel.selection_box = {{-0, -0}, {0, 0}}
 solar_panel.localised_name = solar_panel.localised_name or {"entity-name." .. solar_panel.name}
@@ -311,4 +311,4 @@ solar_panel.production = "50MW"
 solar_panel.performance_at_day = 1
 solar_panel.performance_at_night = 1
 solar_panel.solar_coefficient_property = "py-tide-height"
-data:extend{solar_panel}
+solar_panel:extend()
