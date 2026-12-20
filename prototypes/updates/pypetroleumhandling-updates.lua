@@ -76,6 +76,13 @@ RECIPE("fracking-rig"):add_ingredient {type = "item", name = "metastable-quasicr
 RECIPE("guar-gum-plantation-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 10}:add_ingredient {type = "item", name = "sc-engine", amount = 3}:add_ingredient {type = "item", name = "mechanical-parts-04", amount = 1}
 RECIPE("oil-boiler-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 5}:add_ingredient {type = "item", name = "sc-engine", amount = 5}:add_ingredient {type = "item", name = "mechanical-parts-04", amount = 2}:add_ingredient {type = "item", name = "nxzngd", amount = 10}
 
+--ITEMS--
+
+RECIPE("crude-to-fuel-oil"):hide()
+RECIPE("scrude-to-fuel-oil"):hide()
+RECIPE("scrude-to-hydrogen"):hide()
+FLUID("processed-light-oil"):hide()
+FLUID("hot-reaction-gas"):hide()
 --RECIPES --
 
 RECIPE("tholin-capsule"):add_ingredient {type = "item", name = "cf", amount = 30}
@@ -84,7 +91,7 @@ RECIPE("small-parts-03"):replace_ingredient("rubber", {type = "item", name = "cf
 RECIPE("reheat-coke-gas"):replace_ingredient("combustion-mixture1", {type = "fluid", name = "hot-molten-salt", amount = 50, minimum_temperature = 950})
 table.insert(data.raw.recipe["reheat-coke-gas"].results--[[@cast -?]], {type = "fluid", name = "molten-salt", amount = 50})
 
-RECIPE("reheat-outlet-gas-1"):remove_unlock("hot-air-mk03"):set_fields {hidden = true}
+RECIPE("reheat-outlet-gas-1"):remove_unlock("hot-air-mk03"):hide()
 RECIPE("reheat-outlet-gas-2"):replace_ingredient("combustion-mixture1", {type = "fluid", name = "hot-molten-salt", amount = 50, minimum_temperature = 1950})
 table.insert(data.raw.recipe["reheat-outlet-gas-2"].results--[[@cast -?]], {type = "fluid", name = "molten-salt", amount = 50})
 
