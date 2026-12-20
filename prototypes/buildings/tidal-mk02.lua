@@ -281,7 +281,7 @@ local tidal = ENTITY {
     }
 }
 
-local solar_panel = table.deepcopy(tidal)
+local solar_panel = tidal:copy()
 solar_panel.hidden = true
 solar_panel.animation = nil
 solar_panel.minable = nil
@@ -310,4 +310,4 @@ solar_panel.production = "6MW"
 solar_panel.performance_at_day = 1
 solar_panel.performance_at_night = 1
 solar_panel.solar_coefficient_property = "py-tide-height"
-data:extend{solar_panel--[[@as data.EntityPrototype]]}
+solar_panel:extend()
