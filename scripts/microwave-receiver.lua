@@ -11,7 +11,7 @@ py.assert_type (
 )
 
 py.assert_type (
-    MicrowaveReciever.max_satellites_pre_reciever,
+    MicrowaveReciever.max_satellites_per_reciever,
     {"uint", "gtzero"},
     "ERROR: pY mod data [microwave_reciever] field [max_satellites_pre_reciever] is invalid"
 )
@@ -52,10 +52,10 @@ local function update_gui(gui)
     end
 
     local content_flow = gui.content_frame.content_flow
-    content_flow.progressbar.value = microwave_data.allocated_satellites / MicrowaveReciever.max_satellites_pre_reciever
+    content_flow.progressbar.value = microwave_data.allocated_satellites / MicrowaveReciever.max_satellites_per_reciever
     content_flow.progressbar.caption = {
         "",
-        microwave_data.allocated_satellites .. "/" .. MicrowaveReciever.max_satellites_pre_reciever,
+        microwave_data.allocated_satellites .. "/" .. MicrowaveReciever.max_satellites_per_reciever,
         "    ",
         py.format_energy(microwave_data.allocated_satellites * util.parse_energy(MicrowaveReciever.production_per_satellite), "W")
     }
@@ -123,7 +123,7 @@ local function recalc_satellite_distribution(force)
     for _, microwave_data in pairs(storage.microwave_receivers) do
         if microwave_data.force == force then total_receivers = total_receivers + 1 end
     end
-    local average_satellites = math.min(MicrowaveReciever.max_satellites_pre_reciever, math.ceil(total_launched / total_receivers))
+    local average_satellites = math.min(MicrowaveReciever.max_satellites_per_reciever, math.ceil(total_launched / total_receivers))
 
     for _, microwave_data in pairs(storage.microwave_receivers) do
         if total_launched >= average_satellites then
