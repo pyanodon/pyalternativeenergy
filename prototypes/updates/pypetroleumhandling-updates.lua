@@ -75,11 +75,11 @@ RECIPE("guar-gum-plantation-mk04"):add_ingredient {type = "item", name = "metast
 
 --ITEMS--
 
-RECIPE("crude-to-fuel-oil"):set_fields {hidden = true}
-RECIPE("scrude-to-fuel-oil"):set_fields {hidden = true}
-RECIPE("scrude-to-hydrogen"):set_fields {hidden = true}
-FLUID("processed-light-oil"):set_fields {hidden = true}
-FLUID("hot-reaction-gas"):set_fields {hidden = true}
+RECIPE("crude-to-fuel-oil"):hide()
+RECIPE("scrude-to-fuel-oil"):hide()
+RECIPE("scrude-to-hydrogen"):hide()
+FLUID("processed-light-oil"):hide()
+FLUID("hot-reaction-gas"):hide()
 --RECIPES --
 
 RECIPE("tholin-capsule"):add_ingredient {type = "item", name = "cf", amount = 30}
@@ -88,7 +88,7 @@ RECIPE("small-parts-03"):replace_ingredient("rubber", {type = "item", name = "cf
 RECIPE("reheat-coke-gas"):replace_ingredient("combustion-mixture1", {type = "fluid", name = "hot-molten-salt", amount = 50, minimum_temperature = 950})
 table.insert(data.raw.recipe["reheat-coke-gas"].results--[[@cast -?]], {type = "fluid", name = "molten-salt", amount = 50})
 
-RECIPE("reheat-outlet-gas-1"):remove_unlock("hot-air-mk03"):set_fields {hidden = true}
+RECIPE("reheat-outlet-gas-1"):remove_unlock("hot-air-mk03"):hide()
 RECIPE("reheat-outlet-gas-2"):replace_ingredient("combustion-mixture1", {type = "fluid", name = "hot-molten-salt", amount = 50, minimum_temperature = 1950})
 table.insert(data.raw.recipe["reheat-outlet-gas-2"].results--[[@cast -?]], {type = "fluid", name = "molten-salt", amount = 50})
 

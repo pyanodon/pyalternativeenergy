@@ -360,12 +360,12 @@ TECHNOLOGY("uranium-processing").research_trigger = nil
 TECHNOLOGY("uranium-processing").prerequisites = {}
 TECHNOLOGY("uranium-processing"):add_pack("py-science-pack-2")
 
-TECHNOLOGY("kovarex-enrichment-process"):set_fields {enabled = false, hidden = true}
-RECIPE("kovarex-enrichment-process"):set_fields {enabled = false, hidden = true}
+TECHNOLOGY("kovarex-enrichment-process"):hide().enabled = false
+RECIPE("kovarex-enrichment-process"):hide().enabled = false
 
-TECHNOLOGY("battery"):set_fields {enabled = false, hidden = true}
+TECHNOLOGY("battery"):hide().enabled = false
 
-TECHNOLOGY("solar-energy"):set_fields {enabled = false, hidden = true}
+TECHNOLOGY("solar-energy"):hide().enabled = false
 
 TECHNOLOGY("speed-module-3"):add_pack("military-science-pack")
 TECHNOLOGY("productivity-module-3"):add_pack("military-science-pack")
