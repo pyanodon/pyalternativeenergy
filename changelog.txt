@@ -4,6 +4,7 @@ Date: ???
   Changes:
     - Revised and fixed inaccuracies in MHD, Wind, and Microwave codex pages (thanks, XayadSC!)
     - Fixed certain recipe ingredients were not properly ignored in stats (thanks, Dice-Sensei!)
+    - Fixed that some items/recipes/entities were not properly hidden (thanks, WeNdKa!)
 ---------------------------------------------------------------------------------------------------
 Version: 3.2.12
 Date: 2026-11-16
