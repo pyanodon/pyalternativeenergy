@@ -17,6 +17,10 @@ RECIPE("power-house-mk02"):remove_unlock("machines-mk03"):hide()
 RECIPE("power-house-mk03"):remove_unlock("machines-mk04"):hide()
 RECIPE("power-house-mk04"):remove_unlock("machines-mk05"):hide()
 
+RECIPE("gasturbinemk01"):remove_unlock("energy-1"):hide()
+RECIPE("gasturbinemk02"):remove_unlock("machines-mk03"):hide()
+RECIPE("gasturbinemk03"):remove_unlock("machines-mk04"):hide()
+
 RECIPE("pumpjack"):hide()
 ITEM("pumpjack"):hide()
 
