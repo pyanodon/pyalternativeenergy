@@ -81,10 +81,11 @@ local proto = ENTITY {
 }
 
 -- Make a copy with only the base animation
-local new_proto = table.deepcopy(proto)
+local new_proto = proto:copy()
 new_proto.name = proto.name .. "-blank"
 new_proto.picture = table.deepcopy(proto.picture--[[@cast -?]].layers--[[@cast -?]][1])
-data:extend {new_proto--[[@as data.EntityPrototype]]}
+new_proto.factoriopedia_alternative = proto.name
+new_proto:extend()
 
 data:extend {{
     type = "simple-entity-with-force",
@@ -97,6 +98,8 @@ data:extend {{
     collision_mask = {layers = {wind_layer = true}},
     selection_box = {{-3.5, -3.5}, {3.5, 3.5}},
     selectable_in_game = false,
+    hidden = true,
+    hidden_in_factoriopedia = true,
     picture = util.empty_sprite(),
     created_effect = {
         type = "area",

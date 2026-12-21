@@ -13,6 +13,16 @@ Date: ???
     - Fixed tar refining tops with chitin having different fluid outputs from the normal variation. Resolves https://github.com/pyanodon/pybugreports/issues/1240
     - Nuclear isotope processing recipes will inherit their decay state from ingredients where possible. Resolves https://github.com/pyanodon/pybugreports/issues/1327
 ---------------------------------------------------------------------------------------------------
+Version: 3.2.13
+Date: ???
+  Changes:
+    - Revised and fixed inaccuracies in MHD, Wind, and Microwave codex pages (thanks, XayadSC!)
+    - Fixed certain recipe ingredients were not properly ignored in stats (thanks, Dice-Sensei!)
+    - Fixed that some items/recipes/entities were not properly hidden (thanks, WeNdKa!)
+    - Sorted the alternative energy tab (thanks, Spunk42!)
+    - Hid certain entities for internal mechanics
+    - Updated alternative factoriopedia for some entities
+---------------------------------------------------------------------------------------------------
 Version: 3.2.12
 Date: 2026-11-16
   Changes:

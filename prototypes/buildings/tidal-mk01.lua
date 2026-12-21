@@ -27,7 +27,7 @@ ITEM {
     icon_size = 64,
     flags = {},
     subgroup = "py-alternativeenergy-buildings-mk01",
-    order = "d",
+    order = "fb",
     place_result = "tidal-mk01",
     stack_size = 10
 }
@@ -280,7 +280,7 @@ local tidal = ENTITY {
     }
 }
 
-local solar_panel = table.deepcopy(tidal)
+local solar_panel = tidal:copy()
 solar_panel.hidden = true
 solar_panel.animation = nil
 solar_panel.minable = nil
@@ -309,4 +309,4 @@ solar_panel.production = "800kW"
 solar_panel.performance_at_day = 1
 solar_panel.performance_at_night = 1
 solar_panel.solar_coefficient_property = "py-tide-height"
-data:extend {solar_panel--[[@as data.EntityPrototype]]}
+solar_panel:extend()

@@ -361,6 +361,7 @@ TECHNOLOGY("uranium-processing").prerequisites = {}
 TECHNOLOGY("uranium-processing"):add_pack("py-science-pack-2")
 
 TECHNOLOGY("kovarex-enrichment-process"):hide().enabled = false
+RECIPE("kovarex-enrichment-process"):hide().enabled = false
 
 TECHNOLOGY("battery"):hide().enabled = false
 

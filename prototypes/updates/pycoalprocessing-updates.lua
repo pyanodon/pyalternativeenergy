@@ -21,6 +21,9 @@ RECIPE("gasturbinemk01"):remove_unlock("energy-1"):hide()
 RECIPE("gasturbinemk02"):remove_unlock("machines-mk03"):hide()
 RECIPE("gasturbinemk03"):remove_unlock("machines-mk04"):hide()
 
+RECIPE("pumpjack"):hide()
+ITEM("pumpjack"):hide()
+
 --RECIPE("evaporator"):remove_ingredient('chemical-plant-mk01'):remove_unlock("fluid-processing-machines-2"):add_unlock("nexelit-mk01")
 --RECIPE("quenching-tower"):remove_unlock("machines-mk01"):add_unlock("nexelit-mk01")
 RECIPE("methanol-reactor"):remove_ingredient("gasturbinemk01")
@@ -169,8 +172,6 @@ RECIPE {
     subgroup = "py-drilling",
     order = "c"
 }:add_unlock("excavation-2")
-
-FLUID("muddy-sludge"):subgroup_order("py-alternativeenergy-fluids", "c")
 
 --pycp
 data.raw["assembling-machine"]["solid-separator-mk02"].energy_usage = "3MW"
