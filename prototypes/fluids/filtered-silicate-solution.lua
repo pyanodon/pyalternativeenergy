@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "filtered-silicate-solution",
     categories = {"carbonfilter"},
@@ -14,7 +14,7 @@ RECIPE {
     --main_product = "dodecanoic-acid",
 }:add_unlock("sb-silicate")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "filtered-silicate-solution",
     icon = "__pyalternativeenergygraphics__/graphics/icons/filtered-silicate-solution.png",
@@ -25,5 +25,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alternativeenergy-fluids",
-    order = "ec"
+    order = "ec",
 }

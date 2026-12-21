@@ -1,5 +1,5 @@
 local base_path = "__pyalternativeenergygraphics__/graphics/entity/hawt-turbine-mk02/%s%d.png"
-for index, direction in pairs {
+for index, direction in pairs{
     "south",
     "southwest",
     "west",
@@ -7,9 +7,9 @@ for index, direction in pairs {
     "north",
     "northeast",
     "east",
-    "southeast"
+    "southeast",
 } do
-    data:extend {{
+    data:extend{{
         type = "animation",
         name = "hawt-turbine-mk02-" .. direction,
         layers = {
@@ -20,7 +20,7 @@ for index, direction in pairs {
                 line_length = 6,
                 frame_count = 30,
                 shift = util.by_pixel(0, -64),
-                animation_speed = 0.35
+                animation_speed = 0.35,
             },
             {
                 filename = string.format(base_path, "a", index),
@@ -29,7 +29,7 @@ for index, direction in pairs {
                 line_length = 6,
                 frame_count = 30,
                 shift = util.by_pixel(0, -64),
-                animation_speed = 0.35
+                animation_speed = 0.35,
             },
             {
                 filename = string.format(base_path, "s", index),
@@ -39,7 +39,7 @@ for index, direction in pairs {
                 frame_count = 30,
                 shift = util.by_pixel(16, 0),
                 animation_speed = 0.35,
-                draw_as_shadow = true
+                draw_as_shadow = true,
             },
             {
                 filename = string.format(base_path, "l", index),
@@ -49,8 +49,8 @@ for index, direction in pairs {
                 frame_count = 30,
                 shift = util.by_pixel(0, -64),
                 animation_speed = 0.35,
-                draw_as_glow = true
+                draw_as_glow = true,
             },
-        }
+        },
     }}
 end

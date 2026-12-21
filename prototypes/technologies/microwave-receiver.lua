@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "microwave-receiver",
     icon = "__pyalternativeenergygraphics__/graphics/technology/microwave-receiver.png",
@@ -14,6 +14,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

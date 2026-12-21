@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "purex-raffinate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/raffinate-01.png",
@@ -10,10 +10,10 @@ FLUID {
     max_temperature = 1000,
     --gas_temperature = 15,
     subgroup = "py-nuclear-purex",
-    order = "ea"
+    order = "ea",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "purex-raffinate-2",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/raffinate-02.png",
@@ -25,10 +25,10 @@ FLUID {
     max_temperature = 1000,
     --gas_temperature = 15,
     subgroup = "py-nuclear-purex",
-    order = "eb"
+    order = "eb",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "purex-raffinate-3",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/raffinate-03.png",
@@ -40,5 +40,5 @@ FLUID {
     max_temperature = 1000,
     --gas_temperature = 15,
     subgroup = "py-nuclear-purex",
-    order = "ec"
+    order = "ec",
 }

@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "gd-stripped-solution",
     icon = "__pyalternativeenergygraphics__/graphics/icons/gd-stripped-solution.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-gd",
-    order = "c"
+    order = "c",
 }

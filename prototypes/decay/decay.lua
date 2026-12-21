@@ -3,7 +3,7 @@ if not settings.startup["py-enable-decay"].value then
     return
 end
 
-RECIPE {
+RECIPE{
     name = "floraspollinin-reprocessing",
     type = "recipe",
     categories = {"nursery"},
@@ -20,18 +20,18 @@ RECIPE {
     main_product = "native-flora",
     icons = {
         {
-            icon = "__pyalternativeenergygraphics__/graphics/icons/reprocessing.png"
+            icon = "__pyalternativeenergygraphics__/graphics/icons/reprocessing.png",
         },
         {
             icon = "__pyalternativeenergygraphics__/graphics/icons/mip/floraspollinin-1.png",
-            scale = 0.4
+            scale = 0.4,
         },
     },
     localised_name = {"recipe-name.floraspollinin-reprocessing"},
     localised_description = {"recipe-description.floraspollinin-reprocessing"},
 }:add_unlock("botany-mk01")
 
-ITEM {
+ITEM{
     type = "item",
     name = "floraspollinin",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mip/floraspollinin-1.png",
@@ -47,10 +47,10 @@ ITEM {
         {size = 64, filename = "__pyalternativeenergygraphics__/graphics/icons/mip/floraspollinin-4.png", scale = 1.2},
     },
     fuel_value = "450kJ",
-    fuel_categories = {"biomass"}
+    fuel_categories = {"biomass"},
 }:spoil("biomass", 200 * minute)
 
-RECIPE {
+RECIPE{
     type = "item",
     name = "floraspollinin-compression",
     ingredients = {
@@ -69,7 +69,7 @@ RECIPE {
     allow_productivity = false,
 }:add_unlock("energy-2")
 
-RECIPE {
+RECIPE{
     type = "item",
     name = "biopolymer-reaction",
     ingredients = {
@@ -88,7 +88,7 @@ RECIPE {
     allow_productivity = true,
 }:add_unlock("biopolymer")
 
-RECIPE {
+RECIPE{
     name = "ash",
     type = "recipe",
     categories = {"hpf"},
@@ -104,7 +104,7 @@ RECIPE {
     main_product = "ash",
 }:add_unlock("coal-processing-1")
 
-ITEM {
+ITEM{
     type = "item",
     name = "biocrud",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mip/biocrud-1.png",
@@ -118,10 +118,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-items",
     order = "ga",
-    stack_size = data.raw.item["biomass"].stack_size
+    stack_size = data.raw.item["biomass"].stack_size,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "rich-biocrud",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mip/rich-biocrud-1.png",
@@ -135,10 +135,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-items",
     order = "ga",
-    stack_size = data.raw.item["biomass"].stack_size
+    stack_size = data.raw.item["biomass"].stack_size,
 }:spoil("biocrud", 3 * hour)
 
-RECIPE {
+RECIPE{
     name = "biocrud-reprocessing",
     type = "recipe",
     categories = {"plankton"},
@@ -166,22 +166,22 @@ RECIPE {
     },
     icons = {
         {
-            icon = "__pyalternativeenergygraphics__/graphics/icons/recycling.png"
+            icon = "__pyalternativeenergygraphics__/graphics/icons/recycling.png",
         },
         {
             icon = "__pyalternativeenergygraphics__/graphics/icons/mip/biocrud-1.png",
-            scale = 0.4
+            scale = 0.4,
         },
         {
-            icon = "__pyalternativeenergygraphics__/graphics/icons/recycling-top.png"
-        }
+            icon = "__pyalternativeenergygraphics__/graphics/icons/recycling-top.png",
+        },
     },
     icon_size = 64,
     subgroup = "py-alienlife-items",
     order = "ga",
 }:add_unlock("microbiology-mk01")
 
-RECIPE {
+RECIPE{
     name = "rich-biocrud-reprocessing",
     type = "recipe",
     categories = {"plankton"},
@@ -209,22 +209,22 @@ RECIPE {
     },
     icons = {
         {
-            icon = "__pyalternativeenergygraphics__/graphics/icons/recycling.png"
+            icon = "__pyalternativeenergygraphics__/graphics/icons/recycling.png",
         },
         {
             icon = "__pyalternativeenergygraphics__/graphics/icons/mip/rich-biocrud-1.png",
-            scale = 0.4
+            scale = 0.4,
         },
         {
-            icon = "__pyalternativeenergygraphics__/graphics/icons/recycling-top.png"
-        }
+            icon = "__pyalternativeenergygraphics__/graphics/icons/recycling-top.png",
+        },
     },
     icon_size = 64,
     subgroup = "py-alienlife-items",
     order = "gab",
 }:add_unlock("microbiology-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "biocarnation-harvesting",
     categories = {"fwf"},
@@ -247,7 +247,7 @@ RECIPE {
     order = "h",
 }:add_unlock("py-science-pack-3")
 
-ITEM {
+ITEM{
     type = "item",
     name = "biocarnation",
     icon = "__pyalternativeenergygraphics__/graphics/icons/biocarnation.png",
@@ -257,7 +257,7 @@ ITEM {
     stack_size = 100,
 }
 
-RECIPE {
+RECIPE{
     name = "biocrud-to-wastewater",
     type = "recipe",
     categories = {"pulp"},
@@ -270,15 +270,15 @@ RECIPE {
     results = {
         {type = "fluid", name = "waste-water", amount = 250},
         {type = "fluid", name = "a-molasse",   amount = 5}, -- should not be ignored by productivity
-        {type = "item",  name = "biocrud",     amount = 1,  independent_probability = 0.5, ignored_by_stats = 2}
+        {type = "item",  name = "biocrud",     amount = 1,  independent_probability = 0.5, ignored_by_stats = 2},
     },
     main_product = "waste-water",
     allow_productivity = true,
     enabled = false,
-    energy_required = 5
+    energy_required = 5,
 }:add_unlock("ethanol")
 
-RECIPE {
+RECIPE{
     name = "biocrud-pyrolysis",
     type = "recipe",
     ingredients = {

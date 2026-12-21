@@ -1,6 +1,6 @@
 --COMMON
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "re-pulp-01",
     categories = {"hpf"},
@@ -17,7 +17,7 @@ RECIPE {
     --main_product = "sb-grade-02",
 }:add_unlock("rare-earth-tech-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "re-precipitate-01",
     categories = {"carbonfilter"},
@@ -29,12 +29,12 @@ RECIPE {
     },
     results = {
         {type = "item",  name = "re-precipitate-01", amount = 1},
-        {type = "fluid", name = "muddy-sludge", amount = 50},
+        {type = "fluid", name = "muddy-sludge",      amount = 50},
     },
     main_product = "re-precipitate-01",
 }:add_unlock("rare-earth-tech-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "re-pulp-02",
     categories = {"leaching"},
@@ -52,7 +52,7 @@ RECIPE {
     --main_product = "sb-grade-02",
 }:add_unlock("rare-earth-tech-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "re-precipitate-02",
     categories = {"carbonfilter"},
@@ -69,7 +69,7 @@ RECIPE {
     main_product = "re-precipitate-02",
 }:add_unlock("rare-earth-tech-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "re-pulp-03",
     categories = {"pan"},
@@ -87,7 +87,7 @@ RECIPE {
 
 --THORIUM
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "re-pulp-04",
     categories = {"rectisol"},
@@ -103,7 +103,7 @@ RECIPE {
     --main_product = "sb-grade-02",
 }:add_unlock("rare-earth-tech-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "stripped-th",
     categories = {"wet-scrubber"},
@@ -119,7 +119,7 @@ RECIPE {
     --main_product = "sb-grade-02",
 }:add_unlock("thorium")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "th-dust",
     categories = {"centrifuging"},
@@ -135,7 +135,7 @@ RECIPE {
     --main_product = "sb-grade-02",
 }:add_unlock("thorium")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "th-oxalate",
     categories = {"agitator"},
@@ -152,7 +152,7 @@ RECIPE {
     --main_product = "sb-grade-02",
 }:add_unlock("thorium")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "th-oxide",
     categories = {"carbonfilter"},
@@ -165,7 +165,7 @@ RECIPE {
         {type = "item",  name = "flask",            amount = 1},
     },
     results = {
-        {type = "item",  name = "th-oxide",          amount = 2},
+        {type = "item",  name = "th-oxide",     amount = 2},
         {type = "fluid", name = "muddy-sludge", amount = 50},
     },
     main_product = "th-oxide",
@@ -173,7 +173,7 @@ RECIPE {
 
 --GADOLINIUM
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gd-mixture",
     categories = {"rectisol"},
@@ -189,7 +189,7 @@ RECIPE {
     --main_product = "sb-grade-02",
 }:add_unlock("gadolinium")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gd-oxalate",
     categories = {"agitator"},
@@ -198,16 +198,16 @@ RECIPE {
     ingredients = {
         {type = "item",  name = "gd-mixture",       amount = 1},
         {type = "fluid", name = "water",            amount = 300},
-        {type = "item",  name = "ammonium-oxalate", amount = 1}
+        {type = "item",  name = "ammonium-oxalate", amount = 1},
     },
     results = {
-        {type = "item",  name = "gd-oxalate",        amount = 1},
+        {type = "item",  name = "gd-oxalate",   amount = 1},
         {type = "fluid", name = "muddy-sludge", amount = 100},
     },
     main_product = "gd-oxalate",
 }:add_unlock("gadolinium")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gd-crystal",
     categories = {"hpf"},
@@ -215,7 +215,7 @@ RECIPE {
     energy_required = 5,
     ingredients = {
         {type = "item", name = "gd-oxalate", amount = 1},
-        {type = "item", name = "coke",       amount = 3}
+        {type = "item", name = "coke",       amount = 3},
     },
     results = {
         {type = "item", name = "gd-crystal", amount = 1},
@@ -223,7 +223,7 @@ RECIPE {
     --main_product = "gd-oxalate",
 }:add_unlock("gadolinium")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gd-stripped-solution",
     categories = {"chemistry"},
@@ -231,7 +231,7 @@ RECIPE {
     energy_required = 5,
     ingredients = {
         {type = "fluid", name = "acid-strip-solution", amount = 100},
-        {type = "item",  name = "gd-crystal",          amount = 2}
+        {type = "item",  name = "gd-crystal",          amount = 2},
     },
     results = {
         {type = "fluid", name = "gd-stripped-solution", amount = 50},
@@ -239,7 +239,7 @@ RECIPE {
     --main_product = "gd-oxalate",
 }:add_unlock("gadolinium")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crystalized-gd",
     categories = {"centrifuging"},
@@ -255,7 +255,7 @@ RECIPE {
     --main_product = "sb-grade-02",
 }:add_unlock("gadolinium")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "impure-gd",
     categories = {"upgrader"},
@@ -270,7 +270,7 @@ RECIPE {
     --main_product = "sb-grade-02",
 }:add_unlock("gadolinium")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gd-oxide",
     categories = {"washer"},
@@ -288,7 +288,7 @@ RECIPE {
     --main_product = "sb-grade-02",
 }:add_unlock("gadolinium")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gd-metal",
     categories = {"bof"},

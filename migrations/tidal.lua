@@ -3,17 +3,17 @@ storage.tidal_plants = storage.tidal_plants or {}
 
 local migrated_count = 0
 for _, surface in pairs(game.surfaces) do
-    for _, tidal_plant in pairs(surface.find_entities_filtered {
+    for _, tidal_plant in pairs(surface.find_entities_filtered{
         name = {"tidal-mk01", "tidal-mk02", "tidal-mk03", "tidal-mk04"},
     }) do
         if not storage.tidal_plants[tidal_plant.unit_number] or not storage.tidal_plants[tidal_plant.unit_number].valid then
-            local solar_panel = surface.create_entity {
+            local solar_panel = surface.create_entity{
                 name = tidal_plant.name .. "-solar",
                 position = tidal_plant.position,
                 force = tidal_plant.force_index,
-                quality = tidal_plant.quality
+                quality = tidal_plant.quality,
             }
-            
+
             solar_panel.destructible = false
             solar_panel.minable_flag = false
             solar_panel.rotatable = false

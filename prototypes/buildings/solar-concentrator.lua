@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "solar-concentrator",
     energy_required = 0.5,
@@ -15,11 +15,11 @@ RECIPE {
         {type = "item", name = "mechanical-parts-02",     amount = 5},
     },
     results = {
-        {type = "item", name = "solar-concentrator", amount = 1}
-    }
+        {type = "item", name = "solar-concentrator", amount = 1},
+    },
 }:add_unlock("thermal-mk02")
 
-ITEM {
+ITEM{
     type = "item",
     name = "solar-concentrator",
     icon = "__pyalternativeenergygraphics__/graphics/icons/solar-concentrator.png",
@@ -28,10 +28,10 @@ ITEM {
     subgroup = "py-alternativeenergy-thermosolar",
     order = "ba",
     place_result = "solar-concentrator",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "solar-concentrator",
     fixed_recipe = "lrf-steam-2",
@@ -53,7 +53,7 @@ ENTITY {
     energy_source = { -- consume 25/s at 3kC
         type = "fluid",
         emissions_per_minute = {
-            pollution = 1
+            pollution = 1,
         },
         burns_fluid = false,
         scale_fluid_usage = true,
@@ -66,18 +66,18 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
             filter = "molten-salt",
-            pipe_connections = {{flow_direction = "input", position = {-3, 6.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {-3, 6.0}, direction = defines.direction.south}},
         },
         output_fluid_box = {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {2, 6.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {2, 6.0}, direction = defines.direction.south}},
         },
         spent_fluid = {
             name = "molten-salt",
-            temperature = 1000
+            temperature = 1000,
         },
     },
     energy_usage = "50MW",
@@ -86,7 +86,7 @@ ENTITY {
             {
                 effect = "uranium-glow",
                 fadeout = true,
-                light = {intensity = 1.3, size = 30, shift = {0.0, 0.0}, color = {r = 0.584, g = 1.0, b = 1.0}}
+                light = {intensity = 1.3, size = 30, shift = {0.0, 0.0}, color = {r = 0.584, g = 1.0, b = 1.0}},
             },
             {
                 north_position = util.by_pixel(-96, 16),
@@ -101,7 +101,7 @@ ENTITY {
                     height = 320,
                     animation_speed = 0.3,
                     --draw_as_glow = true,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(64, 16),
@@ -116,7 +116,7 @@ ENTITY {
                     height = 320,
                     animation_speed = 0.3,
                     --draw_as_glow = true,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(-144, -64),
@@ -132,7 +132,7 @@ ENTITY {
                     animation_speed = 0.3,
                     blend_mode = "additive",
                     draw_as_glow = true,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(-16, -64),
@@ -148,7 +148,7 @@ ENTITY {
                     animation_speed = 0.3,
                     blend_mode = "additive",
                     draw_as_glow = true,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(112, -64),
@@ -164,7 +164,7 @@ ENTITY {
                     animation_speed = 0.3,
                     blend_mode = "additive",
                     draw_as_glow = true,
-                }
+                },
             },
         },
         animation = {
@@ -174,7 +174,7 @@ ENTITY {
                     width = 416,
                     height = 448,
                     frame_count = 1,
-                    shift = util.by_pixel(0, -16)
+                    shift = util.by_pixel(0, -16),
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/solar-concentrator/sh.png",
@@ -184,7 +184,7 @@ ENTITY {
                     shift = util.by_pixel(16, -16),
                     draw_as_shadow = true,
                 },
-            }
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -194,19 +194,19 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {2, -6.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {2, -6.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-3, -6.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {-3, -6.0}, direction = defines.direction.north}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalternativeenergygraphics__/sounds/solar-concentrator.ogg", volume = 0.5},
         idle_sound = {filename = "__pyalternativeenergygraphics__/sounds/solar-concentrator.ogg", volume = 0.1},
-    }
+    },
 }

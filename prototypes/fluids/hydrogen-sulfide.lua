@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "hydrogen-sulfide",
     icon = "__pyalternativeenergygraphics__/graphics/icons/hydrogen-sulfide.png",
@@ -9,10 +9,10 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "c"
+    order = "c",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "deuterium-sulfide",
     icon = "__pyalternativeenergygraphics__/graphics/icons/deuterium-sulfide.png",
@@ -23,5 +23,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "c"
+    order = "c",
 }

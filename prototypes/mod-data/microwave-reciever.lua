@@ -11,7 +11,7 @@ local mod_data = data.raw["mod-data"].pyanodons.data
 
 mod_data.microwave_reciever = {
     max_satellites_per_reciever = 15,
-    production_per_satellite = "800kW"
+    production_per_satellite = "800kW",
 }
 
 if helpers.stage == "prototype" then

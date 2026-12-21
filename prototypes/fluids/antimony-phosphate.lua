@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "sb-phosphate-1",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/waste-01.png",
@@ -10,10 +10,10 @@ FLUID {
     max_temperature = 1000,
     --gas_temperature = 15,
     subgroup = "py-nuclear-waste-fluids",
-    order = "ca"
+    order = "ca",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "sb-phosphate-2",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/waste-02.png",
@@ -25,10 +25,10 @@ FLUID {
     max_temperature = 1000,
     --gas_temperature = 15,
     subgroup = "py-nuclear-waste-fluids",
-    order = "cb"
+    order = "cb",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "sb-phosphate-3",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/waste-03.png",
@@ -40,5 +40,5 @@ FLUID {
     max_temperature = 1000,
     --gas_temperature = 15,
     subgroup = "py-nuclear-waste-fluids",
-    order = "cc"
+    order = "cc",
 }

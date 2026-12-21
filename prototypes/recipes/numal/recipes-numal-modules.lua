@@ -5,7 +5,7 @@
 --mk02--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "numal-mk02",
     categories = {"rc"},
@@ -33,13 +33,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-numal",
-    order = "za"
+    order = "za",
 }:add_unlock("numal-mk02")
 
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "numal-mk03",
     categories = {"rc"},
@@ -68,13 +68,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-numal",
-    order = "zb"
+    order = "zb",
 }:add_unlock("numal-mk03")
 
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "numal-mk04",
     categories = {"rc"},
@@ -103,13 +103,13 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-numal",
-    order = "zc"
+    order = "zc",
 }:add_unlock("numal-mk04")
 
 
 --MK02 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "numal-mk02r",
     categories = {"bio-printer"},
@@ -138,10 +138,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-numal",
-    order = "za"
+    order = "za",
 }:add_unlock("numal-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-numal-codex",
     categories = {"data-array"},
@@ -159,7 +159,7 @@ RECIPE {
 
 --MK03 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "numal-mk03r",
     categories = {"bio-printer"},
@@ -188,11 +188,11 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-numal",
-    order = "za"
+    order = "za",
 }:add_unlock("numal-mk03")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-numal-im",
     categories = {"data-array"},
@@ -210,7 +210,7 @@ RECIPE {
 
 --MK04 REPLICATOR---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "numal-mk04r",
     categories = {"bio-printer"},
@@ -240,10 +240,10 @@ RECIPE {
     allowed_module_categories = {"bioprinting", "speed", "efficiency", "quality"},
     icon_size = 64,
     subgroup = "py-alienlife-numal",
-    order = "za"
+    order = "za",
 }:add_unlock("numal-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "compile-numal-ai",
     categories = {"data-array"},

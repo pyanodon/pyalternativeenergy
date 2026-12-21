@@ -1,6 +1,6 @@
 local sounds = require "__base__/prototypes/entity/sounds"
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-construction-robot-mk03",
     energy_required = 15,
@@ -22,11 +22,11 @@ RECIPE {
         {type = "fluid", name = "bio-oil",                    amount = 200},
     },
     results = {
-        {type = "item", name = "py-construction-robot-mk03", amount = 1}
-    }
+        {type = "item", name = "py-construction-robot-mk03", amount = 1},
+    },
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-construction-robot-mk03",
     icon = "__pyalternativeenergygraphics__/graphics/icons/c-pynobot-mk03.png",
@@ -35,10 +35,10 @@ ITEM {
     subgroup = "py-robots",
     order = "f",
     place_result = "py-construction-robot-mk03",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ENTITY {
+ENTITY{
     type = "construction-robot",
     tall = true,
     name = "py-construction-robot-mk03",
@@ -47,7 +47,7 @@ ENTITY {
     flags = {"placeable-player", "player-creation", "placeable-off-grid", "not-on-map"},
     minable = {
         mining_time = 0.1,
-        result = "py-construction-robot-mk03"
+        result = "py-construction-robot-mk03",
     },
     resistances = {{type = "fire", percent = 85}},
     max_health = 20,
@@ -71,7 +71,7 @@ ENTITY {
         frame_count = 1,
         shift = util.by_pixel(0, -16),
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     in_motion = {
         filename = "__pyalternativeenergygraphics__/graphics/entity/c-pynobot-mk03/running.png",
@@ -82,7 +82,7 @@ ENTITY {
         frame_count = 1,
         shift = util.by_pixel(0, -16),
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     shadow_idle = {
         filename = "__pyalternativeenergygraphics__/graphics/entity/c-pynobot-mk03/sh.png",
@@ -94,7 +94,7 @@ ENTITY {
         draw_as_shadow = true,
         shift = util.by_pixel(33.5, 18.75),
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     shadow_in_motion = {
         filename = "__pyalternativeenergygraphics__/graphics/entity/c-pynobot-mk03/sh.png",
@@ -106,7 +106,7 @@ ENTITY {
         draw_as_shadow = true,
         shift = util.by_pixel(33.5, 18.75),
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     working = {
         filename = "__pyalternativeenergygraphics__/graphics/entity/c-pynobot-mk03/working.png",
@@ -117,7 +117,7 @@ ENTITY {
         frame_count = 1,
         shift = util.by_pixel(0, -16),
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     shadow_working = {
         filename = "__pyalternativeenergygraphics__/graphics/entity/c-pynobot-mk03/sh.png",
@@ -129,7 +129,7 @@ ENTITY {
         draw_as_shadow = true,
         shift = util.by_pixel(33.5, 18.75),
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     smoke = {
         filename = "__base__/graphics/entity/smoke-construction/smoke-01.png",
@@ -138,7 +138,7 @@ ENTITY {
         frame_count = 19,
         line_length = 19,
         shift = {0.078125, -0.15625},
-        animation_speed = 0.3
+        animation_speed = 0.3,
     },
     sparks = {
         {
@@ -149,7 +149,7 @@ ENTITY {
             line_length = 19,
             shift = {-0.109375, 0.3125},
             tint = {r = 0.0, g = 0.9, b = 1.0, a = 1.0},
-            animation_speed = 0.3
+            animation_speed = 0.3,
         },
         {
             filename = "__base__/graphics/entity/sparks/sparks-02.png",
@@ -159,7 +159,7 @@ ENTITY {
             line_length = 19,
             shift = {0.03125, 0.125},
             tint = {r = 0.0, g = 0.9, b = 1.0, a = 1.0},
-            animation_speed = 0.3
+            animation_speed = 0.3,
         },
         {
             filename = "__base__/graphics/entity/sparks/sparks-03.png",
@@ -169,7 +169,7 @@ ENTITY {
             line_length = 19,
             shift = {-0.0625, 0.203125},
             tint = {r = 0.0, g = 0.9, b = 1.0, a = 1.0},
-            animation_speed = 0.3
+            animation_speed = 0.3,
         },
         {
             filename = "__base__/graphics/entity/sparks/sparks-04.png",
@@ -179,7 +179,7 @@ ENTITY {
             line_length = 19,
             shift = {-0.0625, 0.234375},
             tint = {r = 0.0, g = 0.9, b = 1.0, a = 1.0},
-            animation_speed = 0.3
+            animation_speed = 0.3,
         },
         {
             filename = "__base__/graphics/entity/sparks/sparks-05.png",
@@ -189,7 +189,7 @@ ENTITY {
             line_length = 19,
             shift = {-0.109375, 0.171875},
             tint = {r = 0.0, g = 0.9, b = 1.0, a = 1.0},
-            animation_speed = 0.3
+            animation_speed = 0.3,
         },
         {
             filename = "__base__/graphics/entity/sparks/sparks-06.png",
@@ -199,9 +199,9 @@ ENTITY {
             line_length = 19,
             shift = {0.03125, 0.3125},
             tint = {r = 0.0, g = 0.9, b = 1.0, a = 1.0},
-            animation_speed = 0.3
-        }
+            animation_speed = 0.3,
+        },
     },
     working_sound = sounds.construction_robot(0.5),
-    construction_vector = {0.30, 0.22}
+    construction_vector = {0.30, 0.22},
 }

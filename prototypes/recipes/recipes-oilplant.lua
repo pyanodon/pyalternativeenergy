@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-molten-salt-01",
     categories = {"oil-powerplant"},
@@ -14,7 +14,7 @@ RECIPE {
     icons = py.composite_icon("hot-molten-salt", "kerosene"),
 }:add_unlock("oilplant-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-molten-salt-02",
     categories = {"oil-powerplant"},
@@ -30,7 +30,7 @@ RECIPE {
     icons = py.composite_icon("hot-molten-salt", "fuel-oil"),
 }:add_unlock("oilplant-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-molten-salt-03",
     categories = {"oil-powerplant"},
@@ -46,7 +46,7 @@ RECIPE {
     icons = py.composite_icon("hot-molten-salt", "diesel"),
 }:add_unlock("oilplant-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oil-molten-salt-04",
     categories = {"oil-powerplant"},

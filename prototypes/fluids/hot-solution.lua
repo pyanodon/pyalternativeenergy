@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hot-solution",
     categories = {"mixer"},
@@ -16,7 +16,7 @@ RECIPE {
     --main_product = "salt-solution",
 }:add_unlock("lithium-processing")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "hot-solution",
     icon = "__pyalternativeenergygraphics__/graphics/icons/hot-solution.png",
@@ -27,5 +27,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alternativeenergy-lithium-processing",
-    order = "l"
+    order = "l",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "biomass-molten-salt-01",
     categories = {"biomass-powerplant"},
@@ -15,7 +15,7 @@ RECIPE {
     icons = py.composite_icon("hot-molten-salt", "biomass"),
 }:add_unlock("biomassplant-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "biomass-molten-salt-02",
     categories = {"biomass-powerplant-mk02"},
@@ -31,7 +31,7 @@ RECIPE {
     icons = py.composite_icon("hot-molten-salt", "biomass"),
 }:add_unlock("biomassplant-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "biomass-molten-salt-03",
     categories = {"biomass-powerplant-mk03"},
@@ -47,7 +47,7 @@ RECIPE {
     icons = py.composite_icon("hot-molten-salt", "biomass"),
 }:add_unlock("biomassplant-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "biomass-molten-salt-04",
     categories = {"biomass-powerplant-mk04"},

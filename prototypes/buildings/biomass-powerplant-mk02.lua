@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-biomass-powerplant-mk02",
     energy_required = 5,
@@ -18,11 +18,11 @@ RECIPE {
         {type = "item", name = "mechanical-parts-02",        amount = 5},
     },
     results = {
-        {type = "item", name = "py-biomass-powerplant-mk02", amount = 1}
-    }
+        {type = "item", name = "py-biomass-powerplant-mk02", amount = 1},
+    },
 }:add_unlock("biomassplant-mk02")
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-biomass-powerplant-mk02",
     icon = "__pyalternativeenergygraphics__/graphics/icons/biomass-powerplant-mk02.png",
@@ -31,10 +31,10 @@ ITEM {
     subgroup = "py-alternativeenergy-buildings-mk02",
     order = "dc",
     place_result = "py-biomass-powerplant-mk02",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "py-biomass-powerplant-mk02",
     icon = "__pyalternativeenergygraphics__/graphics/icons/biomass-powerplant-mk02.png",
@@ -66,7 +66,7 @@ ENTITY {
         fuel_inventory_size = 1,
         burnt_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 12
+            pollution = 12,
         },
         smoke =
         {
@@ -81,7 +81,7 @@ ENTITY {
                 starting_vertical_speed = 0.09,
                 starting_frame_deviation = 60,
             },
-        }
+        },
     },
     energy_usage = "5MW",
     tall = true,
@@ -100,7 +100,7 @@ ENTITY {
                     height = 288,
                     animation_speed = 1 / 2,
                     draw_as_glow = true,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(-0, 0),
@@ -115,7 +115,7 @@ ENTITY {
                     height = 288,
                     animation_speed = 1 / 2,
                     draw_as_glow = true,
-                }
+                },
             },
         },
         animation = {
@@ -187,7 +187,7 @@ ENTITY {
                     draw_as_light = true,
                     shift = util.by_pixel(0, -80),
                 },
-            }
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -198,35 +198,35 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-3.0, 7.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {-3.0, 7.0}, direction = defines.direction.south}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {3.0, 7.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {3.0, 7.0}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {0.0, -7.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {0.0, -7.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {3.0, -7.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {3.0, -7.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-3.0, -7.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {-3.0, -7.0}, direction = defines.direction.north}},
         },
     },
     impact_category = "metal-large",
@@ -234,5 +234,5 @@ ENTITY {
         sound = {filename = "__pyalternativeenergygraphics__/sounds/biomass-powerplant.ogg", volume = 0.70},
         idle_sound = {filename = "__pyalternativeenergygraphics__/sounds/biomass-powerplant.ogg", volume = 0.1},
     },
-    fast_replaceable_group = "biomass-power"
+    fast_replaceable_group = "biomass-power",
 }

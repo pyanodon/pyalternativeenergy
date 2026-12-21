@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lrf-steam-1",
     categories = {"lrf"},
@@ -11,10 +11,10 @@ RECIPE {
     results = {
         {type = "fluid", name = "pressured-steam", amount = 1000, temperature = 2000},
     },
-    hidden = true
+    hidden = true,
 }:add_unlock("thermal-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lrf-steam-2",
     categories = {"lrf2"},
@@ -27,5 +27,5 @@ RECIPE {
     results = {
         {type = "fluid", name = "pressured-steam", amount = 1000, temperature = 3000},
     },
-    hidden = true
+    hidden = true,
 }:add_unlock("thermal-mk02")

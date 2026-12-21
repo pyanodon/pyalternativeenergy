@@ -55,7 +55,8 @@ step 5a: UON + heat -> UO3 + off gas
 step 4b: P-solution + nitrous -> Pu-sol2
 step 5b: Pu-sol2 + ethanol + H2O2 -> Pu-sol3
 steb 6b: Pu-sol3 + heat -> PuO2 + offgas
-]] --
+]]
+--
 
 --varsol == kerosene/acetone
 
@@ -64,7 +65,7 @@ steb 6b: Pu-sol3 + heat -> PuO2 + offgas
 
 --MOX fuel
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pu239-uf6",
     categories = {"centrifuging"},
@@ -75,12 +76,12 @@ RECIPE {
         {type = "item", name = "u-238",  amount = 100},
     },
     results = {
-        {type = "fluid", name = "puo2", amount = 250, temperature = 9999}
+        {type = "fluid", name = "puo2", amount = 250, temperature = 9999},
     },
-    main_product = "puo2"
+    main_product = "puo2",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mox-fuel-seperation",
     categories = {"fluid-separator"},
@@ -93,12 +94,12 @@ RECIPE {
     results = {
         {type = "fluid", name = "hot-molten-salt",     amount = 20000, temperature = 5000},
         {type = "item",  name = "high-energy-waste-2", amount = 80},
-        {type = "fluid", name = "salt-solution",       amount = 800}
+        {type = "fluid", name = "salt-solution",       amount = 800},
     },
-    main_product = "high-energy-waste-2"
+    main_product = "high-energy-waste-2",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "waste-mox-disolving",
     categories = {"chemistry"},
@@ -106,15 +107,15 @@ RECIPE {
     energy_required = 5,
     ingredients = {
         {type = "item",  name = "high-energy-waste-2", amount = 20},
-        {type = "fluid", name = "sulfuric-acid",       amount = 200}
+        {type = "fluid", name = "sulfuric-acid",       amount = 200},
     },
     results = {
-        {type = "item", name = "plutonium-oxide-mox", amount = 20}
+        {type = "item", name = "plutonium-oxide-mox", amount = 20},
     },
-    main_product = "plutonium-oxide-mox"
+    main_product = "plutonium-oxide-mox",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plutonium-seperation-2",
     categories = {"pa"},
@@ -132,5 +133,5 @@ RECIPE {
     },
     main_product = "pu-242",
     subgroup = "py-nuclear-isotopes",
-    order = "94-244"
+    order = "94-244",
 }:add_unlock("nuclear-power")

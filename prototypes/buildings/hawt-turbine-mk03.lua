@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hawt-turbine-mk03",
     energy_required = 0.5,
@@ -12,11 +12,11 @@ RECIPE {
         {type = "item", name = "electronics-mk03", amount = 1},
     },
     results = {
-        {type = "item", name = "hawt-turbine-mk03", amount = 1}
-    }
+        {type = "item", name = "hawt-turbine-mk03", amount = 1},
+    },
 }:add_unlock("wind-mk03")
 
-ITEM {
+ITEM{
     type = "item",
     name = "hawt-turbine-mk03",
     icon = "__pyalternativeenergygraphics__/graphics/icons/hawt-turbine-mk03.png",
@@ -25,16 +25,16 @@ ITEM {
     subgroup = "py-alternativeenergy-buildings-mk03",
     order = "fc",
     place_result = "hawt-turbine-mk03",
-    stack_size = 10
+    stack_size = 10,
 }
 
-local proto = ENTITY {
+local proto = ENTITY{
     type = "solar-panel",
     name = "hawt-turbine-mk03",
     icon = "__pyalternativeenergygraphics__/graphics/icons/hawt-turbine-mk03.png",
     icon_size = 64,
     hidden = true,
-    flags = {"placeable-neutral", "player-creation",},
+    flags = {"placeable-neutral", "player-creation"},
     collision_mask = {layers = {wind_layer = true, object = true, player = true, water_tile = true}},
     minable = {mining_time = 0.5, result = "hawt-turbine-mk03"},
     placeable_by = {item = "hawt-turbine-mk03", count = 1},
@@ -48,7 +48,7 @@ local proto = ENTITY {
         type = "electric",
         usage_priority = "solar",
         buffer_capacity = "50MJ",
-        render_no_power_icon = false
+        render_no_power_icon = false,
     },
     production = "2.5MW",
     solar_coefficient_property = "py-wind-speed",
@@ -81,21 +81,21 @@ local proto = ENTITY {
                 shift = util.by_pixel(0, -112),
                 draw_as_glow = true,
             },
-        }
+        },
     },
     localised_name = {"entity-name.hawt-turbine-mk03"},
-    localised_description = {"entity-description.hawt-turbine-mk03"}
+    localised_description = {"entity-description.hawt-turbine-mk03"},
 }
 
 -- Make a copy with only the base animation
 local new_proto = proto:copy()
 new_proto.name = proto.name .. "-blank"
-new_proto.picture = table.deepcopy(proto.picture--[[@cast -?]].layers--[[@cast -?]][1])
+new_proto.picture = table.deepcopy(proto.picture --[[@cast -?]].layers --[[@cast -?]][1])
 ---@cast new_proto.picture -?
-new_proto.picture.filename = new_proto.picture.filename--[[@cast -?]]:gsub("r4", "base-mk03")
+new_proto.picture.filename = new_proto.picture.filename --[[@cast -?]]:gsub("r4", "base-mk03")
 new_proto:extend()
 
-data:extend {{
+data:extend{{
     type = "simple-entity-with-force",
     name = "hawt-turbine-mk03-collision",
     render_layer = "wires-above",
@@ -121,8 +121,8 @@ data:extend {{
             type = "instant",
             target_effects = {{
                 type = "script",
-                effect_id = "turbine-area"
-            }}
-        }
-    }
+                effect_id = "turbine-area",
+            }},
+        },
+    },
 }}

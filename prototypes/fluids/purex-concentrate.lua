@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "purex-concentrate-1",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/purex-conc-01.png",
@@ -10,10 +10,10 @@ FLUID {
     max_temperature = 1000,
     --gas_temperature = 15,
     subgroup = "py-nuclear-purex",
-    order = "aa"
+    order = "aa",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "purex-concentrate-2",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/purex-conc-02.png",
@@ -25,10 +25,10 @@ FLUID {
     max_temperature = 1000,
     --gas_temperature = 15,
     subgroup = "py-nuclear-purex",
-    order = "ab"
+    order = "ab",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "purex-concentrate-3",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/purex-conc-03.png",
@@ -40,10 +40,10 @@ FLUID {
     max_temperature = 1000,
     --gas_temperature = 15,
     subgroup = "py-nuclear-purex",
-    order = "ac"
+    order = "ac",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "purex-concentrate-4",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/purex-conc-04.png",
@@ -55,10 +55,10 @@ FLUID {
     max_temperature = 1000,
     --gas_temperature = 15,
     subgroup = "py-nuclear-purex",
-    order = "ad"
+    order = "ad",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "purex-concentrate-5",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/purex-conc-05.png",
@@ -70,5 +70,5 @@ FLUID {
     max_temperature = 1000,
     --gas_temperature = 15,
     subgroup = "py-nuclear-purex",
-    order = "ae"
+    order = "ae",
 }

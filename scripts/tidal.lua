@@ -21,10 +21,10 @@ py.on_event(py.events.on_init(), function()
 end)
 
 local animations = {
-  [defines.direction.north] = "tidal-animation-north",
-  [defines.direction.east] = "tidal-animation-east",
-  [defines.direction.south] = "tidal-animation-south",
-  [defines.direction.west] = "tidal-animation-west",
+    [defines.direction.north] = "tidal-animation-north",
+    [defines.direction.east] = "tidal-animation-east",
+    [defines.direction.south] = "tidal-animation-south",
+    [defines.direction.west] = "tidal-animation-west",
 }
 
 py.on_event(defines.events.on_script_trigger_effect, function(event)
@@ -36,13 +36,13 @@ py.on_event(defines.events.on_script_trigger_effect, function(event)
     entity.rotatable = false
 
     rendering.draw_animation{
-      animation = animations[entity.direction],
-      target = entity,
-      surface = entity.surface,
-      render_layer = "object"
+        animation = animations[entity.direction],
+        target = entity,
+        surface = entity.surface,
+        render_layer = "object",
     }
 
-    local solar_panel = entity.surface.create_entity {
+    local solar_panel = entity.surface.create_entity{
         name = entity.name .. "-solar",
         position = entity.position,
         force = entity.force_index,

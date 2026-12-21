@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mega-farm-mova",
     icon = "__pyalternativeenergygraphics__/graphics/technology/mega-farm-mova.png",
@@ -14,6 +14,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   2},
             {"production-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "re-pulp-02",
     icon = "__pyalternativeenergygraphics__/graphics/icons/re-pulp-02.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-hightech-fluids",
-    order = "c"
+    order = "c",
 }

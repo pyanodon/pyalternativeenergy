@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nuclear-molten-salt-01",
     categories = {"nuclear-fission"},
@@ -11,10 +11,10 @@ RECIPE {
         {type = "fluid", name = "reactor-waste-1", amount = 200},
         {type = "fluid", name = "neutron",         amount = 200, temperature = 100},
     },
-    main_product = "reactor-waste-1"
+    main_product = "reactor-waste-1",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mox-molten-salt-01",
     categories = {"nuclear-mox-fission"},
@@ -27,10 +27,10 @@ RECIPE {
         {type = "fluid", name = "reactor-waste-2", amount = 200},
         {type = "fluid", name = "neutron",         amount = 200, temperature = 100},
     },
-    main_product = "reactor-waste-2"
+    main_product = "reactor-waste-2",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "thermal-neutron",
     categories = {"neutron-moderator"},
@@ -42,5 +42,5 @@ RECIPE {
     results = {
         {type = "fluid", name = "neutron", amount = 200, temperature = 1000, ignored_by_stats = 200, ignored_by_productivity = 200},
     },
-    main_product = "neutron"
+    main_product = "neutron",
 }:add_unlock("nuclear-power")

@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "perylene",
     icon = "__pyalternativeenergygraphics__/graphics/icons/perylene.png",
@@ -9,10 +9,10 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alternativeenergy-fluids",
-    order = "cb"
+    order = "cb",
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "perylene",
     categories = {"chemistry"},

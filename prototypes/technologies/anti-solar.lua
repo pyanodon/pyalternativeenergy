@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "anti-solar",
     icon = "__pyalternativeenergygraphics__/graphics/technology/anti-solar.png",
@@ -15,6 +15,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

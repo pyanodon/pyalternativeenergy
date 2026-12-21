@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "teos",
     categories = {"chemistry"},
@@ -16,7 +16,7 @@ RECIPE {
     main_product = "teos",
 }:add_unlock("sb-silicate")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "teos",
     icon = "__pyalternativeenergygraphics__/graphics/icons/teos.png",

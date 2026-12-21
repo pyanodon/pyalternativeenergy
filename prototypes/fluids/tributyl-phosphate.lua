@@ -1,10 +1,10 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tributyl-phosphate",
     ingredients =
     {
         {type = "fluid", name = "phosphoryl-chloride", amount = 10},
-        {type = "fluid", name = "butanol",             amount = 30}
+        {type = "fluid", name = "butanol",             amount = 30},
     },
     results =
     {
@@ -12,10 +12,10 @@ RECIPE {
         {type = "fluid", name = "hydrogen-chloride",  amount = 30},
     },
     main_product = "tributyl-phosphate",
-    categories = {"electrolyzer"}
+    categories = {"electrolyzer"},
 }:add_unlock("nuclear-power")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "tributyl-phosphate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/tributyl-phosphate.png",
@@ -27,5 +27,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alternativeenergy-fluids",
-    order = "dc"
+    order = "dc",
 }

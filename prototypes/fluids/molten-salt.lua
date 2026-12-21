@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "molten-salt",
     icon = "__pyalternativeenergygraphics__/graphics/icons/molten-salt.png",
@@ -10,5 +10,5 @@ FLUID {
     --gas_temperature = 5000,
     subgroup = "py-alternativeenergy-molten-salt",
     order = "z-a[molten-salt]",
-    auto_barrel = false
+    auto_barrel = false,
 }

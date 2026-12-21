@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "coal-molten-salt-01",
     categories = {"coal-powerplant"},
@@ -14,7 +14,7 @@ RECIPE {
     icons = py.composite_icon("hot-molten-salt", "coal"),
 }:add_unlock("coalplant-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "coal-molten-salt-02",
     categories = {"coal-powerplant-mk02"},
@@ -30,7 +30,7 @@ RECIPE {
     icons = py.composite_icon("hot-molten-salt", "coal"),
 }:add_unlock("coalplant-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "coal-molten-salt-03",
     categories = {"coal-powerplant-mk03"},
@@ -46,7 +46,7 @@ RECIPE {
     icons = py.composite_icon("hot-molten-salt", "coal"),
 }:add_unlock("coalplant-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "coal-molten-salt-04",
     categories = {"coal-powerplant-mk04"},

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "er-oxalate",
     categories = {"chemistry"},
@@ -14,7 +14,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("erbium")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "impure-er-oxide",
     categories = {"upgrader"},
@@ -31,7 +31,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("erbium")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "er-oxide",
     categories = {"washer"},
@@ -42,14 +42,14 @@ RECIPE {
         {type = "fluid", name = "water",           amount = 100},
     },
     results = {
-        {type = "item",  name = "er-oxide",          amount = 1},
+        {type = "item",  name = "er-oxide", amount = 1},
         {type = "fluid", name = "tailings", amount = 100},
 
     },
     main_product = "er-oxide",
 }:add_unlock("erbium")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "erbium",
     categories = {"hpf"},
@@ -67,7 +67,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("erbium")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ernico",
     categories = {"py-rawores-smelter"},
@@ -85,7 +85,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("alloys-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ernico-2",
     categories = {"py-rawores-smelter"},
@@ -103,7 +103,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("alloys-mk05")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ybco-monocrystal",
     categories = {"sinter"},
@@ -121,7 +121,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("sc-engine")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fan",
     categories = {"crafting"},
@@ -139,7 +139,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("sc-engine")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "air-duct",
     categories = {"crafting"},
@@ -157,7 +157,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("sc-engine")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cryostat",
     categories = {"advanced-crafting"},
@@ -178,7 +178,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("sc-engine")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cryocooler",
     categories = {"advanced-crafting"},
@@ -196,7 +196,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("sc-engine")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sc-engine",
     categories = {"advanced-crafting"},
@@ -222,7 +222,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("sc-engine")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rotor-m",
     categories = {"advanced-crafting"},
@@ -242,7 +242,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("sc-engine")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "magnetic-ring",
     categories = {"advanced-crafting"},
@@ -259,7 +259,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("sc-engine")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sc-stator",
     categories = {"advanced-crafting"},
@@ -277,7 +277,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("sc-engine")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hts-coil",
     categories = {"advanced-crafting"},

@@ -19,7 +19,7 @@ updates.locomotive =
                         priority = "very-low",
                         direction_count = 160,
                         scale = 0.5,
-                        usage = "train"
+                        usage = "train",
                     }
                 ),
                 util.sprite_load("__pyalternativeenergygraphics__/graphics/entity/mk04-train/locomotive/sloped/glow-sloped",
@@ -32,12 +32,12 @@ updates.locomotive =
                         apply_runtime_tint = true,
                         draw_as_light = true,
                         scale = 0.5,
-                        usage = "train"
+                        usage = "train",
                     }
-                )
-            }
-        }
-    }
+                ),
+            },
+        },
+    },
 }
 
 updates.fluid_wagon =
@@ -55,12 +55,12 @@ updates.fluid_wagon =
                         priority = "very-low",
                         direction_count = 160,
                         scale = 0.5,
-                        usage = "train"
+                        usage = "train",
                     }
-                )
-            }
-        }
-    }
+                ),
+            },
+        },
+    },
 }
 
 updates.cargo_wagon =
@@ -78,12 +78,12 @@ updates.cargo_wagon =
                         priority = "very-low",
                         direction_count = 160,
                         scale = 0.5,
-                        usage = "train"
+                        usage = "train",
                     }
-                )
-            }
-        }
-    }
+                ),
+            },
+        },
+    },
 }
 
 

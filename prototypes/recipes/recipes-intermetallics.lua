@@ -15,9 +15,10 @@ RECIPE {
     },
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk01")
-]] --
+]]
+--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fenxsb-alloy-2",
     categories = {"py-rawores-smelter"},
@@ -34,7 +35,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vitreloy",
     categories = {"py-rawores-smelter"},
@@ -53,7 +54,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "intermetallics",
     categories = {"advanced-foundry"},
@@ -71,7 +72,7 @@ RECIPE {
 
 --MK02
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "self-assembly-monolayer",
     categories = {"advanced-foundry"},
@@ -91,7 +92,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ptcda",
     categories = {"wet-scrubber"},
@@ -109,7 +110,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nbalti",
     categories = {"py-rawores-smelter"},
@@ -126,7 +127,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crmoni",
     categories = {"py-rawores-smelter"},
@@ -145,7 +146,7 @@ RECIPE {
 
 --MK03
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "citric-acid-01",
     categories = {"nursery"},
@@ -162,7 +163,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "citric-acid-02",
     categories = {"bio-reactor"},
@@ -178,7 +179,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sodium-citrate",
     categories = {"chemistry"},
@@ -194,7 +195,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "metallic-core",
     categories = {"nmf"},
@@ -212,7 +213,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "silica-shell",
     categories = {"nmf"},
@@ -228,7 +229,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plasmonic-core",
     categories = {"nano"},
@@ -247,7 +248,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "diethylaniline",
     categories = {"chemistry"},
@@ -264,7 +265,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "3-diethylaminophenol",
     categories = {"chemistry"},
@@ -283,7 +284,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phthalic-anhydride",
     categories = {"chemistry"},
@@ -302,7 +303,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rhodamine-b",
     categories = {"chemistry"},
@@ -320,7 +321,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fluorophore",
     categories = {"chemistry"},
@@ -337,7 +338,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lithium-niobate-nano",
     categories = {"nmf"},
@@ -354,7 +355,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dieletric-layer",
     categories = {"nmf"},
@@ -370,7 +371,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "core-shell",
     categories = {"nano"},
@@ -388,7 +389,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mositial-nx",
     categories = {"py-rawores-smelter"},
@@ -407,7 +408,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ns-material",
     categories = {"nano"},
@@ -432,7 +433,7 @@ RECIPE {
 
 --MK04
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "metastable-quasicrystal",
     categories = {"pa"},
@@ -455,7 +456,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "time-crystal",
     categories = {"pa"},
@@ -473,7 +474,7 @@ RECIPE {
     main_product = "time-crystal",
 }:add_unlock("intermetallics-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "quasicrystal",
     categories = {"advanced-foundry"},
@@ -492,7 +493,7 @@ RECIPE {
 }:add_unlock("intermetallics-mk04")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nxzngd",
     categories = {"casting"},
@@ -510,7 +511,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-nxzngd",
     categories = {"py-rawores-smelter"},
@@ -530,7 +531,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("intermetallics-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "photon-deposited-quartz",
     categories = {"nano"},

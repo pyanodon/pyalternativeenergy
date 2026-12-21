@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "steam-250",
     categories = {"simik-boiler"},
@@ -11,10 +11,10 @@ RECIPE {
         {type = "fluid", name = "steam", amount = 500, temperature = 250},
     },
     subgroup = "py-fluid-handling",
-    order = "o2"
+    order = "o2",
 }:add_unlock("domestication-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "steam-500",
     categories = {"simik-boiler"},
@@ -27,10 +27,10 @@ RECIPE {
         {type = "fluid", name = "steam", amount = 500, temperature = 500},
     },
     subgroup = "py-fluid-handling",
-    order = "o2"
+    order = "o2",
 }:add_unlock("simik-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pressured-steam-1",
     categories = {"simik-boiler"},
@@ -45,7 +45,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("domestication-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pressured-steam-2",
     categories = {"simik-boiler"},
@@ -60,7 +60,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("simik-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pressured-steam-3",
     categories = {"simik-boiler"},
@@ -75,7 +75,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("simik-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pressured-steam-4",
     categories = {"simik-boiler"},
@@ -90,7 +90,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("simik-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-hot-air-boiler",
     categories = {"simik-boiler"},

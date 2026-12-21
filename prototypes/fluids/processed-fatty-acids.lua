@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "processed-fatty-acids",
     icon = "__pyalternativeenergygraphics__/graphics/icons/processed-fatty-acids.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alternativeenergy-organic-fluids",
-    order = "d"
+    order = "d",
 }

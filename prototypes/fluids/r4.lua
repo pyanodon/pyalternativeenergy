@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "r4",
     categories = {"mixer"},
@@ -14,7 +14,7 @@ RECIPE {
     --main_product = "r2",
 }:add_unlock("lithium-processing")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "r4",
     icon = "__pyalternativeenergygraphics__/graphics/icons/r4.png",
@@ -25,5 +25,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alternativeenergy-lithium-processing",
-    order = "r4"
+    order = "r4",
 }

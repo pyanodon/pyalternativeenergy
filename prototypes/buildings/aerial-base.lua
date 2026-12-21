@@ -1,6 +1,6 @@
 for i = 1, 4 do
     local turbine_name = "aerial-blimp-mk0" .. i
-    data:extend {{
+    data:extend{{
         type = "electric-energy-interface",
         name = turbine_name .. "-accumulator",
         localised_name = {"entity-name." .. turbine_name},
@@ -18,13 +18,13 @@ for i = 1, 4 do
             usage_priority = "tertiary",
             input_flow_limit = "0kW",
             render_no_network_icon = false,
-            render_no_power_icon = false
+            render_no_power_icon = false,
         },
         collision_mask = {layers = {}},
     }}
 end
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "aerial-base",
     energy_required = 5,
@@ -41,11 +41,11 @@ RECIPE {
         {type = "item", name = "advanced-circuit",        amount = 5},
     },
     results = {
-        {type = "item", name = "aerial-base", amount = 1}
-    }
+        {type = "item", name = "aerial-base", amount = 1},
+    },
 }:add_unlock("renewable-mk02")
 
-ITEM {
+ITEM{
     type = "item",
     name = "aerial-base",
     icon = "__pyalternativeenergygraphics__/graphics/icons/aerial-base.png",
@@ -54,10 +54,10 @@ ITEM {
     subgroup = "py-alternativeenergy-special-buildings",
     order = "c",
     place_result = "aerial-base-combinator",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "electric-energy-interface",
     name = "aerial-base-animation",
     localised_name = {"entity-name.aerial-base"},
@@ -77,7 +77,7 @@ ENTITY {
                 frame_count = 19,
                 line_length = 5,
                 animation_speed = 1 / 5,
-                shift = util.by_pixel(0, -48)
+                shift = util.by_pixel(0, -48),
             },
             {
                 filename = "__pyalternativeenergygraphics__/graphics/entity/aerial-base/l.png",
@@ -87,7 +87,7 @@ ENTITY {
                 line_length = 5,
                 animation_speed = 1 / 5,
                 draw_as_glow = true,
-                shift = util.by_pixel(0, -48)
+                shift = util.by_pixel(0, -48),
             },
             {
                 filename = "__pyalternativeenergygraphics__/graphics/entity/aerial-base/mask.png",
@@ -107,7 +107,7 @@ ENTITY {
                 line_length = 5,
                 animation_speed = 1 / 5,
                 draw_as_shadow = true,
-                shift = util.by_pixel(16, -0)
+                shift = util.by_pixel(16, -0),
             },
         },
     },
@@ -115,10 +115,10 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0
+            pollution = 0,
         },
         buffer_capacity = "1MJ",
-        output_flow_limit = "0W"
+        output_flow_limit = "0W",
     },
     continuous_animation = true,
     gui_mode = "none",
@@ -131,15 +131,15 @@ local y = 3.42
 local circuit_wire_connection_point = {
     shadow = {
         red = {0.984375 + x, 1.10938 + y},
-        green = {0.890625 + x, 1.10938 + y}
+        green = {0.890625 + x, 1.10938 + y},
     },
     wire = {
         red = {0.6875 + x, 0.59375 + y},
-        green = {0.6875 + x, 0.71875 + y}
-    }
+        green = {0.6875 + x, 0.71875 + y},
+    },
 }
 
-ENTITY {
+ENTITY{
     type = "constant-combinator",
     name = "aerial-base-combinator",
     localised_name = {"entity-name.aerial-base"},
@@ -158,7 +158,7 @@ ENTITY {
         circuit_wire_connection_point,
         circuit_wire_connection_point,
         circuit_wire_connection_point,
-        circuit_wire_connection_point
+        circuit_wire_connection_point,
     },
     circuit_wire_max_distance = 9,
     integration_patch_render_layer = "lower-object-above-shadow",
@@ -167,11 +167,11 @@ ENTITY {
         priority = "high",
         width = 352,
         height = 448,
-        shift = util.by_pixel(0, -48)
+        shift = util.by_pixel(0, -48),
     },
 }
 
-ENTITY {
+ENTITY{
     type = "container",
     name = "aerial-base-chest",
     localised_name = {"entity-name.aerial-base"},
@@ -184,9 +184,9 @@ ENTITY {
     picture = {
         filename = "__core__/graphics/empty.png",
         width = 1,
-        height = 1
+        height = 1,
     },
     collision_box = {{-5.4, -5.4}, {5.4, 5.4}},
     inventory_size = 40,
-    inventory_type = "with_filters_and_bar"
+    inventory_type = "with_filters_and_bar",
 }

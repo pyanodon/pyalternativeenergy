@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "molten-nxzngd",
     icon = "__pyalternativeenergygraphics__/graphics/icons/molten-nxzngd.png",

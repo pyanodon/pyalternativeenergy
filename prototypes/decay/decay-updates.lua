@@ -20,13 +20,13 @@ ITEM("animal-sample-01"):spoil("plasmids", hour)
 
 RECIPE("jacket-bio-ore")
 :multiply_result_amount("bio-ore", 0.1)
-:add_result {
+:add_result{
     name = "nanozymes",
     type = "item",
     amount = 1,
     independent_probability = 0.90,
     ignored_by_stats = 1,
-    ignored_by_productivity = 1
+    ignored_by_productivity = 1,
 }
 .allow_productivity = true
 
@@ -46,13 +46,13 @@ ITEM("biocarnation"):spoil("advanced-substrate", 2 * hour)
 ITEM("cm-250"):spoil("plutonium-oxide", minute * 8300)
 ITEM("pa-233"):spoil("u-233", 27 * second) -- realistic time is 27 days
 RECIPE("pa233-u233"):remove_unlock("nuclear-power-mk03"):hide()
-ITEM("po-210"):spoil("reduced-lead", (138.4 * minute)--[[@as uint]])
-ITEM("pu-238"):spoil("u-234", (87.7 * minute)--[[@as uint]])
+ITEM("po-210"):spoil("reduced-lead", (138.4 * minute) --[[@as uint]])
+ITEM("pu-238"):spoil("u-234", (87.7 * minute) --[[@as uint]])
 ITEM("pu-239"):spoil("u-235", 24100 * minute)
 ITEM("pu-240"):spoil("u-236", 6560 * minute)
-ITEM("pu-241"):spoil("am-241", (14.3 * month)--[[@as uint]])
+ITEM("pu-241"):spoil("am-241", (14.3 * month) --[[@as uint]])
 ITEM("pu-242"):spoil("u-238", 373300 * second)
-ITEM("th-233"):spoil("pa-233", (22.3 * minute)--[[@as uint]])
+ITEM("th-233"):spoil("pa-233", (22.3 * minute) --[[@as uint]])
 
 --[[
 ITEM("u-232"):spoil("th-228", 68.9 * year)
@@ -69,7 +69,7 @@ for i = 232, 240 do
     ITEM("u-" .. i):spoil("uranium-oxide", 50 * minute)
 end
 ITEM("uranium-oxide"):spoil("ash", day)
-RECIPE("uranium-seperation"):replace_result("u-238", {type = "item", name = "u-238", amount = 10, shared_probability = {min = 0.325, max = 0.575}}):add_result {type = "item", name = "ash", amount = 10, shared_probability = {min = 0.575, max = 1.000}}
+RECIPE("uranium-seperation"):replace_result("u-238", {type = "item", name = "u-238", amount = 10, shared_probability = {min = 0.325, max = 0.575}}):add_result{type = "item", name = "ash", amount = 10, shared_probability = {min = 0.575, max = 1.000}}
 
 ITEM("high-energy-waste-2"):spoil("high-energy-waste-1", 5 * minute)
 ITEM("high-energy-waste-1"):spoil("ash", 5 * minute)
@@ -82,9 +82,9 @@ ITEM("meat"):spoil("dried-meat", 4 * hour)
 ITEM("guts"):spoil("dried-meat", 8 * hour)
 ITEM("brain"):spoil("dried-meat", 16 * hour)
 
-ITEM("manure"):spoil("rich-clay", (5.5 * hour)--[[@as uint]])
+ITEM("manure"):spoil("rich-clay", (5.5 * hour) --[[@as uint]])
 
-RECIPE("fertilizer-3"):add_ingredient {type = "item", name = "biocrud", amount = 2}
+RECIPE("fertilizer-3"):add_ingredient{type = "item", name = "biocrud", amount = 2}
 
 local meaty_foods = {
     "kmauts-ration",
@@ -111,7 +111,7 @@ for _, food in pairs(meaty_foods) do
     if not data.raw.recipe[food] then error(food) end
     food_obj = RECIPE(food)
     local removed_count = 0.0
-    for _, ingredient in pairs(food_obj.ingredients--[[@cast -?]]) do
+    for _, ingredient in pairs(food_obj.ingredients --[[@cast -?]]) do
         if meat_to_remove[ingredient.name] then
             removed_count = removed_count + ingredient.amount
         end
@@ -120,15 +120,15 @@ for _, food in pairs(meaty_foods) do
     for meat in pairs(meat_to_remove) do
         food_obj:remove_ingredient(meat)
     end
-    food_obj:add_ingredient {type = "item", name = "dried-meat", amount = removed_count}--[[@as data.IngredientPrototype]]
+    food_obj:add_ingredient{type = "item", name = "dried-meat", amount = removed_count} --[[@as data.IngredientPrototype]]
 end
 
-for _, workers_food in pairs {
+for _, workers_food in pairs{
     "workers-food",
     "workers-food-02",
     "workers-food-03",
 } do
-    RECIPE(workers_food):add_ingredient {type = "item", name = "dried-meat", amount = 5}
+    RECIPE(workers_food):add_ingredient{type = "item", name = "dried-meat", amount = 5}
 end
 
 ITEM("native-flora"):spoil("floraspollinin", 200 * minute)
@@ -147,13 +147,13 @@ ITEM("fish-egg-mk02"):spoil("fish-egg", hour)
 ITEM("fish-egg-mk03"):spoil("fish-egg-mk02", 2 * hour)
 ITEM("fish-egg-mk04"):spoil("fish-egg-mk03", 4 * hour)
 
-RECIPE("biomass-molten-salt-01"):add_ingredient {type = "item", name = "biocrud", amount = 1}
-RECIPE("biomass-molten-salt-02"):add_ingredient {type = "item", name = "biocrud", amount = 1}
-RECIPE("biomass-molten-salt-03"):add_ingredient {type = "item", name = "biocrud", amount = 1}
-RECIPE("biomass-molten-salt-04"):add_ingredient {type = "item", name = "biocrud", amount = 1}
+RECIPE("biomass-molten-salt-01"):add_ingredient{type = "item", name = "biocrud", amount = 1}
+RECIPE("biomass-molten-salt-02"):add_ingredient{type = "item", name = "biocrud", amount = 1}
+RECIPE("biomass-molten-salt-03"):add_ingredient{type = "item", name = "biocrud", amount = 1}
+RECIPE("biomass-molten-salt-04"):add_ingredient{type = "item", name = "biocrud", amount = 1}
 
 RECIPE("bacteria-2"):remove_unlock("microbiology-mk04"):add_unlock("microbiology-mk03")
-RECIPE("perfect-samples"):add_ingredient {type = "item", name = "rich-biocrud", amount = 3}
+RECIPE("perfect-samples"):add_ingredient{type = "item", name = "rich-biocrud", amount = 3}
 
 ITEM("perfect-samples"):spoil("rich-biocrud", 30 * minute)
 ITEM("magnetic-organ"):spoil("biocrud", hour)
@@ -207,7 +207,7 @@ ITEM("yotoi-fruit-mk04"):spoil("yotoi-fruit-mk03", 32 * minute)
 ITEM("yotoi-fruit-mk03"):spoil("yotoi-fruit-mk02", 16 * minute)
 ITEM("yotoi-fruit-mk02"):spoil("yotoi-fruit", 8 * minute)
 ITEM("yotoi-fruit"):spoil("yotoi-seeds", 4 * minute)
-RECIPE("yotoi-seeds"):add_result_amount("yotoi-seeds", 4):add_result {type = "item", name = "yotoi-leaves", amount = 1}.main_product = "yotoi-seeds"
+RECIPE("yotoi-seeds"):add_result_amount("yotoi-seeds", 4):add_result{type = "item", name = "yotoi-leaves", amount = 1}.main_product = "yotoi-seeds"
 
 ITEM("wood-seedling-mk04"):spoil("wood-seeds-mk04", 6 * hour)
 ITEM("wood-seedling-mk03"):spoil("wood-seeds-mk03", 4 * hour)

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lead-acetate",
     categories = {"mixer"},
@@ -15,7 +15,7 @@ RECIPE {
     --    main_product = "molybdenite-dust",
 }:add_unlock("antimony-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dowfroth-250",
     categories = {"mixer"},
@@ -32,7 +32,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("antimony-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sodium-cyanate",
     categories = {"mixer"},
@@ -48,7 +48,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("antimony-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ammonium-oxalate",
     categories = {"chemistry"},
@@ -65,7 +65,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("ammonium-oxalate")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oxalic-acid",
     categories = {"chemistry"},
@@ -82,7 +82,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("ammonium-oxalate")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "diamond-wire",
     categories = {"hpf"},
@@ -102,7 +102,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("diamond-mining")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "anti-reflex-glass",
     categories = {"glassworks"},
@@ -118,7 +118,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("solar-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "agal-alloy",
     categories = {"py-rawores-smelter"},
@@ -134,7 +134,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("solar-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "agal-alloy-2",
     categories = {"py-rawores-smelter"},
@@ -150,7 +150,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("solar-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "passivation-layer",
     categories = {"crafting"},
@@ -165,7 +165,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("solar-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "polycrystalline-cell",
     categories = {"electronic"},
@@ -187,7 +187,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("solar-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "monocrystalline-cell",
     categories = {"electronic"},
@@ -210,7 +210,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("solar-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "battery-mk00",
     categories = {"crafting-with-fluid"},
@@ -228,7 +228,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("electronics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "flo",
     categories = {"chemistry"},
@@ -247,7 +247,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("battery-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chemistry",
     categories = {"mixer"},
@@ -263,7 +263,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("battery-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dbr",
     categories = {"nmf"},
@@ -281,7 +281,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("battery-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "1d-photonic-crystal",
     categories = {"nano"},
@@ -301,7 +301,7 @@ RECIPE {
     main_product = "1d-photonic-crystal",
 }:add_unlock("battery-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "micro-cavity-core",
     categories = {"crafting-with-fluid"},
@@ -324,7 +324,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("battery-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nxsb-alloy",
     categories = {"py-rawores-smelter"},
@@ -340,7 +340,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("alloys-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "quantum-battery",
     categories = {"nano"},
@@ -364,7 +364,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("battery-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "organi-solvent-pyae",
     categories = {"chemistry"},
@@ -382,7 +382,7 @@ RECIPE {
 
 --SOLAR panel/cell MK03--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dsnc-cell",
     categories = {"electronic"},
@@ -402,7 +402,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("solar-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "transparent-anode",
     categories = {"sinter"},
@@ -421,7 +421,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("zno-nanoparticles")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tio2",
     categories = {"distilator"},
@@ -439,7 +439,7 @@ RECIPE {
     main_product = "tio2",
 }:add_unlock("tbp")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crude-top-layer",
     categories = {"gas-separator"},
@@ -457,7 +457,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("zno-nanoparticles")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "photosensitive-dye",
     categories = {"mixer"},
@@ -476,7 +476,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("solar-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "triphenylanime",
     categories = {"hpf"},
@@ -493,7 +493,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("solar-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bt",
     categories = {"hpf"},
@@ -511,7 +511,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("solar-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cyanoacrylate",
     categories = {"mixer"},
@@ -529,7 +529,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cyanoacetate",
     categories = {"chemistry"},
@@ -548,7 +548,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("erbium")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "conductive-sheet",
     categories = {"gas-separator"},
@@ -564,7 +564,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("solar-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "czts-slab",
     categories = {"py-rawores-smelter"},
@@ -582,7 +582,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("sc-engine")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "czts-plate",
     categories = {"advanced-crafting"},
@@ -601,7 +601,7 @@ RECIPE {
 
 --SOLAR panel/cell MK04--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mqdc",
     categories = {"nano"},
@@ -629,7 +629,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("solar-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gaas",
     categories = {"nmf"},
@@ -646,7 +646,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("integrated-circuits-3")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arsenic",
     categories = {"py-rawores-smelter"},
@@ -666,7 +666,7 @@ RECIPE {
     main_product = "arsenic",
 }:add_unlock("integrated-circuits-3")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ingap",
     categories = {"pa"},
@@ -684,7 +684,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("quantum-processor")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ingaas",
     categories = {"nano"},
@@ -701,7 +701,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("quantum-processor")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "quantum-well",
     categories = {"nano"},
@@ -721,7 +721,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("quantum-processor")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "alag-grid",
     categories = {"nmf"},
@@ -738,7 +738,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("quantum-processor")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "microwave-satellite",
     categories = {"advanced-crafting"},
@@ -758,7 +758,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("microwave-receiver")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-salt",
     categories = {"bof"},
@@ -774,7 +774,7 @@ RECIPE {
     icons = py.composite_icon("molten-salt", "salt"),
 }:add_unlock("energy-1")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pbsb-alloy",
     categories = {"py-rawores-smelter"},
@@ -790,7 +790,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("antimony-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pbsb-alloy-2",
     categories = {"py-rawores-smelter"},
@@ -806,7 +806,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("alloys-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rotor",
     categories = {"crafting"},
@@ -817,11 +817,11 @@ RECIPE {
         {type = "item", name = "duralumin",  amount = 5},
     },
     results = {
-        {type = "item", name = "rotor", amount = 1}
+        {type = "item", name = "rotor", amount = 1},
     },
 }:add_unlock("electric-engine")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "stator",
     categories = {"crafting"},
@@ -833,11 +833,11 @@ RECIPE {
         {type = "item", name = "plastic-bar",     amount = 3},
     },
     results = {
-        {type = "item", name = "stator", amount = 1}
+        {type = "item", name = "stator", amount = 1},
     },
 }:add_unlock("electric-engine")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oleochemicals-to-fatty-acids",
     categories = {"olefin"},
@@ -851,7 +851,7 @@ RECIPE {
     },
 }:add_unlock("eva")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "replicator-mova",
     categories = {"advanced-crafting"},
@@ -873,7 +873,7 @@ RECIPE {
     },
 }:add_unlock("mega-farm-mova")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "quantum-battery-recharge",
     categories = {"pa"},
@@ -884,11 +884,11 @@ RECIPE {
         {type = "item", name = "th-oxide",             amount = 1},
     },
     results = {
-        {type = "item", name = "quantum-battery", amount = 1}
-    }
+        {type = "item", name = "quantum-battery", amount = 1},
+    },
 }:add_unlock("railway-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yellow-dextrine",
     categories = {"fbreactor"},
@@ -905,7 +905,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("antimony-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oxalic-acid-2",
     categories = {"biofactory"},
@@ -921,7 +921,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("biotech-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "denatured-seismite-2",
     categories = {"biofactory"},
@@ -951,7 +951,7 @@ RECIPE {
 
 ----STIRLING----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "stirling-engine",
     categories = {"advanced-crafting"},
@@ -969,7 +969,7 @@ RECIPE {
 
 }:add_unlock("thermal-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "heatsink",
     categories = {"advanced-crafting"},
@@ -984,7 +984,7 @@ RECIPE {
 
 }:add_unlock("thermal-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "displacer",
     categories = {"advanced-crafting"},
@@ -1002,7 +1002,7 @@ RECIPE {
 
 }:add_unlock("thermal-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "regenerator",
     categories = {"advanced-crafting"},
@@ -1024,7 +1024,7 @@ RECIPE {
 
 ---bio-ore---
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "enriched-ash",
     categories = {"hpf"},
@@ -1043,7 +1043,7 @@ RECIPE {
     main_product = "enriched-ash",
 }:add_unlock("py-science-pack-3")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "washed-ash",
     categories = {"washer"},
@@ -1054,13 +1054,13 @@ RECIPE {
         {type = "fluid", name = "water",        amount = 100},
     },
     results = {
-        {type = "item",  name = "washed-ash",        amount = 5},
+        {type = "item",  name = "washed-ash",   amount = 5},
         {type = "fluid", name = "muddy-sludge", amount = 50},
     },
     main_product = "washed-ash",
 }:add_unlock("py-science-pack-3")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "processed-ash",
     categories = {"leaching"},
@@ -1076,7 +1076,7 @@ RECIPE {
     --main_product = "washed-ash",
 }:add_unlock("py-science-pack-3")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "advanced-substrate",
     categories = {"chemistry"},
@@ -1094,7 +1094,7 @@ RECIPE {
     --main_product = "washed-ash",
 }:add_unlock("py-science-pack-3")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bio-ore",
     categories = {"mixer"},
@@ -1107,13 +1107,13 @@ RECIPE {
         {type = "fluid", name = "vinyl-acetate",      amount = 50},
     },
     results = {
-        {type = "item",  name = "bio-ore",           amount = 1},
+        {type = "item",  name = "bio-ore",      amount = 1},
         {type = "fluid", name = "muddy-sludge", amount = 50},
     },
     main_product = "bio-ore",
 }:add_unlock("py-science-pack-3")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mechanical-parts-01",
     categories = {"advanced-crafting"},
@@ -1134,7 +1134,7 @@ RECIPE {
     },
 }:add_unlock("machine-components-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mechanical-parts-02",
     categories = {"advanced-crafting"},
@@ -1160,7 +1160,7 @@ RECIPE {
     },
 }:add_unlock("machine-components-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mechanical-parts-03",
     categories = {"advanced-crafting"},
@@ -1185,7 +1185,7 @@ RECIPE {
     },
 }:add_unlock("machine-components-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mechanical-parts-04",
     categories = {"advanced-crafting"},
@@ -1224,9 +1224,10 @@ RECIPE {
         {type = "fluid", name = "pressured-steam", amount = 200, temperature = 500 },
     },
 }:add_unlock("thermal-mk01")
-]] --
+]]
+--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "depressurize-steam",
     categories = {"vacuum"},
@@ -1288,10 +1289,11 @@ RECIPE {
     subgroup = "py-alternativeenergy-fluids",
     order = "s"
 }:add_unlock("thermal-mk02")
-]] --
+]]
+--
 
 -- This buffs a recipe by the same name in py high tech.
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "petroleum-gas2",
     categories = {"bio-reactor"},
@@ -1312,54 +1314,54 @@ RECIPE {
     order = "b1",
     icons = {
         {
-            icon = "__pyalternativeenergygraphics__/graphics/icons/reprocessing.png"
+            icon = "__pyalternativeenergygraphics__/graphics/icons/reprocessing.png",
         },
         {
             icon = "__pyhightechgraphics__/graphics/icons/bacteria-2.png",
             icon_size = 32,
-            scale = 0.7
+            scale = 0.7,
         },
-    }
+    },
 }
 
 -- STEAM CONVERSION
 -- transfer high temperature steam into low temperature steam based on the energy density, minus some percent due to the laws of thermodynamics or something
 for f, metatable in pairs{
-  steam = {base = "water", temps = {150, 250, 500, 1000, 2000}},
-  ["pressured-steam"] = {base = "pressured-water", temps = {1000, 2000, 3000, 4000, 5000}}
+    steam = {base = "water", temps = {150, 250, 500, 1000, 2000}},
+    ["pressured-steam"] = {base = "pressured-water", temps = {1000, 2000, 3000, 4000, 5000}},
 } do
-  local fluid = data.raw.fluid[f]
-  local base_temp = data.raw.fluid[metatable.base].default_temperature or 15
-  local steam_amount = 200
-  for i = 1, #metatable.temps - 1 do
-    local start_temp = metatable.temps[i+1]
-    local end_temp = metatable.temps[i]
-    local base_amount = steam_amount * (start_temp - end_temp) / (end_temp - base_temp)
-    RECIPE{
-      name = "cool-" .. fluid.name .. "-" .. start_temp .. "-to-" .. end_temp,
-      localised_name = {"recipe-name.steam-cooling-in-rhe", fluid.localised_name or {"fluid-name." .. fluid.name}, tostring(start_temp), tostring(end_temp)},
-      categories = {"heat-exchanger"},
-      enabled = false,
-      energy_required = 2,
-      ingredients = {
-        {type = "fluid", name = fluid.name, amount = steam_amount, minimum_temperature = start_temp},
-        {type = "fluid", name = metatable.base, amount = math.ceil(base_amount / 10) * 10}
-      },
-      results = {{type = "fluid", name = fluid.name, amount = steam_amount + math.floor(0.8 * base_amount / 10) * 10, temperature = end_temp}},
-      order = "c" .. i,
-      icons = {
-        {
-          icon = fluid.icon,
-          icon_size = fluid.icon_size
-        },
-        {
-          icon = "__base__/graphics/icons/signal/signal-thermometer-blue.png",
-          scale = 0.3,
-          shift = {-7, 7}
-        }
-      }
-    }--[[@as data.RecipePrototype]]:add_unlock("nonrenewable-mk0" .. (fluid.name == "steam" and math.max(i-1, 1) or i))
-  end
+    local fluid = data.raw.fluid[f]
+    local base_temp = data.raw.fluid[metatable.base].default_temperature or 15
+    local steam_amount = 200
+    for i = 1, #metatable.temps - 1 do
+        local start_temp = metatable.temps[i + 1]
+        local end_temp = metatable.temps[i]
+        local base_amount = steam_amount * (start_temp - end_temp) / (end_temp - base_temp)
+        RECIPE{
+            name = "cool-" .. fluid.name .. "-" .. start_temp .. "-to-" .. end_temp,
+            localised_name = {"recipe-name.steam-cooling-in-rhe", fluid.localised_name or {"fluid-name." .. fluid.name}, tostring(start_temp), tostring(end_temp)},
+            categories = {"heat-exchanger"},
+            enabled = false,
+            energy_required = 2,
+            ingredients = {
+                {type = "fluid", name = fluid.name,     amount = steam_amount,                    minimum_temperature = start_temp},
+                {type = "fluid", name = metatable.base, amount = math.ceil(base_amount / 10) * 10},
+            },
+            results = {{type = "fluid", name = fluid.name, amount = steam_amount + math.floor(0.8 * base_amount / 10) * 10, temperature = end_temp}},
+            order = "c" .. i,
+            icons = {
+                {
+                    icon = fluid.icon,
+                    icon_size = fluid.icon_size,
+                },
+                {
+                    icon = "__base__/graphics/icons/signal/signal-thermometer-blue.png",
+                    scale = 0.3,
+                    shift = {-7, 7},
+                },
+            },
+        } --[[@as data.RecipePrototype]]:add_unlock("nonrenewable-mk0" .. (fluid.name == "steam" and math.max(i - 1, 1) or i))
+    end
 end
 
 -- TODO subgroup, techs, locales

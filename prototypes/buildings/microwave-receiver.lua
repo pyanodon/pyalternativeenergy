@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "microwave-receiver",
     energy_required = 5,
@@ -16,11 +16,11 @@ RECIPE {
         {type = "item", name = "mechanical-parts-03",  amount = 4},
     },
     results = {
-        {type = "item", name = "microwave-receiver", amount = 1}
-    }
+        {type = "item", name = "microwave-receiver", amount = 1},
+    },
 }:add_unlock("microwave-receiver")
 
-ITEM {
+ITEM{
     type = "item",
     name = "microwave-receiver",
     icon = "__pyalternativeenergygraphics__/graphics/icons/microwave-receiver.png",
@@ -29,10 +29,10 @@ ITEM {
     subgroup = "py-alternativeenergy-special-buildings",
     order = "f",
     place_result = "microwave-receiver",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "electric-energy-interface",
     name = "microwave-receiver",
     icon = "__pyalternativeenergygraphics__/graphics/icons/microwave-receiver.png",
@@ -50,7 +50,7 @@ ENTITY {
         usage_priority = "primary-output",
         buffer_capacity = "5MJ",
         render_no_power_icon = false,
-        input_flow_limit = "0W"
+        input_flow_limit = "0W",
     },
     energy_production = "0MW",
     energy_usage = "0kW",
@@ -144,8 +144,8 @@ ENTITY {
                 draw_as_shadow = true,
                 run_mode = "forward-then-backward",
                 shift = util.by_pixel(176, 0),
-            }
-        }
+            },
+        },
     },
 
     impact_category = "metal-large",

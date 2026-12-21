@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "neutron-absorber-mk01",
     energy_required = 5,
@@ -16,11 +16,11 @@ RECIPE {
         {type = "item", name = "intermetallics",      amount = 20},
     },
     results = {
-        {type = "item", name = "neutron-absorber-mk01", amount = 1}
-    }
+        {type = "item", name = "neutron-absorber-mk01", amount = 1},
+    },
 }:add_unlock("uranium-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "neutron-absorber-mk02",
     energy_required = 5,
@@ -40,11 +40,11 @@ RECIPE {
         {type = "item", name = "self-assembly-monolayer", amount = 10},
     },
     results = {
-        {type = "item", name = "neutron-absorber-mk02", amount = 1}
-    }
+        {type = "item", name = "neutron-absorber-mk02", amount = 1},
+    },
 }:add_unlock("nuclear-power-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "neutron-absorber-mk03",
     energy_required = 5,
@@ -65,11 +65,11 @@ RECIPE {
 
     },
     results = {
-        {type = "item", name = "neutron-absorber-mk03", amount = 1}
-    }
+        {type = "item", name = "neutron-absorber-mk03", amount = 1},
+    },
 }:add_unlock("nuclear-power-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "neutron-absorber-mk04",
     energy_required = 5,
@@ -91,8 +91,8 @@ RECIPE {
         {type = "item", name = "mechanical-parts-04",     amount = 1},
     },
     results = {
-        {type = "item", name = "neutron-absorber-mk04", amount = 1}
-    }
+        {type = "item", name = "neutron-absorber-mk04", amount = 1},
+    },
 }:add_unlock("nuclear-power-mk04")
 
 for i = 1, 4 do
@@ -102,19 +102,19 @@ for i = 1, 4 do
     local icon = "__pyalternativeenergygraphics__/graphics/icons/" .. name .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
         icon_size = icon_size,
         flags = {},
-        subgroup = "py-alternativeenergy-buildings-mk0" ..i,
+        subgroup = "py-alternativeenergy-buildings-mk0" .. i,
         order = "ea",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -133,7 +133,7 @@ for i = 1, 4 do
             type = "fluid",
             effectivity = 1,
             emissions_per_minute = {
-                pollution = 0
+                pollution = 0,
             },
             destroy_non_fuel_fluid = false,
             fluid_box =
@@ -141,12 +141,12 @@ for i = 1, 4 do
                 volume = 200,
                 pipe_connections = {
                     {flow_direction = "input-output", position = {0, -1.0}, direction = defines.direction.north},
-                    {flow_direction = "input-output", position = {0, 1.0},  direction = defines.direction.south}
+                    {flow_direction = "input-output", position = {0, 1.0},  direction = defines.direction.south},
                 },
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 production_type = "input-output",
-                filter = "boric-acid"
+                filter = "boric-acid",
             },
             burns_fluid = false,
             scale_fluid_usage = false,
@@ -171,7 +171,7 @@ for i = 1, 4 do
                         run_mode = "forward-then-backward",
                         draw_as_glow = true,
                         scale = 0.5,
-                    }
+                    },
                 },
             },
             animation = {
@@ -202,7 +202,7 @@ for i = 1, 4 do
                         scale = 0.5,
                         draw_as_shadow = true,
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -214,12 +214,12 @@ for i = 1, 4 do
                 volume = 100,
                 pipe_connections = {
                     {flow_direction = "input-output", position = {1.0, 0.0},  direction = defines.direction.east},
-                    {flow_direction = "input-output", position = {-1.0, 0.0}, direction = defines.direction.west}
-                }
+                    {flow_direction = "input-output", position = {-1.0, 0.0}, direction = defines.direction.west},
+                },
             },
         },
         impact_category = "metal-large",
-        fast_replaceable_group = "neutron-absorber"
+        fast_replaceable_group = "neutron-absorber",
     }
 end
 
@@ -232,8 +232,8 @@ end
 -- mode B: the burner's speed is based on the (current fluid temp - default temperature)
 -- mode A is not viable as this would cause all fluid fuels to be burnable in the turd composter
 -- thus we must use mode B.
--- all recipes that produce sweet syrup cannot produce the fluid at default temp. 
+-- all recipes that produce sweet syrup cannot produce the fluid at default temp.
 
 data.raw.fluid["boric-acid"].default_temperature = 0
 data.raw.fluid["boric-acid"].max_temperature = 10
-data.raw.recipe["boric-acid"].results--[[@cast -?]][1]--[[@cast -?]].temperature = 10
+data.raw.recipe["boric-acid"].results --[[@cast -?]][1] --[[@cast -?]].temperature = 10

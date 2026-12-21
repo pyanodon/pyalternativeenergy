@@ -19,82 +19,82 @@ RECIPE("py-turbine"):remove_ingredient("gasturbinemk03") -- TODO: replace with s
 ITEM("py-turbine"):hide()
 
 RECIPE("automated-screener-mk01"):remove_unlock("machines-mk01"):add_unlock("copper-mk01")
-RECIPE("agitator-mk01"):add_ingredient {type = "item", name = "intermetallics", amount = 5}
-RECIPE("nmf-mk01"):add_ingredient {type = "item", name = "intermetallics", amount = 5}
+RECIPE("agitator-mk01"):add_ingredient{type = "item", name = "intermetallics", amount = 5}
+RECIPE("nmf-mk01"):add_ingredient{type = "item", name = "intermetallics", amount = 5}
 RECIPE("secondary-crusher-mk01"):remove_unlock("machines-mk01"):add_unlock("crusher-2") --:add_ingredient({type = "item", name = "intermetallics", amount = 8})
-RECIPE("thickener-mk01"):add_ingredient {type = "item", name = "intermetallics", amount = 7}
-RECIPE("gas-separator-mk01"):add_ingredient {type = "item", name = "intermetallics", amount = 10}
-RECIPE("hydrocyclone-mk01"):add_ingredient {type = "item", name = "intermetallics", amount = 10}:remove_unlock("advanced-mining-facilities"):add_unlock("iron-mk02")
+RECIPE("thickener-mk01"):add_ingredient{type = "item", name = "intermetallics", amount = 7}
+RECIPE("gas-separator-mk01"):add_ingredient{type = "item", name = "intermetallics", amount = 10}
+RECIPE("hydrocyclone-mk01"):add_ingredient{type = "item", name = "intermetallics", amount = 10}:remove_unlock("advanced-mining-facilities"):add_unlock("iron-mk02")
 --RECIPE("automated-screener-mk01"):add_ingredient({type = "item", name = "intermetallics", amount = 3})
-RECIPE("centrifugal-pan-mk01"):add_ingredient {type = "item", name = "intermetallics", amount = 10}
-RECIPE("compressor-mk01"):add_ingredient {type = "item", name = "intermetallics", amount = 6}
-RECIPE("jig-mk01"):add_ingredient {type = "item", name = "intermetallics", amount = 5}
-RECIPE("grease-table-mk01"):add_ingredient {type = "item", name = "intermetallics", amount = 7}
-RECIPE("mixer-mk01"):add_ingredient {type = "item", name = "intermetallics", amount = 5}
-RECIPE("py-heat-exchanger"):add_ingredient {type = "item", name = "intermetallics", amount = 5}:replace_ingredient("niobium-pipe", "pipe"):remove_unlock("machines-mk02"):add_unlock("nonrenewable-mk01"):add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}:remove_ingredient("py-asphalt")
+RECIPE("centrifugal-pan-mk01"):add_ingredient{type = "item", name = "intermetallics", amount = 10}
+RECIPE("compressor-mk01"):add_ingredient{type = "item", name = "intermetallics", amount = 6}
+RECIPE("jig-mk01"):add_ingredient{type = "item", name = "intermetallics", amount = 5}
+RECIPE("grease-table-mk01"):add_ingredient{type = "item", name = "intermetallics", amount = 7}
+RECIPE("mixer-mk01"):add_ingredient{type = "item", name = "intermetallics", amount = 5}
+RECIPE("py-heat-exchanger"):add_ingredient{type = "item", name = "intermetallics", amount = 5}:replace_ingredient("niobium-pipe", "pipe"):remove_unlock("machines-mk02"):add_unlock("nonrenewable-mk01"):add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}:remove_ingredient("py-asphalt")
 
 
-RECIPE("agitator-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 5}:add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}
-RECIPE("vacuum-pump-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 2}:add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}
-RECIPE("nmf-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 5}:add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}
-RECIPE("secondary-crusher-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 8}:add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}
-RECIPE("diamond-mine"):replace_ingredient("advanced-circuit", "electronic-circuit"):add_ingredient {type = "item", name = "mechanical-parts-02", amount = 2}
-RECIPE("thickener-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 7}:add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}
-RECIPE("gas-separator-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 10}:add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}
-RECIPE("hydrocyclone-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 10}:add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}
-RECIPE("automated-screener-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 3}:add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}
-RECIPE("centrifugal-pan-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 10}:add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}
-RECIPE("compressor-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 6}:add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}
-RECIPE("jig-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 5}:add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}
-RECIPE("grease-table-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 7}:add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}
-RECIPE("mixer-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 5}:add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}
-RECIPE("py-heat-exchanger-mk02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 5}
+RECIPE("agitator-mk02"):add_ingredient{type = "item", name = "self-assembly-monolayer", amount = 5}:add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}
+RECIPE("vacuum-pump-mk02"):add_ingredient{type = "item", name = "self-assembly-monolayer", amount = 2}:add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}
+RECIPE("nmf-mk02"):add_ingredient{type = "item", name = "self-assembly-monolayer", amount = 5}:add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}
+RECIPE("secondary-crusher-mk02"):add_ingredient{type = "item", name = "self-assembly-monolayer", amount = 8}:add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}
+RECIPE("diamond-mine"):replace_ingredient("advanced-circuit", "electronic-circuit"):add_ingredient{type = "item", name = "mechanical-parts-02", amount = 2}
+RECIPE("thickener-mk02"):add_ingredient{type = "item", name = "self-assembly-monolayer", amount = 7}:add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}
+RECIPE("gas-separator-mk02"):add_ingredient{type = "item", name = "self-assembly-monolayer", amount = 10}:add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}
+RECIPE("hydrocyclone-mk02"):add_ingredient{type = "item", name = "self-assembly-monolayer", amount = 10}:add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}
+RECIPE("automated-screener-mk02"):add_ingredient{type = "item", name = "self-assembly-monolayer", amount = 3}:add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}
+RECIPE("centrifugal-pan-mk02"):add_ingredient{type = "item", name = "self-assembly-monolayer", amount = 10}:add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}
+RECIPE("compressor-mk02"):add_ingredient{type = "item", name = "self-assembly-monolayer", amount = 6}:add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}
+RECIPE("jig-mk02"):add_ingredient{type = "item", name = "self-assembly-monolayer", amount = 5}:add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}
+RECIPE("grease-table-mk02"):add_ingredient{type = "item", name = "self-assembly-monolayer", amount = 7}:add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}
+RECIPE("mixer-mk02"):add_ingredient{type = "item", name = "self-assembly-monolayer", amount = 5}:add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}
+RECIPE("py-heat-exchanger-mk02"):add_ingredient{type = "item", name = "self-assembly-monolayer", amount = 5}
 
-RECIPE("agitator-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 5}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
-RECIPE("vacuum-pump-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 2}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
-RECIPE("mo-mine"):add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}
-RECIPE("nmf-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 5}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
-RECIPE("secondary-crusher-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 8}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
-RECIPE("thickener-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 7}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
-RECIPE("gas-separator-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 10}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
-RECIPE("hydrocyclone-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 10}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
-RECIPE("automated-screener-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 3}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
-RECIPE("centrifugal-pan-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 10}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
-RECIPE("regolite-mine"):add_ingredient {type = "item", name = "ns-material", amount = 10}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 2}
-RECIPE("compressor-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 6}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
-RECIPE("jig-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 5}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
-RECIPE("grease-table-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 7}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
-RECIPE("mixer-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 5}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}
-RECIPE("py-heat-exchanger-mk03"):add_ingredient {type = "item", name = "ns-material", amount = 5}
-RECIPE("fusion-reactor-mk01"):add_ingredient {type = "item", name = "ns-material", amount = 5}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 5}
+RECIPE("agitator-mk03"):add_ingredient{type = "item", name = "ns-material", amount = 5}:add_ingredient{type = "item", name = "mechanical-parts-02", amount = 1}
+RECIPE("vacuum-pump-mk03"):add_ingredient{type = "item", name = "ns-material", amount = 2}:add_ingredient{type = "item", name = "mechanical-parts-02", amount = 1}
+RECIPE("mo-mine"):add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}
+RECIPE("nmf-mk03"):add_ingredient{type = "item", name = "ns-material", amount = 5}:add_ingredient{type = "item", name = "mechanical-parts-02", amount = 1}
+RECIPE("secondary-crusher-mk03"):add_ingredient{type = "item", name = "ns-material", amount = 8}:add_ingredient{type = "item", name = "mechanical-parts-02", amount = 1}
+RECIPE("thickener-mk03"):add_ingredient{type = "item", name = "ns-material", amount = 7}:add_ingredient{type = "item", name = "mechanical-parts-02", amount = 1}
+RECIPE("gas-separator-mk03"):add_ingredient{type = "item", name = "ns-material", amount = 10}:add_ingredient{type = "item", name = "mechanical-parts-02", amount = 1}
+RECIPE("hydrocyclone-mk03"):add_ingredient{type = "item", name = "ns-material", amount = 10}:add_ingredient{type = "item", name = "mechanical-parts-02", amount = 1}
+RECIPE("automated-screener-mk03"):add_ingredient{type = "item", name = "ns-material", amount = 3}:add_ingredient{type = "item", name = "mechanical-parts-02", amount = 1}
+RECIPE("centrifugal-pan-mk03"):add_ingredient{type = "item", name = "ns-material", amount = 10}:add_ingredient{type = "item", name = "mechanical-parts-02", amount = 1}
+RECIPE("regolite-mine"):add_ingredient{type = "item", name = "ns-material", amount = 10}:add_ingredient{type = "item", name = "mechanical-parts-03", amount = 2}
+RECIPE("compressor-mk03"):add_ingredient{type = "item", name = "ns-material", amount = 6}:add_ingredient{type = "item", name = "mechanical-parts-02", amount = 1}
+RECIPE("jig-mk03"):add_ingredient{type = "item", name = "ns-material", amount = 5}:add_ingredient{type = "item", name = "mechanical-parts-02", amount = 1}
+RECIPE("grease-table-mk03"):add_ingredient{type = "item", name = "ns-material", amount = 7}:add_ingredient{type = "item", name = "mechanical-parts-02", amount = 1}
+RECIPE("mixer-mk03"):add_ingredient{type = "item", name = "ns-material", amount = 5}:add_ingredient{type = "item", name = "mechanical-parts-02", amount = 1}
+RECIPE("py-heat-exchanger-mk03"):add_ingredient{type = "item", name = "ns-material", amount = 5}
+RECIPE("fusion-reactor-mk01"):add_ingredient{type = "item", name = "ns-material", amount = 5}:add_ingredient{type = "item", name = "mechanical-parts-03", amount = 5}
 
-RECIPE("agitator-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 5}:add_ingredient {type = "item", name = "sc-engine", amount = 2}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
-RECIPE("vacuum-pump-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 2}:add_ingredient {type = "item", name = "sc-engine", amount = 1}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
-RECIPE("nmf-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 5}:add_ingredient {type = "item", name = "sc-engine", amount = 2}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
-RECIPE("secondary-crusher-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 8}:add_ingredient {type = "item", name = "sc-engine", amount = 3}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
-RECIPE("thickener-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 7}:add_ingredient {type = "item", name = "sc-engine", amount = 3}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
-RECIPE("gas-separator-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 10}:add_ingredient {type = "item", name = "sc-engine", amount = 3}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
-RECIPE("hydrocyclone-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 10}:add_ingredient {type = "item", name = "sc-engine", amount = 3}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
-RECIPE("automated-screener-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 3}:add_ingredient {type = "item", name = "sc-engine", amount = 1}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
-RECIPE("centrifugal-pan-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 10}:add_ingredient {type = "item", name = "sc-engine", amount = 3}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
-RECIPE("compressor-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 6}:add_ingredient {type = "item", name = "sc-engine", amount = 2}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
-RECIPE("jig-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 5}:add_ingredient {type = "item", name = "sc-engine", amount = 1}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
-RECIPE("grease-table-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 7}:add_ingredient {type = "item", name = "sc-engine", amount = 2}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
-RECIPE("mixer-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 5}:add_ingredient {type = "item", name = "sc-engine", amount = 1}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
-RECIPE("fusion-reactor-mk02"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 5}:add_ingredient {type = "item", name = "sc-engine", amount = 2}:add_ingredient {type = "item", name = "mechanical-parts-04", amount = 5}
-RECIPE("py-heat-exchanger-mk04"):add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 5}:add_ingredient {type = "item", name = "sc-engine", amount = 1}
+RECIPE("agitator-mk04"):add_ingredient{type = "item", name = "metastable-quasicrystal", amount = 5}:add_ingredient{type = "item", name = "sc-engine", amount = 2}:add_ingredient{type = "item", name = "mechanical-parts-03", amount = 1}
+RECIPE("vacuum-pump-mk04"):add_ingredient{type = "item", name = "metastable-quasicrystal", amount = 2}:add_ingredient{type = "item", name = "sc-engine", amount = 1}:add_ingredient{type = "item", name = "mechanical-parts-03", amount = 1}
+RECIPE("nmf-mk04"):add_ingredient{type = "item", name = "metastable-quasicrystal", amount = 5}:add_ingredient{type = "item", name = "sc-engine", amount = 2}:add_ingredient{type = "item", name = "mechanical-parts-03", amount = 1}
+RECIPE("secondary-crusher-mk04"):add_ingredient{type = "item", name = "metastable-quasicrystal", amount = 8}:add_ingredient{type = "item", name = "sc-engine", amount = 3}:add_ingredient{type = "item", name = "mechanical-parts-03", amount = 1}
+RECIPE("thickener-mk04"):add_ingredient{type = "item", name = "metastable-quasicrystal", amount = 7}:add_ingredient{type = "item", name = "sc-engine", amount = 3}:add_ingredient{type = "item", name = "mechanical-parts-03", amount = 1}
+RECIPE("gas-separator-mk04"):add_ingredient{type = "item", name = "metastable-quasicrystal", amount = 10}:add_ingredient{type = "item", name = "sc-engine", amount = 3}:add_ingredient{type = "item", name = "mechanical-parts-03", amount = 1}
+RECIPE("hydrocyclone-mk04"):add_ingredient{type = "item", name = "metastable-quasicrystal", amount = 10}:add_ingredient{type = "item", name = "sc-engine", amount = 3}:add_ingredient{type = "item", name = "mechanical-parts-03", amount = 1}
+RECIPE("automated-screener-mk04"):add_ingredient{type = "item", name = "metastable-quasicrystal", amount = 3}:add_ingredient{type = "item", name = "sc-engine", amount = 1}:add_ingredient{type = "item", name = "mechanical-parts-03", amount = 1}
+RECIPE("centrifugal-pan-mk04"):add_ingredient{type = "item", name = "metastable-quasicrystal", amount = 10}:add_ingredient{type = "item", name = "sc-engine", amount = 3}:add_ingredient{type = "item", name = "mechanical-parts-03", amount = 1}
+RECIPE("compressor-mk04"):add_ingredient{type = "item", name = "metastable-quasicrystal", amount = 6}:add_ingredient{type = "item", name = "sc-engine", amount = 2}:add_ingredient{type = "item", name = "mechanical-parts-03", amount = 1}
+RECIPE("jig-mk04"):add_ingredient{type = "item", name = "metastable-quasicrystal", amount = 5}:add_ingredient{type = "item", name = "sc-engine", amount = 1}:add_ingredient{type = "item", name = "mechanical-parts-03", amount = 1}
+RECIPE("grease-table-mk04"):add_ingredient{type = "item", name = "metastable-quasicrystal", amount = 7}:add_ingredient{type = "item", name = "sc-engine", amount = 2}:add_ingredient{type = "item", name = "mechanical-parts-03", amount = 1}
+RECIPE("mixer-mk04"):add_ingredient{type = "item", name = "metastable-quasicrystal", amount = 5}:add_ingredient{type = "item", name = "sc-engine", amount = 1}:add_ingredient{type = "item", name = "mechanical-parts-03", amount = 1}
+RECIPE("fusion-reactor-mk02"):add_ingredient{type = "item", name = "metastable-quasicrystal", amount = 5}:add_ingredient{type = "item", name = "sc-engine", amount = 2}:add_ingredient{type = "item", name = "mechanical-parts-04", amount = 5}
+RECIPE("py-heat-exchanger-mk04"):add_ingredient{type = "item", name = "metastable-quasicrystal", amount = 5}:add_ingredient{type = "item", name = "sc-engine", amount = 1}
 
-RECIPE("centrifuge-mk03"):add_ingredient {type = "item", name = "nbti-alloy", amount = 50}:add_ingredient {type = "item", name = "py-heat-exchanger", amount = 1}
-RECIPE("centrifuge-mk04"):add_ingredient {type = "item", name = "wall-shield", amount = 5}:add_ingredient {type = "item", name = "science-coating", amount = 10}:add_ingredient {type = "item", name = "control-unit", amount = 5}
+RECIPE("centrifuge-mk03"):add_ingredient{type = "item", name = "nbti-alloy", amount = 50}:add_ingredient{type = "item", name = "py-heat-exchanger", amount = 1}
+RECIPE("centrifuge-mk04"):add_ingredient{type = "item", name = "wall-shield", amount = 5}:add_ingredient{type = "item", name = "science-coating", amount = 10}:add_ingredient{type = "item", name = "control-unit", amount = 5}
 
 --RECIPES
 
-RECIPE("control-unit"):add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}:replace_ingredient("fuelrod-mk01", "fuelrod-mk02")
-RECIPE("sc-unit"):add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}
-RECIPE("blanket"):add_ingredient {type = "item", name = "lithium", amount = 5}
-RECIPE("magnetic-core"):add_ingredient {type = "item", name = "battery", amount = 1}
-RECIPE("sc-unit"):add_ingredient {type = "item", name = "hts-coil", amount = 6}
-RECIPE("production-science-pack"):add_ingredient {type = "item", name = "ns-material", amount = 1}
+RECIPE("control-unit"):add_ingredient{type = "item", name = "mechanical-parts-02", amount = 1}:replace_ingredient("fuelrod-mk01", "fuelrod-mk02")
+RECIPE("sc-unit"):add_ingredient{type = "item", name = "mechanical-parts-03", amount = 1}
+RECIPE("blanket"):add_ingredient{type = "item", name = "lithium", amount = 5}
+RECIPE("magnetic-core"):add_ingredient{type = "item", name = "battery", amount = 1}
+RECIPE("sc-unit"):add_ingredient{type = "item", name = "hts-coil", amount = 6}
+RECIPE("production-science-pack"):add_ingredient{type = "item", name = "ns-material", amount = 1}
 
 RECIPE("purified-air"):remove_unlock("semiconductor-doping-mk02"):add_unlock("helium-processing")
 RECIPE("cool-air"):remove_unlock("semiconductor-doping-mk02"):add_unlock("helium-processing")
@@ -116,7 +116,7 @@ RECIPE("steam-exchange3"):remove_unlock("fusion-mk03"):hide()
 RECIPE("steam-exchange4"):remove_unlock("fusion-mk04"):hide()
 RECIPE("steam-exchange5"):remove_unlock("fusion-mk04"):add_unlock("fusion-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fusion-reactor-mk01",
     energy_required = 5,
@@ -127,14 +127,14 @@ RECIPE {
         {type = "item", name = "blanket",          amount = 440},
         {type = "item", name = "divertor",         amount = 54},
         {type = "item", name = "sc-unit",          amount = 2500},
-        {type = "item", name = "wall-shield",      amount = 9000}
+        {type = "item", name = "wall-shield",      amount = 9000},
     },
     results = {
-        {type = "item", name = "fusion-reactor-mk01", amount = 1}
+        {type = "item", name = "fusion-reactor-mk01", amount = 1},
     },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fusion-reactor-mk02",
     energy_required = 5,
@@ -144,7 +144,7 @@ RECIPE {
         {type = "item", name = "reinforced-wall-shield", amount = 2000},
     },
     results = {
-        {type = "item", name = "fusion-reactor-mk02", amount = 1}
+        {type = "item", name = "fusion-reactor-mk02", amount = 1},
     },
 }
 
@@ -154,7 +154,7 @@ RECIPE("heavy-water"):remove_unlock("fusion-mk01"):hide()
 
 data.raw["assembling-machine"]["fusion-reactor-mk02"].crafting_categories = {"fusion-01", "fusion-02"}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "liquid-helium",
     categories = {"compressor"},
@@ -163,11 +163,11 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "helium",   amount = 100},
         {type = "fluid", name = "water",    amount = 600},
-        {type = "fluid", name = "gasoline", amount = 5}
+        {type = "fluid", name = "gasoline", amount = 5},
     },
     results = {
         {type = "fluid", name = "liquid-helium", amount = 10},
-        {type = "fluid", name = "steam",         amount = 600, temperature = 150}
+        {type = "fluid", name = "steam",         amount = 600, temperature = 150},
     },
     main_product = "liquid-helium",
 }
@@ -179,7 +179,7 @@ RECIPE {
 --water + phosphorus pentasulfide = hydrogen sulfide + phosphoric acid
 --P4S10 + 16 H2O → 4 H3PO4 + 10 H2S
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hydrogen-sulfide",
     categories = {"chemistry"},
@@ -187,16 +187,16 @@ RECIPE {
     energy_required = 60,
     ingredients = {
         {type = "item",  name = "p2s5",  amount = 20},
-        {type = "fluid", name = "water", amount = 160}
+        {type = "fluid", name = "water", amount = 160},
     },
     results = {
         {type = "fluid", name = "phosphoric-acid",  amount = 80},
-        {type = "fluid", name = "hydrogen-sulfide", amount = 200}
+        {type = "fluid", name = "hydrogen-sulfide", amount = 200},
     },
-    main_product = "hydrogen-sulfide"
+    main_product = "hydrogen-sulfide",
 }:add_unlock("fusion-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "deuterium-sulfide",
     categories = {"gas-separator"},
@@ -204,16 +204,16 @@ RECIPE {
     energy_required = 60,
     ingredients = {
         {type = "fluid", name = "water",            amount = 500, minimum_temperature = 150, ignored_by_stats = 480},
-        {type = "fluid", name = "hydrogen-sulfide", amount = 400}
+        {type = "fluid", name = "hydrogen-sulfide", amount = 400},
     },
     results = {
         {type = "fluid", name = "water",             amount = 480, temperature = 125, ignored_by_stats = 480, ignored_by_productivity = 480},
-        {type = "fluid", name = "deuterium-sulfide", amount = 400}
+        {type = "fluid", name = "deuterium-sulfide", amount = 400},
     },
-    main_product = "deuterium-sulfide"
+    main_product = "deuterium-sulfide",
 }:add_unlock("fusion-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "enriched-water",
     categories = {"compressor"},
@@ -221,16 +221,16 @@ RECIPE {
     energy_required = 60,
     ingredients = {
         {type = "fluid", name = "deuterium-sulfide", amount = 200},
-        {type = "fluid", name = "water",             amount = 1000, maximum_temperature = 101}
+        {type = "fluid", name = "water",             amount = 1000, maximum_temperature = 101},
     },
     results = {
         {type = "fluid", name = "enriched-water",   amount = 1000},
         {type = "fluid", name = "hydrogen-sulfide", amount = 160},
     },
-    main_product = "enriched-water"
+    main_product = "enriched-water",
 }:add_unlock("fusion-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "enriched-water-distillation",
     categories = {"distilator"},
@@ -238,16 +238,16 @@ RECIPE {
     energy_required = 15,
     ingredients = {
         {type = "fluid", name = "vacuum",         amount = 400},
-        {type = "fluid", name = "enriched-water", amount = 200}
+        {type = "fluid", name = "enriched-water", amount = 200},
     },
     results = {
         {type = "fluid", name = "water",       amount = 175, temperature = 125},
         {type = "fluid", name = "heavy-water", amount = 25},
     },
-    main_product = "heavy-water"
+    main_product = "heavy-water",
 }:add_unlock("fusion-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "deuterium",
     categories = {"electrolyzer"},
@@ -258,12 +258,12 @@ RECIPE {
     },
     results = {
         {type = "fluid", name = "deuterium", amount = 200},
-        {type = "fluid", name = "oxygen",    amount = 100}
+        {type = "fluid", name = "oxygen",    amount = 100},
     },
-    main_product = "deuterium"
+    main_product = "deuterium",
 }:add_unlock("fusion-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dt-fusion",
     categories = {"fusion-01"},
@@ -274,7 +274,7 @@ RECIPE {
         {type = "fluid", name = "water",           amount = 10000},
         {type = "fluid", name = "deuterium",       amount = 50},
         {type = "fluid", name = "tritium",         amount = 50,   ignored_by_stats = 50},
-        {type = "fluid", name = "liquid-nitrogen", amount = 30}
+        {type = "fluid", name = "liquid-nitrogen", amount = 30},
     },
     results = {
         {type = "fluid", name = "critical-steam", amount = 10000, temperature = 5000},
@@ -289,7 +289,7 @@ RECIPE {
     order = "e",
 }:remove_unlock("fusion-mk02"):add_unlock("fusion-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "deuterium-fusion",
     categories = {"fusion-01"},
@@ -313,7 +313,7 @@ RECIPE {
     order = "e",
 }:remove_unlock("fusion-mk01"):add_unlock("fusion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dt-he3",
     categories = {"fusion-02"},
@@ -322,7 +322,7 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "deuterium",     amount = 50},
         {type = "fluid", name = "helium3",       amount = 50},
-        {type = "fluid", name = "liquid-helium", amount = 35}
+        {type = "fluid", name = "liquid-helium", amount = 35},
     },
     results = {
         {type = "fluid", name = "neutron", amount = 7500, temperature = 3000},
@@ -336,7 +336,7 @@ RECIPE {
     order = "e",
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "b-h",
     categories = {"fusion-02"},
@@ -345,11 +345,11 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "proton",        amount = 20},
         {type = "item",  name = "boron",         amount = 20},
-        {type = "fluid", name = "liquid-helium", amount = 10}
+        {type = "fluid", name = "liquid-helium", amount = 10},
     },
     results = {
         {type = "fluid", name = "neutron", amount = 10000, temperature = 4000},
-        {type = "fluid", name = "helium",  amount = 160}
+        {type = "fluid", name = "helium",  amount = 160},
     },
     --main_product= "blanket",
     icon = "__pyfusionenergygraphics__/graphics/icons/fusion-bh.png",
@@ -383,7 +383,8 @@ RECIPE {
     subgroup = 'py-fusion-items',
     order = 'e',
 }
-]] --
+]]
+--
 
 --pyFE--
 data.raw["assembling-machine"]["agitator-mk01"].energy_usage = "1MW"

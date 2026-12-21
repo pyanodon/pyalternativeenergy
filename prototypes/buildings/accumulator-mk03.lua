@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "accumulator-mk03",
     energy_required = 1,
@@ -15,10 +15,10 @@ RECIPE {
     },
     results = {
         {type = "item", name = "accumulator-mk03", amount = 1},
-    }
+    },
 }:add_unlock("py-accumulator-mk03")
 
-ITEM {
+ITEM{
     type = "item",
     name = "accumulator-mk03",
     icon = "__pyalternativeenergygraphics__/graphics/icons/accumulator-mk03.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-electric",
     order = "a",
     place_result = "accumulator-mk03",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ENTITY {
+ENTITY{
     type = "accumulator",
     name = "accumulator-mk03",
     icon = "__pyalternativeenergygraphics__/graphics/icons/accumulator-mk03.png",
@@ -46,7 +46,7 @@ ENTITY {
         buffer_capacity = "150GJ",
         usage_priority = "tertiary",
         input_flow_limit = "5GW",
-        output_flow_limit = "5GW"
+        output_flow_limit = "5GW",
     },
     tall = true,
     chargable_graphics = {
@@ -59,7 +59,7 @@ ENTITY {
                     line_length = 1,
                     --blend_mode = "additive",
                     --draw_as_glow = true,
-                    shift = util.by_pixel(0, -64)
+                    shift = util.by_pixel(0, -64),
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/accumulator-mk03/idle.png",
@@ -68,7 +68,7 @@ ENTITY {
                     line_length = 1,
                     --blend_mode = "additive",
                     draw_as_glow = true,
-                    shift = util.by_pixel(0, -112)
+                    shift = util.by_pixel(0, -112),
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/accumulator-mk03/sh.png",
@@ -77,9 +77,9 @@ ENTITY {
                     line_length = 1,
                     --blend_mode = "multiplicative",
                     draw_as_shadow = true,
-                    shift = util.by_pixel(16, -0)
+                    shift = util.by_pixel(16, -0),
                 },
-            }
+            },
         },
         charge_animation = {
             layers = {
@@ -93,7 +93,7 @@ ENTITY {
                     animation_speed = 0.3,
                     --blend_mode = "additive",
                     --draw_as_glow = true,
-                    shift = util.by_pixel(0, -64)
+                    shift = util.by_pixel(0, -64),
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/accumulator-mk03/charging.png",
@@ -103,7 +103,7 @@ ENTITY {
                     frame_count = 25,
                     shift = util.by_pixel(0, -112),
                     draw_as_glow = true,
-                    animation_speed = 0.3
+                    animation_speed = 0.3,
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/accumulator-mk03/sh.png",
@@ -115,7 +115,7 @@ ENTITY {
                     animation_speed = 0.3,
                     --blend_mode = "multiplicative",
                     draw_as_shadow = true,
-                    shift = util.by_pixel(16, -0)
+                    shift = util.by_pixel(16, -0),
                 },
             },
         },
@@ -133,7 +133,7 @@ ENTITY {
                     animation_speed = 0.3,
                     --blend_mode = "additive",
                     --draw_as_glow = true,
-                    shift = util.by_pixel(0, -64)
+                    shift = util.by_pixel(0, -64),
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/accumulator-mk03/discharging.png",
@@ -155,7 +155,7 @@ ENTITY {
                     animation_speed = 0.3,
                     --blend_mode = "multiplicative",
                     draw_as_shadow = true,
-                    shift = util.by_pixel(16, -0)
+                    shift = util.by_pixel(16, -0),
                 },
             },
         },
@@ -166,28 +166,28 @@ ENTITY {
     working_sound = {
         sound = {
             filename = "__pyalternativeenergygraphics__/sounds/accumulator-mk03.ogg",
-            volume = 0.6
+            volume = 0.6,
         },
         idle_sound = {
             filename = "__base__/sound/accumulator-idle.ogg",
-            volume = 0.4
+            volume = 0.4,
         },
-        max_sounds_per_prototype = 5
+        max_sounds_per_prototype = 5,
     },
     circuit_connector = {
         points = {
             shadow = {
                 red = {0.984375, 1.10938},
-                green = {0.890625, 1.10938}
+                green = {0.890625, 1.10938},
             },
             wire = {
                 red = {0.6875, 0.59375},
-                green = {0.6875, 0.71875}
-            }
+                green = {0.6875, 0.71875},
+            },
         },
-        sprites = _G.circuit_connector_definitions["accumulator"].sprites
+        sprites = _G.circuit_connector_definitions["accumulator"].sprites,
     },
     circuit_wire_max_distance = 9,
     default_output_signal = {type = "virtual", name = "signal-A"},
-    fast_replaceable_group = "py-accumulator"
+    fast_replaceable_group = "py-accumulator",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ree-mining-drill-mk01",
     energy_required = 0.5,
@@ -10,11 +10,11 @@ RECIPE {
         {type = "item", name = "steel-plate",           amount = 20},
     },
     results = {
-        {type = "item", name = "ree-mining-drill-mk01", amount = 1}
-    }
+        {type = "item", name = "ree-mining-drill-mk01", amount = 1},
+    },
 }:add_unlock("rare-earth-tech")
 
-ITEM {
+ITEM{
     type = "item",
     name = "ree-mining-drill-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/ree-mining-drill-mk01.png",
@@ -23,10 +23,10 @@ ITEM {
     subgroup = "py-alternativeenergy-buildings-mk01",
     order = "b",
     place_result = "ree-mining-drill-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "ree-mining-drill-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/ree-mining-drill-mk01.png",
@@ -47,7 +47,7 @@ ENTITY {
         pipe_connections = {
             {flow_direction = "input-output", position = {-2.0, 2}, direction = defines.direction.west},
             {flow_direction = "input-output", position = {2.0, 2},  direction = defines.direction.east},
-        }
+        },
     },
     module_slots = 0,
     --allowed_effects = {"consumption", "speed", "pollution"},
@@ -56,7 +56,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.06
+            pollution = 0.06,
         },
     },
     energy_usage = "600kW",
@@ -65,7 +65,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["ree-mining-drill-mkxx"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -91,12 +91,12 @@ ENTITY {
                     animation_speed = 0.3,
                     shift = util.by_pixel(8, 5),
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pycoalprocessinggraphics__/sounds/borax-mine.ogg"},
         idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/borax-mine.ogg", volume = 0.3},
-    }
+    },
 }

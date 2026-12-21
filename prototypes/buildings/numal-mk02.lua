@@ -1,6 +1,6 @@
 local MODULE_SLOTS = 12
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "numal-reef-mk02",
     energy_required = 1,
@@ -20,10 +20,10 @@ RECIPE {
         {type = "item", name = "mechanical-parts-02", amount = 2},
         {type = "item", name = "plastic-bar",         amount = 200},
     },
-    results = {{type = "item", name = "numal-reef-mk02", amount = 1}}
+    results = {{type = "item", name = "numal-reef-mk02", amount = 1}},
 }:add_unlock("numal-mk02")
 
-ITEM {
+ITEM{
     type = "item",
     name = "numal-reef-mk02",
     icon = "__pyalternativeenergygraphics__/graphics/icons/numal-mk02.png",
@@ -32,10 +32,10 @@ ITEM {
     subgroup = "py-alienlife-farm-buildings-mk02",
     order = "a",
     place_result = "numal-reef-mk02",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "numal-reef-mk02",
     icon = "__pyalternativeenergygraphics__/graphics/icons/numal-mk02.png",
@@ -62,8 +62,8 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 1
-        }
+            pollution = 1,
+        },
     },
     energy_usage = "700kW",
     graphics_set = {
@@ -78,7 +78,7 @@ ENTITY {
                         repeat_count = 150,
                         line_length = 1,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(0, -32)
+                        shift = util.by_pixel(0, -32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/north/raw-bot.png",
@@ -87,7 +87,7 @@ ENTITY {
                         frame_count = 150,
                         line_length = 20,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(64, 48)
+                        shift = util.by_pixel(64, 48),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/north/raw-top.png",
@@ -96,7 +96,7 @@ ENTITY {
                         frame_count = 150,
                         line_length = 20,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-80, 16)
+                        shift = util.by_pixel(-80, 16),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/north/raw-mask.png",
@@ -137,7 +137,7 @@ ENTITY {
                         repeat_count = 150,
                         line_length = 1,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(0, -32)
+                        shift = util.by_pixel(0, -32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/north/ao-bot.png",
@@ -146,7 +146,7 @@ ENTITY {
                         frame_count = 150,
                         line_length = 20,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(64, 48)
+                        shift = util.by_pixel(64, 48),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/north/ao-top.png",
@@ -155,7 +155,7 @@ ENTITY {
                         frame_count = 150,
                         line_length = 20,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-64, 32)
+                        shift = util.by_pixel(-64, 32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/north/l-bot.png",
@@ -166,7 +166,7 @@ ENTITY {
                         line_length = 16,
                         draw_as_glow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(64, 32)
+                        shift = util.by_pixel(64, 32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/north/l-top.png",
@@ -177,7 +177,7 @@ ENTITY {
                         line_length = 16,
                         draw_as_glow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-80, 16)
+                        shift = util.by_pixel(-80, 16),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/north/dome.png",
@@ -187,7 +187,7 @@ ENTITY {
                         repeat_count = 150,
                         line_length = 1,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(0, -32)
+                        shift = util.by_pixel(0, -32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/north/sh.png",
@@ -198,7 +198,7 @@ ENTITY {
                         line_length = 1,
                         draw_as_shadow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(0, -32)
+                        shift = util.by_pixel(0, -32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/north/sh-bot.png",
@@ -209,7 +209,7 @@ ENTITY {
                         line_length = 16,
                         draw_as_shadow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(80, 80)
+                        shift = util.by_pixel(80, 80),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/north/sh-top.png",
@@ -220,9 +220,9 @@ ENTITY {
                         line_length = 16,
                         draw_as_shadow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-64, 80)
-                    }
-                }
+                        shift = util.by_pixel(-64, 80),
+                    },
+                },
             },
             south = {
                 layers = {
@@ -234,7 +234,7 @@ ENTITY {
                         repeat_count = 150,
                         line_length = 1,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(0, -0)
+                        shift = util.by_pixel(0, -0),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/south/raw-bot.png",
@@ -243,7 +243,7 @@ ENTITY {
                         frame_count = 150,
                         line_length = 20,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-64, -96)
+                        shift = util.by_pixel(-64, -96),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/south/raw-top.png",
@@ -252,7 +252,7 @@ ENTITY {
                         frame_count = 150,
                         line_length = 20,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(80, -112)
+                        shift = util.by_pixel(80, -112),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/south/raw-mask.png",
@@ -293,7 +293,7 @@ ENTITY {
                         repeat_count = 150,
                         line_length = 1,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(0, -0)
+                        shift = util.by_pixel(0, -0),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/south/ao-bot.png",
@@ -302,7 +302,7 @@ ENTITY {
                         frame_count = 150,
                         line_length = 20,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-64, -96)
+                        shift = util.by_pixel(-64, -96),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/south/ao-top.png",
@@ -311,7 +311,7 @@ ENTITY {
                         frame_count = 150,
                         line_length = 20,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(80, -112)
+                        shift = util.by_pixel(80, -112),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/south/l-bot.png",
@@ -322,7 +322,7 @@ ENTITY {
                         line_length = 16,
                         draw_as_glow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-80, -96)
+                        shift = util.by_pixel(-80, -96),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/south/l-top.png",
@@ -333,7 +333,7 @@ ENTITY {
                         line_length = 16,
                         draw_as_glow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(80, -128)
+                        shift = util.by_pixel(80, -128),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/south/dome.png",
@@ -343,7 +343,7 @@ ENTITY {
                         repeat_count = 150,
                         line_length = 1,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(0, -0)
+                        shift = util.by_pixel(0, -0),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/south/sh.png",
@@ -354,7 +354,7 @@ ENTITY {
                         line_length = 1,
                         draw_as_shadow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(0, -0)
+                        shift = util.by_pixel(0, -0),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/south/sh-bot.png",
@@ -365,7 +365,7 @@ ENTITY {
                         line_length = 20,
                         draw_as_shadow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-80, -64)
+                        shift = util.by_pixel(-80, -64),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/south/sh-top.png",
@@ -376,9 +376,9 @@ ENTITY {
                         line_length = 20,
                         draw_as_shadow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(96, -87)
-                    }
-                }
+                        shift = util.by_pixel(96, -87),
+                    },
+                },
             },
             west = {
                 layers = {
@@ -390,7 +390,7 @@ ENTITY {
                         repeat_count = 150,
                         line_length = 1,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-0, -32)
+                        shift = util.by_pixel(-0, -32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/east/raw-anim.png",
@@ -399,7 +399,7 @@ ENTITY {
                         frame_count = 150,
                         line_length = 20,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(64, -48)
+                        shift = util.by_pixel(64, -48),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/east/raw-mask.png",
@@ -430,7 +430,7 @@ ENTITY {
                         repeat_count = 150,
                         line_length = 1,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-0, -32)
+                        shift = util.by_pixel(-0, -32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/east/ao.png",
@@ -439,7 +439,7 @@ ENTITY {
                         frame_count = 150,
                         line_length = 20,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(64, -48)
+                        shift = util.by_pixel(64, -48),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/east/l-bot.png",
@@ -450,7 +450,7 @@ ENTITY {
                         line_length = 20,
                         draw_as_glow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(64, 32)
+                        shift = util.by_pixel(64, 32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/east/l-up.png",
@@ -461,7 +461,7 @@ ENTITY {
                         line_length = 20,
                         draw_as_glow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(64, -128)
+                        shift = util.by_pixel(64, -128),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/east/dome.png",
@@ -471,7 +471,7 @@ ENTITY {
                         repeat_count = 150,
                         line_length = 1,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-0, -32)
+                        shift = util.by_pixel(-0, -32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/east/sh.png",
@@ -482,7 +482,7 @@ ENTITY {
                         line_length = 1,
                         draw_as_shadow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-0, -32)
+                        shift = util.by_pixel(-0, -32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/east/sh-bot.png",
@@ -493,7 +493,7 @@ ENTITY {
                         line_length = 10,
                         draw_as_shadow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(80, 80)
+                        shift = util.by_pixel(80, 80),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/east/sh-top.png",
@@ -504,9 +504,9 @@ ENTITY {
                         line_length = 20,
                         draw_as_shadow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(80, -80)
-                    }
-                }
+                        shift = util.by_pixel(80, -80),
+                    },
+                },
             },
             east = {
                 layers = {
@@ -518,7 +518,7 @@ ENTITY {
                         repeat_count = 150,
                         line_length = 1,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(0, -32)
+                        shift = util.by_pixel(0, -32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/west/raw-bot.png",
@@ -527,7 +527,7 @@ ENTITY {
                         frame_count = 150,
                         line_length = 20,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-64, 32)
+                        shift = util.by_pixel(-64, 32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/west/raw-top.png",
@@ -536,7 +536,7 @@ ENTITY {
                         frame_count = 150,
                         line_length = 20,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-64, -112)
+                        shift = util.by_pixel(-64, -112),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/west/raw-mask.png",
@@ -577,7 +577,7 @@ ENTITY {
                         repeat_count = 150,
                         line_length = 1,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(0, -32)
+                        shift = util.by_pixel(0, -32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/west/ao-bot.png",
@@ -586,7 +586,7 @@ ENTITY {
                         frame_count = 150,
                         line_length = 20,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-64, 32)
+                        shift = util.by_pixel(-64, 32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/west/ao-top.png",
@@ -595,7 +595,7 @@ ENTITY {
                         frame_count = 150,
                         line_length = 20,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-64, -112)
+                        shift = util.by_pixel(-64, -112),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/west/l-bot.png",
@@ -606,7 +606,7 @@ ENTITY {
                         line_length = 20,
                         draw_as_glow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-64, 32)
+                        shift = util.by_pixel(-64, 32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/west/l-top.png",
@@ -617,7 +617,7 @@ ENTITY {
                         line_length = 20,
                         draw_as_glow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-64, -144)
+                        shift = util.by_pixel(-64, -144),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/west/dome.png",
@@ -627,7 +627,7 @@ ENTITY {
                         repeat_count = 150,
                         line_length = 1,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(0, -32)
+                        shift = util.by_pixel(0, -32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/west/sh.png",
@@ -638,7 +638,7 @@ ENTITY {
                         line_length = 1,
                         draw_as_shadow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(0, -32)
+                        shift = util.by_pixel(0, -32),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/west/sh-bot.png",
@@ -649,7 +649,7 @@ ENTITY {
                         line_length = 20,
                         draw_as_shadow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-64, 80)
+                        shift = util.by_pixel(-64, 80),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/numal/west/sh-top.png",
@@ -660,58 +660,58 @@ ENTITY {
                         line_length = 20,
                         draw_as_shadow = true,
                         animation_speed = 0.5,
-                        shift = util.by_pixel(-48, -80)
-                    }
-                }
-            }
+                        shift = util.by_pixel(-48, -80),
+                    },
+                },
+            },
         },
-		working_visualisations = {
-			{
-				north_animation = {
+        working_visualisations = {
+            {
+                north_animation = {
 
-					filename = "__pyalternativeenergygraphics__/graphics/entity/numal/north/all.png",
-					frame_count = 150,
-					line_length = 15,
-					width = 192,
-					height = 192,
-					shift = util.by_pixel(16, -76),
-					animation_speed = 0.4
+                    filename = "__pyalternativeenergygraphics__/graphics/entity/numal/north/all.png",
+                    frame_count = 150,
+                    line_length = 15,
+                    width = 192,
+                    height = 192,
+                    shift = util.by_pixel(16, -76),
+                    animation_speed = 0.4,
 
-				},
-				south_animation = {
-					filename = "__pyalternativeenergygraphics__/graphics/entity/numal/south/all.png",
-					frame_count = 150,
-					line_length = 15,
-					width = 160,
-					height = 192,
-					shift = util.by_pixel(0, -16),
-					animation_speed = 0.4
-				},
-				west_animation = {
+                },
+                south_animation = {
+                    filename = "__pyalternativeenergygraphics__/graphics/entity/numal/south/all.png",
+                    frame_count = 150,
+                    line_length = 15,
+                    width = 160,
+                    height = 192,
+                    shift = util.by_pixel(0, -16),
+                    animation_speed = 0.4,
+                },
+                west_animation = {
 
-					filename = "__pyalternativeenergygraphics__/graphics/entity/numal/east/all.png",
-					frame_count = 150,
-					line_length = 15,
-					width = 192,
-					height = 192,
-					shift = util.by_pixel(-48, -48),
-					animation_speed = 0.4
+                    filename = "__pyalternativeenergygraphics__/graphics/entity/numal/east/all.png",
+                    frame_count = 150,
+                    line_length = 15,
+                    width = 192,
+                    height = 192,
+                    shift = util.by_pixel(-48, -48),
+                    animation_speed = 0.4,
 
-				},
-				east_animation = {
+                },
+                east_animation = {
 
-					filename = "__pyalternativeenergygraphics__/graphics/entity/numal/west/all.png",
-					frame_count = 150,
-					line_length = 15,
-					width = 192,
-					height = 160,
-					shift = util.by_pixel(45, -64),
-					animation_speed = 0.4
-				}
-			},
-		},
+                    filename = "__pyalternativeenergygraphics__/graphics/entity/numal/west/all.png",
+                    frame_count = 150,
+                    line_length = 15,
+                    width = 192,
+                    height = 160,
+                    shift = util.by_pixel(45, -64),
+                    animation_speed = 0.4,
+                },
+            },
+        },
     },
-    
+
     fluid_boxes_off_when_no_fluid_recipe = true,
     fluid_boxes = {
         -- 1
@@ -720,7 +720,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0, 5.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {0, 5.0}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",

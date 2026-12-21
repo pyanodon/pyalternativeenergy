@@ -1,6 +1,6 @@
 --purex concentrate 1 & antimony phosphate 2
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purex-antimony-void",
     categories = {"scrubber"},
@@ -22,26 +22,26 @@ RECIPE {
 
 --purest nitrogen
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purest-nitrogen-void",
     categories = {"vacuum"},
     enabled = false,
     energy_required = 2,
     ingredients = {
-        {type = "fluid", name = "purest-nitrogen-gas", amount = 240}
+        {type = "fluid", name = "purest-nitrogen-gas", amount = 240},
     },
     results = {
-        {type = "fluid", name = "pressured-air", amount = 240}
+        {type = "fluid", name = "pressured-air", amount = 240},
     },
-    main_product = "pressured-air"
+    main_product = "pressured-air",
 }:add_unlock("nitrogen-mk01")
 data.raw.recipe["purest-nitrogen-gas"].localised_name = {"recipe-name.fractional-distillation"}
 data.raw.recipe["purest-nitrogen-gas"].localised_description = {"recipe-description.fractional-distillation"}
 
 --oxygen
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "water-from-oxygen-and-hydrogen",
     categories = {"quenching-tower"},
@@ -55,12 +55,12 @@ RECIPE {
         {type = "fluid", name = "water", amount = 300},
     },
     allow_productivity = true,
-    main_product = "water"
+    main_product = "water",
 }:add_unlock("electrolysis")
 
 --chlorine
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chloride-void-iron-oxide",
     categories = {"hpf"},
@@ -74,10 +74,10 @@ RECIPE {
         {type = "item", name = "iron-oxide", amount = 1},
     },
     allow_productivity = true,
-    main_product = "iron-oxide"
+    main_product = "iron-oxide",
 }:add_unlock("electrolysis")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chloride-void-muddy-sludge",
     categories = {"hydrocyclone"},
@@ -92,12 +92,12 @@ RECIPE {
         {type = "fluid", name = "tailings", amount = 50},
     },
     allow_productivity = true,
-    main_product = "tailings"
+    main_product = "tailings",
 }:add_unlock("advanced-mining-facilities")
 
 --limestone
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "limestone-void",
     categories = {"secondary-crusher"},
@@ -112,12 +112,12 @@ RECIPE {
         {type = "item", name = "limestone", amount = 2, ignored_by_productivity = 2, ignored_by_stats = 2},
     },
     allow_productivity = false,
-    main_product = "soil"
+    main_product = "soil",
 }:add_unlock("crusher-2")
 
 --sulfur
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sulfur-void-tar",
     categories = {"washer"},
@@ -132,10 +132,10 @@ RECIPE {
         {type = "fluid", name = "tar", amount = 50},
     },
     allow_productivity = true,
-    main_product = "tar"
+    main_product = "tar",
 }:add_unlock("fluid-processing-machines-1")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sulfur-void-water",
     categories = {"desulfurization"},
@@ -149,14 +149,14 @@ RECIPE {
         {type = "fluid", name = "water", amount = 10, ignored_by_productivity = 10, ignored_by_stats = 10},
     },
     allow_productivity = true, -- extremely useful
-    main_product = "water"
+    main_product = "water",
 }:add_unlock("desulfurization")
 
 --muddy sludge
 
 RECIPE("organics-from-dirty-water"):remove_unlock("fluid-separation"):add_unlock("biomassplant-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "muddy-sludge-void-electrolyzer",
     categories = {"electrolyzer"},
@@ -171,33 +171,33 @@ RECIPE {
         {type = "item",  name = "soil",   amount = 5},
     },
     allow_productivity = true,
-    main_product = "water"
+    main_product = "water",
 }:add_unlock("electrolysis")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "filtration-dirty-water",
     categories = {"carbonfilter"},
     enabled = false,
     energy_required = 5.5,
     ingredients = {
-        {type = "item",  name = "filtration-media",  amount = 1},
-        {type = "fluid", name = "muddy-sludge", amount = 500}
+        {type = "item",  name = "filtration-media", amount = 1},
+        {type = "fluid", name = "muddy-sludge",     amount = 500},
     },
     results = {
         {type = "fluid", name = "water", amount = 500},
-        {type = "item",  name = "ash",   amount_min = 2, amount_max = 5}
+        {type = "item",  name = "ash",   amount_min = 2, amount_max = 5},
     },
     main_product = "water",
     icon = "__pycoalprocessinggraphics__/graphics/icons/filtration-dirty-water.png",
     icon_size = 32,
     subgroup = "py-fluid-handling",
-    order = "g"
+    order = "g",
 }:add_unlock("microfibers")
 
 --coal gas
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "coal-gas-void",
     categories = {"hpf"},
@@ -210,12 +210,12 @@ RECIPE {
         {type = "item", name = "ash", amount = 1},
     },
     allow_productivity = true,
-    icons = py.composite_icon("ash", "coal-gas")
+    icons = py.composite_icon("ash", "coal-gas"),
 }:add_unlock("coal-processing-1")
 
 --slacked lime
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "slacked-lime-void",
     categories = {"evaporator"},
@@ -229,14 +229,14 @@ RECIPE {
         {type = "item", name = "gravel", amount = 1},
     },
     allow_productivity = true,
-    main_product = "lime"
+    main_product = "lime",
 }:add_unlock("fluid-processing-machines-1")
 
 -- plant/animal
 
 --skin
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "skin-to-lead",
     categories = {"atomizer"},
@@ -249,10 +249,10 @@ RECIPE {
         {type = "item", name = "ore-lead", amount = 5},
     },
     allow_productivity = true,
-    icons = py.composite_icon("ore-lead", "skin")
+    icons = py.composite_icon("ore-lead", "skin"),
 }:add_unlock("molecular-decohesion")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "skin-fatty-acids",
     categories = {"olefin"},
@@ -271,7 +271,7 @@ RECIPE {
 
 --bonemeal
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bonemeal-to-bones-and-meat",
     categories = {"fbreactor"},
@@ -279,7 +279,7 @@ RECIPE {
     energy_required = 10,
     ingredients = {
         {type = "item",  name = "bonemeal", amount = 5},
-        {type = "fluid", name = "steam",    amount = 100}
+        {type = "fluid", name = "steam",    amount = 100},
     },
     results = {
         {type = "item", name = "bones", amount = 5},
@@ -291,7 +291,7 @@ RECIPE {
 
 --bones
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bones-to-kerogen",
     categories = {"atomizer"},
@@ -304,12 +304,12 @@ RECIPE {
         {type = "item", name = "kerogen", amount = 8},
     },
     allow_productivity = true,
-    icons = py.composite_icon("kerogen", "bones")
+    icons = py.composite_icon("kerogen", "bones"),
 }:add_unlock("molecular-decohesion")
 
 --guts
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guts-to-acetic-acid",
     categories = {"atomizer"},
@@ -322,10 +322,10 @@ RECIPE {
         {type = "fluid", name = "acetic-acid", amount = 60, autotech_is_not_primary_source = true},
     },
     allow_productivity = true,
-    icons = py.composite_icon("acetic-acid", "guts")
+    icons = py.composite_icon("acetic-acid", "guts"),
 }:add_unlock("molecular-decohesion-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "jerky-to-phytoplankton",
     categories = {"plankton"},
@@ -344,7 +344,7 @@ RECIPE {
 
 --wastewater
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "waste-water-void",
     categories = {"quenching-tower"},
@@ -363,7 +363,7 @@ RECIPE {
 
 --used comb
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "used-comb-to-residual-mixture",
     categories = {"eaf"},
@@ -382,7 +382,7 @@ RECIPE {
 
 --arthropod blood
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "arthropod-blood-to-blood",
     categories = {"bio-reactor"},
@@ -397,12 +397,12 @@ RECIPE {
         {type = "item",  name = "grade-1-copper", amount = 1},
     },
     allow_productivity = false, -- no :(
-    main_product = "blood"
+    main_product = "blood",
 }:add_unlock("water-invertebrates-mk01")
 
 --chitin
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chitin-void",
     categories = {"tar"},
@@ -419,12 +419,12 @@ RECIPE {
     },
     allow_productivity = true,
     main_product = "carbolic-oil",
-    crafting_machine_tint = {primary = FLUID("carbolic-oil").base_color, secondary = defines.color.deeppink}
-}--[[@as data.RecipePrototype]]:add_unlock("rendering")
+    crafting_machine_tint = {primary = FLUID("carbolic-oil").base_color, secondary = defines.color.deeppink},
+} --[[@as data.RecipePrototype]]:add_unlock("rendering")
 
 --sodium hydroxide
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sodium-hydroxide-void",
     categories = {"washer"},
@@ -445,7 +445,7 @@ RECIPE {
 
 --vanadium pulp stage 3
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vanadium-pulp-3-void",
     categories = {"agitator"},
@@ -465,7 +465,7 @@ RECIPE {
 
 --titanium overflow waste
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "titanium-overflow-waste-void",
     categories = {"evaporator"},
@@ -483,7 +483,7 @@ RECIPE {
 
 --titanium pulp (stage 3)
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "titanium-pulp-stage-3-void",
     categories = {"pan"},
@@ -502,7 +502,7 @@ RECIPE {
 
 --sand
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sand-void-glass",
     categories = {"glassworks"},
@@ -523,7 +523,7 @@ RECIPE {
 
 --tar
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tar-to-carbolic",
     categories = {"distilator"},
@@ -541,12 +541,12 @@ RECIPE {
         {type = "fluid", name = "carbolic-oil", amount = 10},
     },
     allow_productivity = true,
-    main_product = "carbolic-oil"
+    main_product = "carbolic-oil",
 }:add_unlock("coal-processing-1")
 
 --medium disilates
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "medium-distillate-to-high-distillate",
     categories = {"cracker"},
@@ -565,7 +565,7 @@ RECIPE {
 
 --anthracene oil
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "anthracene-oil-creosote",
     categories = {"tar"},
@@ -579,12 +579,12 @@ RECIPE {
     },
     allow_productivity = true,
     main_product = "creosote",
-    crafting_machine_tint = RECIPE("creosote").crafting_machine_tint
-}--[[@as data.RecipePrototype]]:add_unlock("creosote")
+    crafting_machine_tint = RECIPE("creosote").crafting_machine_tint,
+} --[[@as data.RecipePrototype]]:add_unlock("creosote")
 
 --refined natural gas
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "formaldehyde-from-refined-natural-gas",
     categories = {"gas-refinery"},
@@ -601,10 +601,10 @@ RECIPE {
         {type = "fluid", name = "molten-salt",    amount = 30, ignored_by_stats = 30, ignored_by_productivity = 30},
     },
     allow_productivity = true,
-    main_product = "methanal"
+    main_product = "methanal",
 }:add_unlock("petroleum-gas-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "refined-natural-gas-to-condensates",
     categories = {"compressor"},
@@ -628,7 +628,7 @@ RECIPE {
 
 --methanol
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "methanol-void-denitrification",
     categories = {"methanol"},
@@ -643,7 +643,7 @@ RECIPE {
         {type = "fluid", name = "water",    amount = 100},
     },
     allow_productivity = true,
-    main_product = "water"
+    main_product = "water",
 }:add_unlock("methanol-processing-1")
 
 -- msa acid
@@ -667,7 +667,7 @@ RECIPE {
 
 --coke oven gas
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cog-void-soot",
     categories = {"wet-scrubber"},
@@ -681,12 +681,12 @@ RECIPE {
         {type = "item", name = "soot", amount = 1},
     },
     allow_productivity = true,
-    main_product = "soot"
+    main_product = "soot",
 }:add_unlock("hot-air-mk02")
 
 --fluorine gas
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fluorine-to-olefins",
     categories = {"olefin"},
@@ -702,7 +702,7 @@ RECIPE {
         {type = "fluid", name = "naphtha", amount = 50},
     },
     allow_productivity = true,
-    main_product = "olefin"
+    main_product = "olefin",
 }:add_unlock("phosphorous-processing")
 
 --ammonia
@@ -711,7 +711,7 @@ RECIPE("cyanic-acid-01"):remove_unlock("advanced-circuit"):add_unlock("melamine"
 
 --hydrogen chloride
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hydrogen-chloride-void",
     categories = {"chemistry"},
@@ -727,12 +727,12 @@ RECIPE {
         {type = "item",  name = "small-lamp", amount = 1,  independent_probability = 0.5, ignored_by_productivity = 1, ignored_by_stats = 1},
     },
     allow_productivity = true,
-    main_product = "chlorine"
+    main_product = "chlorine",
 }:add_unlock("filtration")
 
 --acetone
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "acetone-void-degrease",
     categories = {"grease"},
@@ -746,7 +746,7 @@ RECIPE {
     },
     results = {
         {type = "fluid", name = "tailings", amount = 200},
-        {type = "item",  name = "oil-sand",          amount = 3},
+        {type = "item",  name = "oil-sand", amount = 3},
     },
     main_product = "oil-sand",
     allow_productivity = true,
@@ -754,7 +754,7 @@ RECIPE {
 
 -- sand
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wastewater-recovery",
     categories = {"thickener"},
@@ -762,10 +762,10 @@ RECIPE {
     energy_required = 5,
     ingredients = {
         {type = "fluid", name = "waste-water", amount = 100},
-        {type = "item",  name = "pure-sand",   amount = 10}
+        {type = "item",  name = "pure-sand",   amount = 10},
     },
     results = {
-        {type = "fluid", name = "muddy-sludge", amount = 150}
+        {type = "fluid", name = "muddy-sludge", amount = 150},
     },
     main_product = "muddy-sludge",
     allow_productivity = true,
@@ -773,7 +773,7 @@ RECIPE {
 
 -- oleochemicals
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oleochemicals-bioplastic",
     categories = {"methanol"},
@@ -789,7 +789,7 @@ RECIPE {
     allow_productivity = false,
 }:add_unlock("plastics-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rubber-from-oleochemicals",
     categories = {"hor"},
@@ -812,7 +812,7 @@ RECIPE {
 
 -- barrels
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "steel-from-barrels",
     categories = {"advanced-crafting"},
@@ -831,20 +831,20 @@ RECIPE {
 
 -- salt solution
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sodium-carbonate-from-solution",
     categories = {"chemistry"},
     enabled = false,
     energy_required = 8,
     ingredients = {
-        {type = "item", name = "limestone",      amount = 5},
+        {type = "item",  name = "limestone",     amount = 5},
         {type = "fluid", name = "ammonia",       amount = 100},
         {type = "fluid", name = "salt-solution", amount = 100},
     },
     results = {
-        {type = "item", name = "sodium-carbonate", amount = 2},
-        {type = "fluid", name = "ammonia",         amount = 95},
+        {type = "item",  name = "sodium-carbonate", amount = 2},
+        {type = "fluid", name = "ammonia",          amount = 95},
     },
     main_product = "sodium-carbonate",
     subgroup = "py-rawores-items",

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "molten-thorium",
     categories = {"mixer"},
@@ -7,14 +7,14 @@ RECIPE {
     ingredients = {
         {type = "fluid", name = "fluorine-gas", amount = 100},
         {type = "item",  name = "lithium",      amount = 10},
-        {type = "item",  name = "th-oxide",     amount = 10}
+        {type = "item",  name = "th-oxide",     amount = 10},
     },
     results = {
-        {type = "fluid", name = "molten-fluoride-thorium", amount = 100}
-    }
+        {type = "fluid", name = "molten-fluoride-thorium", amount = 100},
+    },
 }:add_unlock("nuclear-power-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nuclear-molten-thorium-reactor",
     categories = {"nuclear-fission"},
@@ -24,16 +24,16 @@ RECIPE {
     energy_required = 5,
     ingredients = {
         {type = "fluid", name = "molten-fluoride-thorium", amount = 1000},
-        {type = "fluid", name = "molten-salt",             amount = 10000}
+        {type = "fluid", name = "molten-salt",             amount = 10000},
     },
     results = {
         {type = "fluid", name = "molten-fluoride-thorium-pa233", amount = 1000},
         {type = "fluid", name = "neutron",                       amount = 250, temperature = 100},
     },
-    main_product = "molten-fluoride-thorium-pa233"
+    main_product = "molten-fluoride-thorium-pa233",
 }:add_unlock("nuclear-power-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pa-233-seperation",
     categories = {"centrifuging"},
@@ -41,19 +41,19 @@ RECIPE {
     energy_required = 50,
     ingredients = {
         {type = "fluid", name = "molten-fluoride-thorium-pa233", amount = 1000},
-        {type = "fluid", name = "molten-aluminium",              amount = 100}
+        {type = "fluid", name = "molten-aluminium",              amount = 100},
     },
     results = {
         {type = "fluid", name = "molten-fluoride-thorium", amount = 900},
         {type = "fluid", name = "hot-molten-salt",         amount = 10000, temperature = 5000},
-        {type = "item",  name = "pa-233",                  amount = 10}
+        {type = "item",  name = "pa-233",                  amount = 10},
     },
     main_product = "pa-233",
     subgroup = "py-nuclear-isotopes",
-    order = "91-233"
+    order = "91-233",
 }:add_unlock("nuclear-power-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pa233-u233",
     categories = {"neutron-absorber"},
@@ -63,14 +63,14 @@ RECIPE {
         {type = "item", name = "pa-233", amount = 10},
     },
     results = {
-        {type = "item", name = "u-233", amount = 10}
+        {type = "item", name = "u-233", amount = 10},
     },
     main_product = "u-233",
     subgroup = "py-alternativeenergy-parts",
-    order = "g"
+    order = "g",
 }:add_unlock("nuclear-power-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u233-uf6",
     categories = {"centrifuging"},
@@ -80,7 +80,7 @@ RECIPE {
         {type = "item", name = "u-233", amount = 10},
     },
     results = {
-        {type = "fluid", name = "uf6", amount = 10, temperature = 9999}
+        {type = "fluid", name = "uf6", amount = 10, temperature = 9999},
     },
-    main_product = "uf6"
+    main_product = "uf6",
 }:add_unlock("nuclear-power-mk03")

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pure-trichlorosilane",
     categories = {"distilator"},
@@ -16,7 +16,7 @@ RECIPE {
     main_product = "pure-trichlorosilane",
 }:add_unlock("silicon-mk01")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "pure-trichlorosilane",
     icon = "__pyalternativeenergygraphics__/graphics/icons/pure-trichlorosilane.png",

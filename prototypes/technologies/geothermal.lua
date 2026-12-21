@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "geothermal-power-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/technology/geothermal-mk01.png",
@@ -12,11 +12,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"py-science-pack-1",       1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "geothermal-power-mk02",
     icon = "__pyalternativeenergygraphics__/graphics/technology/geothermal-mk02.png",
@@ -31,11 +31,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "geothermal-power-mk03",
     icon = "__pyalternativeenergygraphics__/graphics/technology/geothermal-mk03.png",
@@ -51,11 +51,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "geothermal-power-mk04",
     icon = "__pyalternativeenergygraphics__/graphics/technology/geothermal-mk04.png",
@@ -72,6 +72,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

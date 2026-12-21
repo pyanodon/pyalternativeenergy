@@ -1,13 +1,13 @@
 --MK01
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-grade-01",
     categories = {"screener"},
     enabled = false,
     energy_required = 5,
     ingredients = {
-        {type = "item", name = "antimonium-ore", amount = 10}
+        {type = "item", name = "antimonium-ore", amount = 10},
     },
     results = {
         {type = "item", name = "sb-grade-01", amount = 5},
@@ -18,14 +18,14 @@ RECIPE {
     main_product = "sb-grade-02",
 }:add_unlock("antimony-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-grade-02",
     categories = {"crusher"},
     enabled = false,
     energy_required = 5,
     ingredients = {
-        {type = "item", name = "sb-grade-01", amount = 5}
+        {type = "item", name = "sb-grade-01", amount = 5},
     },
     results = {
         {type = "item", name = "sb-grade-02", amount = 10},
@@ -35,17 +35,17 @@ RECIPE {
     icon = "__pyalternativeenergygraphics__/graphics/icons/crush-sb.png",
     icon_size = 64,
     subgroup = "py-rawores-antimony",
-    order = "aab"
+    order = "aab",
 }:add_unlock("antimony-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-grade-03",
     categories = {"screener"},
     enabled = false,
     energy_required = 10,
     ingredients = {
-        {type = "item", name = "sb-grade-02", amount = 10}
+        {type = "item", name = "sb-grade-02", amount = 10},
     },
     results = {
         {type = "item", name = "sb-grade-03", amount = 2, independent_probability = 0.4},
@@ -55,14 +55,14 @@ RECIPE {
     main_product = "sb-grade-03",
 }:add_unlock("antimony-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-grade-04",
     categories = {"secondary-crusher"},
     enabled = false,
     energy_required = 5,
     ingredients = {
-        {type = "item", name = "sb-grade-03", amount = 5}
+        {type = "item", name = "sb-grade-03", amount = 5},
     },
     results = {
         {type = "item", name = "sb-grade-04", amount = 4},
@@ -72,7 +72,7 @@ RECIPE {
 
 --MK01 simple recipe
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-oxide-01",
     categories = {"bof"},
@@ -92,7 +92,7 @@ RECIPE {
 ----------------------------------------------------------------------------
 --MK02
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-crushed",
     categories = {"ball-mill"},
@@ -108,7 +108,7 @@ RECIPE {
     --main_product = "sb-grade-03",
 }:add_unlock("antimony-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-dust",
     categories = {"classifier"},
@@ -124,7 +124,7 @@ RECIPE {
     main_product = "sb-dust",
 }:add_unlock("antimony-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-pulp-01",
     categories = {"agitator"},
@@ -141,7 +141,7 @@ RECIPE {
     --main_product = "sb-dust",
 }:add_unlock("antimony-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-pulp-02",
     categories = {"flotation"},
@@ -162,7 +162,7 @@ RECIPE {
 --MK02 simple recipe
 
 --pulp 2 sink
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-oxide-02",
     categories = {"bof"},
@@ -180,7 +180,7 @@ RECIPE {
 }:add_unlock("antimony-mk02")
 
 --real one
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-oxide-02a",
     categories = {"bof"},
@@ -200,7 +200,7 @@ RECIPE {
 ----------------------------------------------------------------------------
 --MK03
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-pulp-03",
     categories = {"hydrocyclone"},
@@ -217,7 +217,7 @@ RECIPE {
     main_product = "sb-pulp-03",
 }:add_unlock("antimony-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-pulp-04",
     categories = {"flotation"},
@@ -235,7 +235,7 @@ RECIPE {
     main_product = "sb-pulp-04",
 }:add_unlock("antimony-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-low-conc",
     categories = {"flotation"},
@@ -247,13 +247,13 @@ RECIPE {
         {type = "fluid", name = "kerosene",      amount = 50},
     },
     results = {
-        {type = "fluid", name = "tailings", amount = 100},
-        {type = "fluid", name = "sb-low-conc",       amount = 50},
+        {type = "fluid", name = "tailings",    amount = 100},
+        {type = "fluid", name = "sb-low-conc", amount = 50},
     },
     main_product = "sb-low-conc",
 }:add_unlock("antimony-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-11-conc",
     categories = {"grease"},
@@ -271,7 +271,7 @@ RECIPE {
     main_product = "sb-11-conc",
 }:add_unlock("antimony-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-58-conc",
     categories = {"pan"},
@@ -290,7 +290,7 @@ RECIPE {
 ----------------------------------------------------------------------------
 --MK04
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-pulp-05",
     categories = {"flotation"},
@@ -307,7 +307,7 @@ RECIPE {
     --main_product = "sb-58-conc",
 }:add_unlock("antimony-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-final-conc",
     categories = {"jig"},
@@ -318,13 +318,13 @@ RECIPE {
         {type = "fluid", name = "scrude",     amount = 100},
     },
     results = {
-        {type = "fluid", name = "sb-final-conc",     amount = 100},
-        {type = "fluid", name = "tailings", amount = 100},
+        {type = "fluid", name = "sb-final-conc", amount = 100},
+        {type = "fluid", name = "tailings",      amount = 100},
     },
     main_product = "sb-final-conc",
 }:add_unlock("antimony-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-conc",
     categories = {"centrifuging"},
@@ -335,13 +335,13 @@ RECIPE {
         {type = "fluid", name = "pressured-water", amount = 100},
     },
     results = {
-        {type = "fluid", name = "sb-conc",           amount = 100},
+        {type = "fluid", name = "sb-conc",  amount = 100},
         {type = "fluid", name = "tailings", amount = 100},
     },
     main_product = "sb-conc",
 }:add_unlock("antimony-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "high-purified-sb",
     categories = {"carbonfilter"},
@@ -358,7 +358,7 @@ RECIPE {
 }:add_unlock("antimony-mk04")
 
 --real one
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-oxide-04",
     categories = {"bof"},

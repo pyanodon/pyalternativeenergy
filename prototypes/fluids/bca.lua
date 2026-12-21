@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bca",
     categories = {"chemistry"},
@@ -16,7 +16,7 @@ RECIPE {
     --main_product = "dcm",
 }:add_unlock("solar-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "bca",
     icon = "__pyalternativeenergygraphics__/graphics/icons/bca.png",

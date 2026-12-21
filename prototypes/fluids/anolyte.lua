@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "anolyte",
     categories = {"electrolyzer"},
@@ -16,7 +16,7 @@ RECIPE {
     --main_product = "dodecanoic-acid",
 }:add_unlock("lithium-processing")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "anolyte",
     icon = "__pyalternativeenergygraphics__/graphics/icons/anolyte.png",
@@ -27,5 +27,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alternativeenergy-lithium-processing",
-    order = "n"
+    order = "n",
 }

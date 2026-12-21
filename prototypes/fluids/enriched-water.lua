@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "enriched-water",
     icon = "__pyalternativeenergygraphics__/graphics/icons/enriched-water.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-fusion-fluids",
-    order = "c"
+    order = "c",
 }

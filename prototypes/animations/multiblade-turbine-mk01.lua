@@ -1,5 +1,5 @@
 local base_path = "__pyalternativeenergygraphics__/graphics/entity/multiblade-turbine-mk01/%s%d%s.png"
-for index, direction in pairs {
+for index, direction in pairs{
     "south",
     "southwest",
     "west",
@@ -7,9 +7,9 @@ for index, direction in pairs {
     "north",
     "northeast",
     "east",
-    "southeast"
+    "southeast",
 } do
-    data:extend {{
+    data:extend{{
         type = "animation",
         name = "multiblade-turbine-mk01-" .. direction,
         layers = {
@@ -20,7 +20,7 @@ for index, direction in pairs {
                 line_length = 6,
                 frame_count = 30,
                 shift = util.by_pixel(0, -64),
-                animation_speed = 0.5
+                animation_speed = 0.5,
             },
             {
                 filename = string.format(base_path, "s", index, ""),
@@ -30,7 +30,7 @@ for index, direction in pairs {
                 frame_count = 30,
                 shift = util.by_pixel(0, -64),
                 animation_speed = 0.5,
-                draw_as_shadow = true
+                draw_as_shadow = true,
             },
             -- Second shadow layer for ne/e/se
             index > 5 and {
@@ -41,8 +41,8 @@ for index, direction in pairs {
                 frame_count = 30,
                 shift = util.by_pixel(144, 0),
                 animation_speed = 0.5,
-                draw_as_shadow = true
-            } or nil
-        }
+                draw_as_shadow = true,
+            } or nil,
+        },
     }}
 end

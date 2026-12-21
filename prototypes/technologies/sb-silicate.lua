@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "sb-silicate",
     icon = "__pyalternativeenergygraphics__/graphics/technology/sb-silicate.png",
@@ -12,6 +12,6 @@ TECHNOLOGY {
             {"py-science-pack-3", 1},
 
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

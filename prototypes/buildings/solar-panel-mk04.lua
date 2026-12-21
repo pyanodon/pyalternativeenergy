@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "solar-panel-mk04",
     energy_required = 0.5,
@@ -16,11 +16,11 @@ RECIPE {
         {type = "item", name = "milfe",                   amount = 5},
         {type = "item", name = "mechanical-parts-04",     amount = 1},
     },
-    results = {{type = "item", name = "solar-panel-mk04", amount = 1}}
+    results = {{type = "item", name = "solar-panel-mk04", amount = 1}},
 
 }:add_unlock("solar-mk04")
 
-ITEM {
+ITEM{
     type = "item",
     name = "solar-panel-mk04",
     icon = "__pyalternativeenergygraphics__/graphics/icons/solar-panel-mk04.png",
@@ -29,10 +29,10 @@ ITEM {
     subgroup = "py-alternativeenergy-buildings-mk04",
     order = "fe",
     place_result = "solar-panel-mk04",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "solar-panel",
     name = "solar-panel-mk04",
     icon = "__pyalternativeenergygraphics__/graphics/icons/solar-panel-mk04.png",
@@ -47,12 +47,12 @@ ENTITY {
     selection_box = {{-6.0, -6.0}, {6.0, 6.0}},
     energy_source = {
         type = "electric",
-        usage_priority = "solar"
+        usage_priority = "solar",
     },
     picture = {
         filename = "__core__/graphics/empty.png",
         width = 1,
-        height = 1
+        height = 1,
     },
     integration_patch = {
         layers = {
@@ -75,10 +75,10 @@ ENTITY {
                 height = 384,
                 shift = util.by_pixel(16, -0),
                 draw_as_shadow = true,
-            }
-        }
+            },
+        },
     },
     integration_patch_render_layer = "object",
     impact_category = "metal-large",
-    production = "350MW"
+    production = "350MW",
 }

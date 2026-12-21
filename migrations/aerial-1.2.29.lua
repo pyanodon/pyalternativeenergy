@@ -52,11 +52,11 @@ if storage.aerial_data then -- There's data to migrate
         first_pole = first_pole and first_pole.entity
         -- Yep
         if first_pole and first_pole.valid then
-            accumulator = entity.surface.create_entity {
+            accumulator = entity.surface.create_entity{
                 name = name .. "-accumulator",
                 position = first_pole.position,
                 force = entity.force,
-                create_build_effect_smoke = false
+                create_build_effect_smoke = false,
             }
             accumulator.destructible = false
             accumulator.operable = false
@@ -73,7 +73,7 @@ if storage.aerial_data then -- There's data to migrate
             previous_position = struct.previous_position,
             starting_position = struct.starting_position,
             lifetime_generation = struct.lifetime_generation,
-            last_20 = struct.last_20
+            last_20 = struct.last_20,
         }
         -- and add to our counts
         aerial_counts[network_id][name] = (aerial_counts[network_id][name] or 0) + 1

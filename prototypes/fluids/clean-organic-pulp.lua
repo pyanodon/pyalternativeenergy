@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "clean-organic-pulp",
     categories = {"carbonfilter"},
@@ -15,7 +15,7 @@ RECIPE {
     main_product = "clean-organic-pulp",
 }:add_unlock("mof")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "clean-organic-pulp",
     icon = "__pyalternativeenergygraphics__/graphics/icons/clean-organic-pulp.png",

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-coal-powerplant-mk01",
     energy_required = 5,
@@ -14,11 +14,11 @@ RECIPE {
         {type = "item", name = "mechanical-parts-01",   amount = 3},
     },
     results = {
-        {type = "item", name = "py-coal-powerplant-mk01", amount = 1}
-    }
+        {type = "item", name = "py-coal-powerplant-mk01", amount = 1},
+    },
 }:add_unlock("coalplant-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-coal-powerplant-mk02",
     energy_required = 5,
@@ -36,11 +36,11 @@ RECIPE {
         {type = "item", name = "mechanical-parts-02",     amount = 5},
     },
     results = {
-        {type = "item", name = "py-coal-powerplant-mk02", amount = 1}
-    }
+        {type = "item", name = "py-coal-powerplant-mk02", amount = 1},
+    },
 }:add_unlock("coalplant-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-coal-powerplant-mk03",
     energy_required = 5,
@@ -60,11 +60,11 @@ RECIPE {
 
     },
     results = {
-        {type = "item", name = "py-coal-powerplant-mk03", amount = 1}
-    }
+        {type = "item", name = "py-coal-powerplant-mk03", amount = 1},
+    },
 }:add_unlock("coalplant-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-coal-powerplant-mk04",
     energy_required = 5,
@@ -84,8 +84,8 @@ RECIPE {
         {type = "item", name = "mechanical-parts-04",           amount = 5},
     },
     results = {
-        {type = "item", name = "py-coal-powerplant-mk04", amount = 1}
-    }
+        {type = "item", name = "py-coal-powerplant-mk04", amount = 1},
+    },
 }:add_unlock("coalplant-mk04")
 
 for i = 1, 4 do
@@ -93,7 +93,7 @@ for i = 1, 4 do
     local icon = "__pyalternativeenergygraphics__/graphics/icons/coal-powerplant-mk0" .. i .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -102,10 +102,10 @@ for i = 1, 4 do
         subgroup = "py-alternativeenergy-buildings-mk0" .. i,
         order = "da",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -444,7 +444,7 @@ for i = 1, 4 do
                         draw_as_glow = true,
                         shift = util.by_pixel(192, -160),
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -455,42 +455,42 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {0.0, 6.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {0.0, 6.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-3.0, 6.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {-3.0, 6.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {3.0, 6.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {3.0, 6.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {0.0, -6.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {0.0, -6.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {3.0, -6.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {3.0, -6.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-3.0, -6.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {-3.0, -6.0}, direction = defines.direction.north}},
             },
         },
         impact_category = "metal-large",
@@ -498,6 +498,6 @@ for i = 1, 4 do
             sound = {filename = "__pyalternativeenergygraphics__/sounds/coal-powerplant.ogg", volume = 0.7},
             idle_sound = {filename = "__pyalternativeenergygraphics__/sounds/coal-powerplant.ogg", volume = 0.1},
         },
-        fast_replaceable_group = "coal-power"
+        fast_replaceable_group = "coal-power",
     }
 end

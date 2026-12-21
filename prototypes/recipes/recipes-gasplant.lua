@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gas-molten-salt-01",
     categories = {"gas-powerplant"},
@@ -14,7 +14,7 @@ RECIPE {
     icons = py.composite_icon("hot-molten-salt", "natural-gas"),
 }:add_unlock("gasplant-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gas-molten-salt-02",
     categories = {"gas-powerplant"},
@@ -30,7 +30,7 @@ RECIPE {
     icons = py.composite_icon("hot-molten-salt", "refined-natural-gas"),
 }:add_unlock("gasplant-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gas-molten-salt-03",
     categories = {"gas-powerplant"},
@@ -46,7 +46,7 @@ RECIPE {
     icons = py.composite_icon("hot-molten-salt", "purified-natural-gas"),
 }:add_unlock("gasplant-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gas-molten-salt-04",
     categories = {"gas-powerplant"},

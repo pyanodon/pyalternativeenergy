@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tidal-mk01",
     energy_required = 0.5,
@@ -17,10 +17,10 @@ RECIPE {
         {type = "item", name = "electronic-circuit",  amount = 20},
         {type = "item", name = "mechanical-parts-01", amount = 10},
     },
-    results = {{type = "item", name = "tidal-mk01", amount = 1}}
+    results = {{type = "item", name = "tidal-mk01", amount = 1}},
 }:add_unlock("tidal-mk01")
 
-ITEM {
+ITEM{
     type = "item",
     name = "tidal-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/tidal-mk01.png",
@@ -29,10 +29,10 @@ ITEM {
     subgroup = "py-alternativeenergy-buildings-mk01",
     order = "fb",
     place_result = "tidal-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-local tidal = ENTITY {
+local tidal = ENTITY{
     type = "simple-entity-with-owner",
     name = "tidal-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/tidal-mk01.png",
@@ -49,14 +49,14 @@ local tidal = ENTITY {
     collision_mask = {layers = {object = true, train = true, is_object = true, is_lower_object = true}}, -- collide just with object-layer(s) and train-layer which don't collide with water, this allows us to build on 1 tile wide ground
     tile_buildability_rules = {
         {area = {{-2, -5}, {2, 1}},  required_tiles = {layers = {water_tile = true}},  colliding_tiles = {layers = {ground_tile = true}}, remove_on_collision = true},
-        {area = {{-2, 1.6}, {2, 5}}, required_tiles = {layers = {ground_tile = true}}, colliding_tiles = {layers = {water_tile = true}},  remove_on_collision = true}
+        {area = {{-2, 1.6}, {2, 5}}, required_tiles = {layers = {ground_tile = true}}, colliding_tiles = {layers = {water_tile = true}},  remove_on_collision = true},
     },
     placeable_position_visualization = table.deepcopy(data.raw["offshore-pump"]["offshore-pump"].placeable_position_visualization),
     custom_tooltip_fields = {
         {
-        name = {"entity-tooltip.output"},
-        value = {"entity-tooltip.output-per-meter", "800kW"}
-        }
+            name = {"entity-tooltip.output"},
+            value = {"entity-tooltip.output-per-meter", "800kW"},
+        },
     },
     created_effect = {
         type = "direct",
@@ -64,9 +64,9 @@ local tidal = ENTITY {
             type = "instant",
             source_effects = {
                 type = "script",
-                effect_id = "on_built_hydro"
-            }
-        }
+                effect_id = "on_built_hydro",
+            },
+        },
     },
     picture = {
         south = {
@@ -116,7 +116,7 @@ local tidal = ENTITY {
                     draw_as_shadow = true,
                     shift = util.by_pixel(0, 70),
                 },
-            }
+            },
         },
         east = {
             layers = {
@@ -170,8 +170,8 @@ local tidal = ENTITY {
                     height = 256,
                     draw_as_shadow = true,
                     shift = util.by_pixel(96, -6),
-                }
-            }
+                },
+            },
         },
         north = {
             layers = {
@@ -219,8 +219,8 @@ local tidal = ENTITY {
                     height = 224,
                     draw_as_shadow = true,
                     shift = util.by_pixel(0, -90),
-                }
-            }
+                },
+            },
         },
         west = {
             layers = {
@@ -274,10 +274,10 @@ local tidal = ENTITY {
                     height = 224,
                     draw_as_shadow = true,
                     shift = util.by_pixel(-96, 10),
-                }
-            }
-        }
-    }
+                },
+            },
+        },
+    },
 }
 
 local solar_panel = tidal:copy()
@@ -285,7 +285,7 @@ solar_panel.hidden = true
 solar_panel.animation = nil
 solar_panel.minable = nil
 solar_panel.fast_replaceable_group = nil
-table.insert(solar_panel.flags--[[@cast -?]], "not-blueprintable")
+table.insert(solar_panel.flags --[[@cast -?]], "not-blueprintable")
 solar_panel.collision_box = {{-5.3, -5.3}, {5.3, 5.3}}
 solar_panel.selection_box = {{-0, -0}, {0, 0}}
 solar_panel.localised_name = solar_panel.localised_name or {"entity-name." .. solar_panel.name}
@@ -303,7 +303,7 @@ solar_panel.energy_source = {
     usage_priority = "solar",
     buffer_capacity = "16MJ",
     input_flow_limit = "0W",
-    render_no_power_icon = false
+    render_no_power_icon = false,
 }
 solar_panel.production = "800kW"
 solar_panel.performance_at_day = 1

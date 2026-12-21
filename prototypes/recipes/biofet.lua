@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nickel-nitrate",
     categories = {"carbonfilter"},
@@ -15,7 +15,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("biofet")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "triethoxysilane",
     categories = {"fbreactor"},
@@ -34,7 +34,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("biofet")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pre-phenothiazine",
     categories = {"mixer"},
@@ -50,7 +50,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("biofet")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phenothiazine",
     categories = {"sinter"},
@@ -70,7 +70,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("biofet")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "neodymium-nitrate",
     categories = {"agitator"},
@@ -86,7 +86,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("biofet")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pvp",
     categories = {"chemistry"},
@@ -104,7 +104,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("biofet")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gbl",
     categories = {"chemistry"},
@@ -123,7 +123,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("biofet")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "butynediol",
     categories = {"chemistry"},
@@ -142,7 +142,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("biofet")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "perovskite-nickelate",
     categories = {"nmf"},
@@ -161,7 +161,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("biofet")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bioreceptor",
     categories = {"research"},
@@ -182,7 +182,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("biofet")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "aptes",
     categories = {"chemistry"},
@@ -200,7 +200,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("biofet")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "biofet",
     categories = {"bio-printer"},

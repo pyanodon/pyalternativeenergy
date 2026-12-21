@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "simik-boiler",
     energy_required = 5,
@@ -13,14 +13,14 @@ RECIPE {
         {type = "item", name = "nbti-alloy",           amount = 10},
         {type = "item", name = "tin-plate",            amount = 20},
         {type = "item", name = "ns-material",          amount = 20},
-        {type = "item", name = "small-parts-03",       amount = 80}
+        {type = "item", name = "small-parts-03",       amount = 80},
     },
     results = {
-        {type = "item", name = "simik-boiler", amount = 1}
-    }
+        {type = "item", name = "simik-boiler", amount = 1},
+    },
 }:add_unlock("domestication-mk04")
 
-ITEM {
+ITEM{
     type = "item",
     name = "simik-boiler",
     icon = "__pyalternativeenergygraphics__/graphics/icons/generator-3.png",
@@ -29,7 +29,7 @@ ITEM {
     subgroup = "py-alienlife-buildings-others",
     order = "a",
     place_result = "simik-boiler",
-    stack_size = 10
+    stack_size = 10,
 }
 
 local pipe = {
@@ -37,11 +37,11 @@ local pipe = {
         filename = "__pyalternativeenergygraphics__/graphics/entity/simik-boiler/bottom.png",
         priority = "extra-high",
         width = 229,
-        height = 235
-    }
+        height = 235,
+    },
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "simik-boiler",
     icon = "__pyalternativeenergygraphics__/graphics/icons/generator-3.png",
@@ -74,7 +74,7 @@ ENTITY {
         fuel_inventory_size = 1,
         burnt_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 0.0
+            pollution = 0.0,
         },
     },
     energy_usage = "4000kW",
@@ -220,7 +220,7 @@ ENTITY {
                     draw_as_shadow = true,
                     shift = util.by_pixel(224, -80),
                 },
-            }
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -232,7 +232,7 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
             secondary_draw_orders = {north = 0, east = 0, south = 8, west = 0},
-            pipe_connections = {{flow_direction = "input", position = {-2.0, -5.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {-2.0, -5.0}, direction = defines.direction.north}},
         },
         {
             production_type = "input",
@@ -240,7 +240,7 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
             secondary_draw_orders = {north = 0, east = 0, south = 8, west = 0},
-            pipe_connections = {{flow_direction = "input", position = {2.0, -5.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {2.0, -5.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
@@ -248,7 +248,7 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
             secondary_draw_orders = {north = 0, east = 0, south = 8, west = 0},
-            pipe_connections = {{flow_direction = "output", position = {2.0, 5.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {2.0, 5.0}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
@@ -256,27 +256,27 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
             secondary_draw_orders = {north = 0, east = 0, south = 8, west = 0},
-            pipe_connections = {{flow_direction = "output", position = {-2.0, 5.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {-2.0, 5.0}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalternativeenergygraphics__/sounds/simik-boiler.ogg", volume = 0.9},
         idle_sound = {filename = "__pyalternativeenergygraphics__/sounds/simik-boiler.ogg", volume = 0.3},
-    }
+    },
 }
 -- Swap to niobium pipes
-for _, fluid_box in pairs(data.raw["assembling-machine"]["simik-boiler"].fluid_boxes--[[@cast -?]]) do
+for _, fluid_box in pairs(data.raw["assembling-machine"]["simik-boiler"].fluid_boxes --[[@cast -?]]) do
     -- Yeah let's just throw a boolean value in the list of fluid boxes - someone at Wube, probably
     if type(fluid_box) == "boolean" then
         break
     end
     if fluid_box.pipe_covers == nil or fluid_box.pipe_covers.south == nil or fluid_box.pipe_picture == nil then error() end
     if fluid_box.pipe_covers.south.layers then
-        fluid_box.pipe_covers.south.layers[1]--[[@cast -?]].filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-cover-south.png"
-        fluid_box.pipe_covers.south.layers[2]--[[@cast -?]].filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-cover-south-shadow.png"
+        fluid_box.pipe_covers.south.layers[1] --[[@cast -?]].filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-cover-south.png"
+        fluid_box.pipe_covers.south.layers[2] --[[@cast -?]].filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-cover-south-shadow.png"
     end
     -- Move cover up to compensate
-    fluid_box.pipe_picture.south--[[@cast -?]].scale = 0.5
-    fluid_box.pipe_picture.south--[[@cast -?]].shift = {0, -2.33}
+    fluid_box.pipe_picture.south --[[@cast -?]].scale = 0.5
+    fluid_box.pipe_picture.south --[[@cast -?]].shift = {0, -2.33}
 end

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nuclear-reactor-mox-mk02",
     energy_required = 1,
@@ -7,24 +7,24 @@ RECIPE {
         {type = "item", name = "nuclear-reactor-mk02", amount = 1},
     },
     results = {
-        {type = "item", name = "nuclear-reactor-mox-mk02", amount = 1}
-    }
+        {type = "item", name = "nuclear-reactor-mox-mk02", amount = 1},
+    },
 }:add_unlock("nuclear-power-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nuclear-reactor-mox-mk02-uncraft",
     energy_required = 1,
     enabled = false,
     ingredients = {
-        {type = "item", name = "nuclear-reactor-mox-mk02", amount = 1}
+        {type = "item", name = "nuclear-reactor-mox-mk02", amount = 1},
     },
     results = {
         {type = "item", name = "nuclear-reactor-mk02", amount = 1},
-    }
+    },
 }:add_unlock("nuclear-power-mk02")
 
-ITEM {
+ITEM{
     type = "item",
     name = "nuclear-reactor-mox-mk02",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-reactor-mk02.png",
@@ -33,10 +33,10 @@ ITEM {
     subgroup = "py-alternativeenergy-buildings-mk02",
     order = "ed",
     place_result = "nuclear-reactor-mox-mk02",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "nuclear-reactor-mox-mk02",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-reactor-mk02.png",
@@ -58,7 +58,7 @@ ENTITY {
         type = "fluid",
         effectivity = 1,
         emissions_per_minute = {
-            pollution = 0
+            pollution = 0,
         },
         destroy_non_fuel_fluid = false,
         fluid_box =
@@ -66,12 +66,12 @@ ENTITY {
             volume = 200,
             pipe_connections = {
                 {flow_direction = "input-output", position = {-3.0, 6.0},  direction = defines.direction.south},
-                {flow_direction = "input-output", position = {-3.0, -6.0}, direction = defines.direction.north}
+                {flow_direction = "input-output", position = {-3.0, -6.0}, direction = defines.direction.north},
             },
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             production_type = "input-output",
-            filter = "puo2"
+            filter = "puo2",
         },
         burns_fluid = false,
         scale_fluid_usage = false,
@@ -94,7 +94,7 @@ ENTITY {
                     height = 256,
                     animation_speed = 0.5,
                     draw_as_glow = true,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(-176, -192),
@@ -109,7 +109,7 @@ ENTITY {
                     height = 160,
                     animation_speed = 0.5,
                     draw_as_glow = true,
-                }
+                },
             },
         },
         animation = {
@@ -119,7 +119,7 @@ ENTITY {
                     width = 416,
                     height = 576,
                     frame_count = 1,
-                    shift = util.by_pixel(0, -80)
+                    shift = util.by_pixel(0, -80),
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/nuclear-reactor-mk02/sh.png",
@@ -129,7 +129,7 @@ ENTITY {
                     shift = util.by_pixel(32, -16),
                     draw_as_shadow = true,
                 },
-            }
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -140,14 +140,14 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {0.0, 6.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {0.0, 6.0}, direction = defines.direction.south}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {3.0, 6.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {3.0, 6.0}, direction = defines.direction.south}},
         },
         --[[
         {
@@ -163,19 +163,19 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {2.0, -6.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {2.0, -6.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-2.0, -6.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {-2.0, -6.0}, direction = defines.direction.north}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalternativeenergygraphics__/sounds/nuclear-reactor-mk02.ogg", volume = 0.7},
         idle_sound = {filename = "__pyalternativeenergygraphics__/sounds/nuclear-reactor-mk02.ogg", volume = 0.1},
-    }
+    },
 }

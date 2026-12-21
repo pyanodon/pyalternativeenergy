@@ -49,11 +49,11 @@ py.on_event(py.events.on_built(), function(event)
         elseif direction == defines.direction.west then
             x = -1
         end
-        surface.create_entity {
+        surface.create_entity{
             name = "tidal-mk" .. string.match(E.name, "%d+"),
             position = {E.position.x + x, E.position.y + y},
             force = E.force,
-            direction = E.direction
+            direction = E.direction,
         }
         E.destroy()
     elseif string.match(E.name, "lrf%-panel") ~= nil then
@@ -65,7 +65,7 @@ end)
 
 local REQUIRES_SUNLIGHT = {
     diode = defines.entity_status_diode.red,
-    label = {"entity-status.requires-sunlight"}
+    label = {"entity-status.requires-sunlight"},
 }
 
 py.register_on_nth_tick(55, "thermosolar", "pyae", function(event)

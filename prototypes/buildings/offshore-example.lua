@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "offshore-test",
     energy_required = 0.5,
@@ -11,11 +11,11 @@ RECIPE {
         {type = "item", name = "engine-unit",           amount = 2},
     },
     results = {
-        {type = "item", name = "offshore-test", amount = 1}
-    }
+        {type = "item", name = "offshore-test", amount = 1},
+    },
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "offshore-test",
     icon = "__pyalternativeenergygraphics__/graphics/icons/antimonium-drill-mk01.png",
@@ -24,16 +24,16 @@ ITEM {
     subgroup = "py-alternativeenergy-buildings-mk01",
     order = "a",
     place_result = "offshore-test",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "offshore-pump",
     name = "offshore-test",
     icon = "__base__/graphics/icons/offshore-pump.png",
     icon_size = 64,
     flags = {"placeable-neutral", "player-creation", "filter-directions"},
-    collision_mask = {layers = {object = true, train = true}},                            -- collide just with object-layer and train-layer which don't collide with water, this allows us to build on 1 tile wide ground
+    collision_mask = {layers = {object = true, train = true}}, -- collide just with object-layer and train-layer which don't collide with water, this allows us to build on 1 tile wide ground
     fluid_box_tile_collision_test = {ground_tile = true},
     adjacent_tile_collision_test = {water_tile = true},
     adjacent_tile_collision_mask = {layers = {ground_tile = true}}, -- to prevent building on edge of map :(
@@ -47,12 +47,12 @@ ENTITY {
     {
         {
             type = "fire",
-            percent = 70
+            percent = 70,
         },
         {
             type = "impact",
-            percent = 30
-        }
+            percent = 30,
+        },
     },
     collision_box = {{-0.6, -1.05}, {0.6, 0.3}},
     selection_box = {{-0.6, -1.49}, {0.6, 0.49}},
@@ -67,9 +67,9 @@ ENTITY {
         {
             {
                 position = {0, 1},
-                type = "output"
-            }
-        }
+                type = "output",
+            },
+        },
     },
     pumping_speed = 20,
     tile_width = 1,
@@ -82,12 +82,12 @@ ENTITY {
                 filename = "__base__/sound/offshore-pump.ogg",
                 volume = 0.5,
                 audible_distance_modifier = 0.7,
-            }
+            },
         },
         match_volume_to_activity = true,
         max_sounds_per_prototype = 3,
         fade_in_ticks = 4,
-        fade_out_ticks = 20
+        fade_out_ticks = 20,
     },
     perceived_performance = {minimum = 0.5},
     always_draw_fluid = true,
@@ -111,8 +111,8 @@ ENTITY {
                             width = 90,
                             height = 162,
                             shift = util.by_pixel(-1, -15),
-                            scale = 0.5
-                        }
+                            scale = 0.5,
+                        },
                     },
                     {
                         {
@@ -125,10 +125,10 @@ ENTITY {
                             height = 134,
                             shift = util.by_pixel(13, -7),
                             draw_as_shadow = true,
-                            scale = 0.5
-                        }
-                    }
-                }
+                            scale = 0.5,
+                        },
+                    },
+                },
             },
             east =
             {
@@ -144,8 +144,8 @@ ENTITY {
                             width = 124,
                             height = 102,
                             shift = util.by_pixel(15, -2),
-                            scale = 0.5
-                        }
+                            scale = 0.5,
+                        },
                     },
                     {
                         {
@@ -158,10 +158,10 @@ ENTITY {
                             height = 66,
                             shift = util.by_pixel(27, 8),
                             draw_as_shadow = true,
-                            scale = 0.5
-                        }
-                    }
-                }
+                            scale = 0.5,
+                        },
+                    },
+                },
             },
             south =
             {
@@ -176,7 +176,7 @@ ENTITY {
                         width = 92,
                         height = 192,
                         shift = util.by_pixel(-1, 0),
-                        scale = 0.5
+                        scale = 0.5,
                     },
                     {
                         filename = "__base__/graphics/entity/offshore-pump/offshore-pump_South-shadow.png",
@@ -188,9 +188,9 @@ ENTITY {
                         height = 128,
                         shift = util.by_pixel(15, 23),
                         draw_as_shadow = true,
-                        scale = 0.5
-                    }
-                }
+                        scale = 0.5,
+                    },
+                },
             },
             west =
             {
@@ -205,7 +205,7 @@ ENTITY {
                         width = 124,
                         height = 102,
                         shift = util.by_pixel(-15, -2),
-                        scale = 0.5
+                        scale = 0.5,
                     },
                     {
                         filename = "__base__/graphics/entity/offshore-pump/offshore-pump_West-shadow.png",
@@ -217,10 +217,10 @@ ENTITY {
                         height = 66,
                         shift = util.by_pixel(-3, 8),
                         draw_as_shadow = true,
-                        scale = 0.5
-                    }
-                }
-            }
+                        scale = 0.5,
+                    },
+                },
+            },
         },
         fluid_animation =
         {
@@ -234,7 +234,7 @@ ENTITY {
                 width = 40,
                 height = 40,
                 shift = util.by_pixel(-1, -22),
-                scale = 0.5
+                scale = 0.5,
             },
             east =
             {
@@ -246,7 +246,7 @@ ENTITY {
                 width = 38,
                 height = 50,
                 shift = util.by_pixel(6, -11),
-                scale = 0.5
+                scale = 0.5,
             },
             south =
             {
@@ -258,7 +258,7 @@ ENTITY {
                 width = 36,
                 height = 14,
                 shift = util.by_pixel(-1, -4),
-                scale = 0.5
+                scale = 0.5,
             },
             west =
             {
@@ -270,8 +270,8 @@ ENTITY {
                 width = 36,
                 height = 50,
                 shift = util.by_pixel(-7, -11),
-                scale = 0.5
-            }
+                scale = 0.5,
+            },
         },
         glass_pictures =
         {
@@ -281,7 +281,7 @@ ENTITY {
                 width = 36,
                 height = 40,
                 shift = util.by_pixel(-2, -22),
-                scale = 0.5
+                scale = 0.5,
             },
             east =
             {
@@ -289,7 +289,7 @@ ENTITY {
                 width = 30,
                 height = 32,
                 shift = util.by_pixel(5, -13),
-                scale = 0.5
+                scale = 0.5,
             },
             south =
             {
@@ -297,7 +297,7 @@ ENTITY {
                 width = 40,
                 height = 24,
                 shift = util.by_pixel(-1, -6),
-                scale = 0.5
+                scale = 0.5,
             },
             west =
             {
@@ -305,8 +305,8 @@ ENTITY {
                 width = 30,
                 height = 32,
                 shift = util.by_pixel(-6, -14),
-                scale = 0.5
-            }
+                scale = 0.5,
+            },
         },
         base_pictures =
         {
@@ -316,7 +316,7 @@ ENTITY {
                 width = 114,
                 height = 106,
                 shift = util.by_pixel(-1, -5),
-                scale = 0.5
+                scale = 0.5,
             },
             east =
             {
@@ -324,7 +324,7 @@ ENTITY {
                 width = 106,
                 height = 60,
                 shift = util.by_pixel(4, 13),
-                scale = 0.5
+                scale = 0.5,
             },
             south =
             {
@@ -332,7 +332,7 @@ ENTITY {
                 width = 110,
                 height = 108,
                 shift = util.by_pixel(-2, 6),
-                scale = 0.5
+                scale = 0.5,
             },
             west =
             {
@@ -340,8 +340,8 @@ ENTITY {
                 width = 108,
                 height = 64,
                 shift = util.by_pixel(-6, 12),
-                scale = 0.5
-            }
+                scale = 0.5,
+            },
         },
         underwater_pictures =
         {
@@ -351,7 +351,7 @@ ENTITY {
                 width = 98,
                 height = 36,
                 shift = util.by_pixel(-1, -32),
-                scale = 0.5
+                scale = 0.5,
             },
             east =
             {
@@ -359,7 +359,7 @@ ENTITY {
                 width = 40,
                 height = 72,
                 shift = util.by_pixel(39, 17),
-                scale = 0.5
+                scale = 0.5,
             },
             south =
             {
@@ -367,7 +367,7 @@ ENTITY {
                 width = 98,
                 height = 48,
                 shift = util.by_pixel(-1, 49),
-                scale = 0.5
+                scale = 0.5,
             },
             west =
             {
@@ -375,9 +375,9 @@ ENTITY {
                 width = 40,
                 height = 72,
                 shift = util.by_pixel(-40, 17),
-                scale = 0.5
-            }
-        }
+                scale = 0.5,
+            },
+        },
     },
     placeable_position_visualization =
     {
@@ -386,7 +386,7 @@ ENTITY {
         width = 64,
         height = 64,
         scale = 0.5,
-        x = 3 * 64
+        x = 3 * 64,
     },
     circuit_connector = circuit_connector_definitions["offshore-pump"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -400,9 +400,9 @@ ENTITY {
             height = 156,
             shift = util.by_pixel(0, 19),
             variation_count = 4,
-            scale = 1
+            scale = 1,
         },
         rotate = false,
-        orientation_to_variation = true
-    }
+        orientation_to_variation = true,
+    },
 }

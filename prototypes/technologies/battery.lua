@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "battery-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/technology/battery-mk01.png",
@@ -10,13 +10,13 @@ TECHNOLOGY {
         count = 100,
         ingredients = {
             {"automation-science-pack", 1},
-            {"py-science-pack-1",       1}
+            {"py-science-pack-1",       1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "battery-mk02",
     icon = "__pyalternativeenergygraphics__/graphics/technology/battery-mk02.png",
@@ -29,13 +29,13 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
-            {"py-science-pack-2",       1}
+            {"py-science-pack-2",       1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "battery-mk03",
     icon = "__pyalternativeenergygraphics__/graphics/technology/battery-mk03.png",
@@ -53,11 +53,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "battery-mk04",
     icon = "__pyalternativeenergygraphics__/graphics/technology/battery-mk04.png",
@@ -74,8 +74,8 @@ TECHNOLOGY {
             {"military-science-pack",   1},
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   1},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

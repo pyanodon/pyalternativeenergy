@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "middle-processed-lard",
     categories = {"cracker"},
@@ -17,7 +17,7 @@ RECIPE {
     main_product = "middle-processed-lard",
 }:add_unlock("eva")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fatty-acids",
     categories = {"mixer"},
@@ -34,7 +34,7 @@ RECIPE {
     --main_product = "middle-processed-lard",
 }:add_unlock("eva")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fatty-acids-2",
     categories = {"chemistry"},
@@ -51,7 +51,7 @@ RECIPE {
     --main_product = "middle-processed-lard",
 }:add_unlock("eva")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "processed-fatty-acids",
     categories = {"scrubber"},
@@ -67,7 +67,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("eva")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vinyl-acetate",
     categories = {"fluid-separator"},
@@ -78,14 +78,14 @@ RECIPE {
         {type = "item",  name = "chromium",              amount = 2},
     },
     results = {
-        {type = "fluid", name = "vinyl-acetate",     amount = 50},
-        {type = "fluid", name = "tailings", amount = 100},
-        {type = "fluid", name = "carbon-dioxide",    amount = 50},
+        {type = "fluid", name = "vinyl-acetate",  amount = 50},
+        {type = "fluid", name = "tailings",       amount = 100},
+        {type = "fluid", name = "carbon-dioxide", amount = 50},
     },
     main_product = "vinyl-acetate",
 }:add_unlock("eva")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "eva",
     categories = {"carbonfilter"},

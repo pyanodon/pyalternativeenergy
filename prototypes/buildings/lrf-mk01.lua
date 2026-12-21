@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lrf-building-mk01",
     energy_required = 0.5,
@@ -15,11 +15,11 @@ RECIPE {
         {type = "item", name = "mechanical-parts-01", amount = 5},
     },
     results = {
-        {type = "item", name = "lrf-building-mk01", amount = 1}
-    }
+        {type = "item", name = "lrf-building-mk01", amount = 1},
+    },
 }:add_unlock("thermal-mk01")
 
-ITEM {
+ITEM{
     type = "item",
     name = "lrf-building-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/lrf-building-mk01.png",
@@ -28,10 +28,10 @@ ITEM {
     subgroup = "py-alternativeenergy-thermosolar",
     order = "aa",
     place_result = "lrf-building-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "lrf-building-mk01",
     fixed_recipe = "lrf-steam-1",
@@ -53,7 +53,7 @@ ENTITY {
     energy_source = { -- consume 25/s at 2kC
         type = "fluid",
         emissions_per_minute = {
-            pollution = 1
+            pollution = 1,
         },
         burns_fluid = false,
         scale_fluid_usage = true,
@@ -66,18 +66,18 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 1000,
             filter = "molten-salt",
-            pipe_connections = {{flow_direction = "input", position = {-2.5, 7.5}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {-2.5, 7.5}, direction = defines.direction.south}},
         },
         output_fluid_box = {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 1000,
-            pipe_connections = {{flow_direction = "output", position = {2.5, 7.5}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {2.5, 7.5}, direction = defines.direction.south}},
         },
         spent_fluid = {
             name = "molten-salt",
-            temperature = 1000
+            temperature = 1000,
         },
     },
     energy_usage = "25MW",
@@ -96,7 +96,7 @@ ENTITY {
                     height = 32,
                     animation_speed = 0.5,
                     draw_as_glow = true,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(49, 112),
@@ -111,7 +111,7 @@ ENTITY {
                     height = 96,
                     animation_speed = 0.4,
                     --draw_as_glow = true,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(-192, -64),
@@ -127,8 +127,8 @@ ENTITY {
                     height = 320,
                     animation_speed = 0.4,
                     --draw_as_glow = true,
-                }
-            }
+                },
+            },
         },
         animation = {
             layers = {
@@ -137,7 +137,7 @@ ENTITY {
                     width = 512,
                     height = 608,
                     frame_count = 1,
-                    shift = util.by_pixel(0, -48)
+                    shift = util.by_pixel(0, -48),
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/lrf/r-mask.png",
@@ -145,7 +145,7 @@ ENTITY {
                     height = 608,
                     frame_count = 1,
                     tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
-                    shift = util.by_pixel(0, -48)
+                    shift = util.by_pixel(0, -48),
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/lrf/l.png",
@@ -155,7 +155,7 @@ ENTITY {
                     shift = util.by_pixel(0, -48),
                     draw_as_glow = true,
                 },
-            }
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -165,19 +165,19 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 1000,
-            pipe_connections = {{flow_direction = "input", position = {2.5, -7.5}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {2.5, -7.5}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 1000,
-            pipe_connections = {{flow_direction = "output", position = {-2.5, -7.5}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {-2.5, -7.5}, direction = defines.direction.north}},
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pyalternativeenergygraphics__/sounds/lrf.ogg", volume = 2.0},
         idle_sound = {filename = "__pyalternativeenergygraphics__/sounds/lrf.ogg", volume = 0.70},
-    }
+    },
 }

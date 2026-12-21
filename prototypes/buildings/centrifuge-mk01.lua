@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "centrifuge-mk01",
     energy_required = 5,
@@ -13,11 +13,11 @@ RECIPE {
         {type = "item", name = "intermetallics",        amount = 5},
     },
     results = {
-        {type = "item", name = "centrifuge-mk01", amount = 1}
-    }
+        {type = "item", name = "centrifuge-mk01", amount = 1},
+    },
 }:add_unlock("machines-mk01")
 
-ITEM {
+ITEM{
     type = "item",
     name = "centrifuge-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/centrifuge-mk01.png",
@@ -26,10 +26,10 @@ ITEM {
     subgroup = "py-alternativeenergy-buildings-mk01",
     order = "c",
     place_result = "centrifuge-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "assembling-machine",
     name = "centrifuge-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/centrifuge-mk01.png",
@@ -50,8 +50,8 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 4
-        }
+            pollution = 4,
+        },
     },
     energy_usage = "250MW",
     graphics_set = {
@@ -69,7 +69,7 @@ ENTITY {
                     width = 64,
                     height = 32,
                     draw_as_glow = true,
-                }
+                },
             },
             {
                 north_position = util.by_pixel(128, -96),
@@ -84,7 +84,7 @@ ENTITY {
                     width = 96,
                     height = 96,
                     draw_as_glow = true,
-                }
+                },
             },
         },
         animation = {
@@ -140,7 +140,7 @@ ENTITY {
                     shift = util.by_pixel(0, -144),
                     tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
                 },
-            }
+            },
         },
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
@@ -151,28 +151,28 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {1.0, 3.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {1.0, 3.0}, direction = defines.direction.south}},
         },
         {
             production_type = "input",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "input", position = {-1.0, 3.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "input", position = {-1.0, 3.0}, direction = defines.direction.south}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {1.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {1.0, -3.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 100,
-            pipe_connections = {{flow_direction = "output", position = {-1.0, -3.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "output", position = {-1.0, -3.0}, direction = defines.direction.north}},
         },
     },
     impact_category = "metal-large",
@@ -180,5 +180,5 @@ ENTITY {
     {
         sound = {filename = "__pyalternativeenergygraphics__/sounds/centrifuge.ogg", volume = 0.25},
     },
-    fast_replaceable_group = "centrifuge"
+    fast_replaceable_group = "centrifuge",
 }

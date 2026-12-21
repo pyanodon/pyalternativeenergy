@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "gadolinium",
     icon = "__pyalternativeenergygraphics__/graphics/technology/gd.png",
@@ -14,6 +14,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

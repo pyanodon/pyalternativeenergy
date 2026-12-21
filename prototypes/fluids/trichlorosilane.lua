@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "trichlorosilane",
     categories = {"fbreactor"},
@@ -15,7 +15,7 @@ RECIPE {
     main_product = "trichlorosilane",
 }:add_unlock("silicon-mk01")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "trichlorosilane",
     icon = "__pyalternativeenergygraphics__/graphics/icons/trichlorosilane.png",

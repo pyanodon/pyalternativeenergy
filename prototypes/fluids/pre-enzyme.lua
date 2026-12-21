@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pre-enzyme",
     categories = {"biofactory"},
@@ -15,7 +15,7 @@ RECIPE {
     --main_product = "dcm",
 }:add_unlock("nanozymes")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "pre-enzyme",
     icon = "__pyalternativeenergygraphics__/graphics/icons/pre-enzyme.png",

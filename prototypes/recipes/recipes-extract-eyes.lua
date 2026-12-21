@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "extract-auog-eye",
     categories = {"slaughterhouse"},
@@ -15,7 +15,7 @@ RECIPE {
     main_product = "animal-eye",
 }:add_unlock("photonics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "extract-ulric-eye",
     categories = {"slaughterhouse"},
@@ -32,7 +32,7 @@ RECIPE {
     main_product = "animal-eye",
 }:add_unlock("photonics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "extract-mukmoux-eye",
     categories = {"slaughterhouse"},
@@ -49,7 +49,7 @@ RECIPE {
     main_product = "animal-eye",
 }:add_unlock("photonics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "extract-scrondrix-eye",
     categories = {"slaughterhouse"},
@@ -66,7 +66,7 @@ RECIPE {
     main_product = "animal-eye",
 }:add_unlock("photonics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "extract-dhilmos-eye",
     categories = {"slaughterhouse"},

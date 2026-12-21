@@ -1,6 +1,6 @@
 --MK01
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "blade-mk01",
     categories = {"wpu"},
@@ -16,7 +16,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaw-drive-mk01",
     categories = {"crafting"},
@@ -35,7 +35,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vane-mk01",
     categories = {"crafting"},
@@ -51,7 +51,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "utility-box-mk01",
     categories = {"crafting"},
@@ -70,7 +70,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tower-mk01",
     categories = {"crafting"},
@@ -87,7 +87,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "shaft-mk01",
     categories = {"crafting"},
@@ -104,7 +104,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("automation-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "shaft-mk01-casting",
     categories = {"casting"},
@@ -123,7 +123,7 @@ RECIPE {
     },
 }:add_unlock("casting-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rotor-mk01",
     categories = {"crafting"},
@@ -141,7 +141,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nacelle-mk01",
     categories = {"crafting"},
@@ -166,7 +166,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gearbox-mk01",
     categories = {"advanced-crafting"},
@@ -185,7 +185,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("automation-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "electronics-mk01",
     categories = {"electronic"},
@@ -208,7 +208,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "controler-mk01",
     categories = {"crafting"},
@@ -227,7 +227,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "brake-mk01",
     categories = {"crafting"},
@@ -248,7 +248,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("automation-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "anemometer-mk01",
     categories = {"crafting"},
@@ -266,7 +266,7 @@ RECIPE {
 
 --MK02
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "blade-mk02",
     categories = {"crafting"},
@@ -283,7 +283,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rotor-mk02",
     categories = {"crafting"},
@@ -303,7 +303,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaw-drive-mk02",
     categories = {"advanced-crafting"},
@@ -327,7 +327,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vane-mk02",
     categories = {"casting"},
@@ -343,7 +343,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "anemometer-mk02",
     categories = {"crafting"},
@@ -361,7 +361,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("renewable-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "utility-box-mk02",
     categories = {"electronic"},
@@ -381,7 +381,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tower-mk02",
     categories = {"crafting"},
@@ -401,7 +401,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "shaft-mk02",
     categories = {"casting"},
@@ -418,7 +418,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gearbox-mk02",
     categories = {"advanced-crafting"},
@@ -441,7 +441,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "electronics-mk02",
     categories = {"electronic"},
@@ -466,7 +466,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "controler-mk02",
     categories = {"advanced-crafting"},
@@ -488,7 +488,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "brake-mk02",
     categories = {"crafting"},
@@ -509,7 +509,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nacelle-mk02",
     categories = {"crafting"},
@@ -536,7 +536,7 @@ RECIPE {
 
 --MK03
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "blade-mk03",
     categories = {"crafting"},
@@ -554,7 +554,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rotor-mk03",
     categories = {"crafting"},
@@ -576,7 +576,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaw-drive-mk03",
     categories = {"advanced-crafting"},
@@ -600,7 +600,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vane-mk03",
     categories = {"advanced-crafting"},
@@ -617,7 +617,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "anemometer-mk03",
     categories = {"advanced-crafting"},
@@ -638,7 +638,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("renewable-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "utility-box-mk03",
     categories = {"electronic"},
@@ -659,7 +659,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tower-mk03",
     categories = {"crafting"},
@@ -681,7 +681,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "shaft-mk03",
     categories = {"casting"},
@@ -699,7 +699,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gearbox-mk03",
     categories = {"advanced-crafting"},
@@ -725,7 +725,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "electronics-mk03",
     categories = {"electronic"},
@@ -754,7 +754,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "controler-mk03",
     categories = {"advanced-crafting"},
@@ -775,7 +775,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "brake-mk03",
     categories = {"crafting"},
@@ -797,7 +797,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hydraulic-system-mk01",
     categories = {"crafting"},
@@ -816,7 +816,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nacelle-mk03",
     categories = {"crafting"},
@@ -844,7 +844,7 @@ RECIPE {
 
 --MK04
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "inside-turbine",
     categories = {"advanced-crafting"},
@@ -871,7 +871,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hydraulic-system-mk02",
     categories = {"advanced-crafting"},
@@ -893,7 +893,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaw-drive-mk04",
     categories = {"advanced-crafting"},
@@ -918,7 +918,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "utility-box-mk04",
     categories = {"electronic"},
@@ -939,7 +939,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tower-mk04",
     categories = {"crafting"},
@@ -961,7 +961,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "shaft-mk04",
     categories = {"casting"},
@@ -979,7 +979,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "gearbox-mk04",
     categories = {"advanced-crafting"},
@@ -1005,7 +1005,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "electronics-mk04",
     categories = {"electronic"},
@@ -1035,7 +1035,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "controler-mk04",
     categories = {"advanced-crafting"},
@@ -1056,7 +1056,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "brake-mk04",
     categories = {"crafting"},
@@ -1078,7 +1078,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "anemometer-mk04",
     categories = {"advanced-crafting"},
@@ -1100,7 +1100,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("renewable-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fes",
     categories = {"advanced-crafting"},
@@ -1121,7 +1121,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("machine-components-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "heating-system",
     categories = {"advanced-crafting"},
@@ -1144,7 +1144,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("wind-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nacelle-mk04",
     categories = {"crafting"},

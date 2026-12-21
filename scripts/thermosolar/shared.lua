@@ -23,7 +23,7 @@ py.on_event(py.events.on_init(), function(event)
     storage.heliostat_towers = storage.heliostat_towers or {}
     local steam = prototypes.fluid["pressured-steam"]
     local joules_per_unit = steam.heat_capacity * steam.max_temperature
-    local mk04_max_output_in_w = prototypes.entity["steam-turbine-mk04"].get_fluid_usage_per_tick()--[[@cast -?]] * joules_per_unit * 60
+    local mk04_max_output_in_w = prototypes.entity["steam-turbine-mk04"].get_fluid_usage_per_tick() --[[@cast -?]] * joules_per_unit * 60
     storage.heliostat_tower_max_power_output = Heliostat.mk04_turbines_supported_per_maxed_tower * mk04_max_output_in_w
     storage.energy_per_heliostat = storage.heliostat_tower_max_power_output / Heliostat.max_heliostats
 end)
@@ -32,14 +32,14 @@ local tower_circle_render_items = {
     ["sut"] = true,
     ["sut-panel"] = true,
     ["solar-tower-building"] = true,
-    ["solar-tower-panel"] = true
+    ["solar-tower-panel"] = true,
 }
 
 local function draw_circle(tower_data)
     if not storage.tower_circles[tower_data.unit_number] then
-        storage.tower_circles[tower_data.unit_number] = rendering.draw_circle {
+        storage.tower_circles[tower_data.unit_number] = rendering.draw_circle{
             draw_on_ground = true, color = {r = 100, g = 53.3, b = 0, a = 0.5}, radius = Thermosolar.tower_range,
-            target = tower_data.entity, filled = true, surface = tower_data.entity.surface
+            target = tower_data.entity, filled = true, surface = tower_data.entity.surface,
         }.id
     end
 end

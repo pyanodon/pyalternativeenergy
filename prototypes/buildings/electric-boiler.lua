@@ -3,14 +3,14 @@ local pipes = {
         filename = "__pycoalprocessinggraphics__/graphics/entity/methanol-reactor/pipe-ending-down.png",
         priority = "extra-high",
         width = 40,
-        height = 32
-    }
+        height = 32,
+    },
 }
 
 local pipe_picture = py.pipe_pictures("assembling-machine-3", nil, {-0.05, -0.75}, nil, nil, pipes)
 local pipe_covers = py.pipe_covers(true, true, true, true)
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-electric-boiler",
     energy_required = 2,
@@ -23,11 +23,11 @@ RECIPE {
         {type = "item", name = "small-parts-01",        amount = 20},
     },
     results = {
-        {type = "item", name = "py-electric-boiler", amount = 1}
-    }
+        {type = "item", name = "py-electric-boiler", amount = 1},
+    },
 }:add_unlock("energy-1")
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-electric-boiler",
     icon = "__pyalternativeenergygraphics__/graphics/icons/electric-boiler.png",
@@ -36,10 +36,10 @@ ITEM {
     subgroup = "py-petroleum-handling-buildings-extras",
     order = "b",
     place_result = "py-electric-boiler",
-    stack_size = 10
+    stack_size = 10,
 }
 
-RECIPE {
+RECIPE{
     name = "electric-boiler-water-to-steam",
     type = "recipe",
     categories = {"electric-boiler"},
@@ -48,18 +48,18 @@ RECIPE {
     ingredients = {{
         type = "fluid",
         name = "water",
-        amount = 60 * 5
+        amount = 60 * 5,
     }},
     results = {{
         type = "fluid",
         name = "steam",
         amount = 60 * 5,
-        temperature = 250
+        temperature = 250,
     }},
-    main_product = "steam"
+    main_product = "steam",
 }:add_unlock("energy-1")
 
-ENTITY {
+ENTITY{
     name = "py-electric-boiler",
     type = "assembling-machine",
     icon = "__pyalternativeenergygraphics__/graphics/icons/electric-boiler.png",
@@ -67,7 +67,7 @@ ENTITY {
     flags = {"placeable-neutral", "player-creation"},
     minable = {
         mining_time = 0.5,
-        result = "py-electric-boiler"
+        result = "py-electric-boiler",
     },
     max_health = 200,
     corpse = "big-remnants",
@@ -80,10 +80,10 @@ ENTITY {
             pipe_picture = pipe_picture,
             pipe_connections = {
                 {flow_direction = "input-output", position = {1.0, 0},  direction = defines.direction.east},
-                {flow_direction = "input-output", position = {-1.0, 0}, direction = defines.direction.west}
+                {flow_direction = "input-output", position = {-1.0, 0}, direction = defines.direction.west},
             },
             volume = 200,
-            filter = "water"
+            filter = "water",
         },
         {
             production_type = "output",
@@ -94,22 +94,22 @@ ENTITY {
                 {flow_direction = "input-output", position = {0, -1.0}, direction = defines.direction.north},
             },
             volume = 200,
-            filter = "steam"
-        }
+            filter = "steam",
+        },
     },
     resistances = {
         {
             type = "fire",
-            percent = 90
+            percent = 90,
         },
         {
             type = "explosion",
-            percent = 30
+            percent = 30,
         },
         {
             type = "impact",
-            percent = 30
-        }
+            percent = 30,
+        },
     },
     collision_box = {{-1.29, -1.29}, {1.29, 1.29}},
     selection_box = {{-1.5, -1.5}, {1.5, 1.5}},
@@ -117,9 +117,9 @@ ENTITY {
     working_sound = {
         sound = {
             filename = "__base__/sound/boiler.ogg",
-            volume = 0.8
+            volume = 0.8,
         },
-        max_sounds_per_prototype = 3
+        max_sounds_per_prototype = 3,
     },
     tall = true,
     graphics_set = {
@@ -136,7 +136,7 @@ ENTITY {
                         width = 96,
                         height = 128,
                         animation_speed = 0.8,
-                        shift = util.by_pixel(-0, -112)
+                        shift = util.by_pixel(-0, -112),
                     },
                     {
                         filename = "__pyalternativeenergygraphics__/graphics/entity/electric-boiler/glow.png",
@@ -147,10 +147,10 @@ ENTITY {
                         height = 128,
                         animation_speed = 0.8,
                         draw_as_glow = true,
-                        shift = util.by_pixel(-0, -112)
-                    }
-                }
-            }
+                        shift = util.by_pixel(-0, -112),
+                    },
+                },
+            },
         }},
         animation = {
             layers = {
@@ -169,7 +169,7 @@ ENTITY {
                     draw_as_shadow = true,
                     shift = util.by_pixel(32, 16),
                 },
-            }
+            },
         },
     },
     module_slots = 3,
@@ -182,8 +182,8 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 4
-        }
+            pollution = 4,
+        },
     },
     crafting_speed = 1,
 }

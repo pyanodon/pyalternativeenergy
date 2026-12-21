@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "reactor-waste-1",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/reactor-waste-1.png",
@@ -10,11 +10,11 @@ FLUID {
     max_temperature = 1000,
     --gas_temperature = 15,
     subgroup = "py-nuclear-waste-fluids",
-    order = "ab"
+    order = "ab",
 }
 
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "reactor-waste-2",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/reactor-waste-2.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 1000,
     --gas_temperature = 15,
     subgroup = "py-nuclear-waste-fluids",
-    order = "ac"
+    order = "ac",
 }

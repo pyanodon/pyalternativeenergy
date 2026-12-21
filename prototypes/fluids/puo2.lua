@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "puo2",
     icon = "__pyalternativeenergygraphics__/graphics/icons/puo2.png",
@@ -11,5 +11,5 @@ FLUID {
     --gas_temperature = 15,
     subgroup = "py-nuclear",
     order = "b",
-    auto_barrel = false
+    auto_barrel = false,
 }

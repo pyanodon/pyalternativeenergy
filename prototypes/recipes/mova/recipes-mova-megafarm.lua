@@ -1,6 +1,6 @@
 local tile_count = 529
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mova-super-1",
     categories = {"mova-farm"},
@@ -13,10 +13,10 @@ RECIPE {
     results = {
         {type = "item", name = "mova", amount = tile_count * 1},
     },
-    order = "mova-a"
+    order = "mova-a",
 }:add_unlock("mega-farm-mova")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mova-super-2",
     categories = {"mova-farm"},
@@ -30,10 +30,10 @@ RECIPE {
     results = {
         {type = "item", name = "mova", amount = tile_count * 2},
     },
-    order = "mova-b"
+    order = "mova-b",
 }:add_unlock("mega-farm-mova")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mova-super-3",
     categories = {"mova-farm"},
@@ -48,10 +48,10 @@ RECIPE {
     results = {
         {type = "item", name = "mova", amount = tile_count * 3},
     },
-    order = "mova-c"
+    order = "mova-c",
 }:add_unlock("mega-farm-mova")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mova-super-4",
     categories = {"mova-farm"},
@@ -68,10 +68,10 @@ RECIPE {
     results = {
         {type = "item", name = "mova", amount = tile_count * 4},
     },
-    order = "mova-d"
+    order = "mova-d",
 }:add_unlock("mega-farm-mova")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mova-super-5",
     categories = {"mova-farm"},
@@ -89,10 +89,10 @@ RECIPE {
     results = {
         {type = "item", name = "mova", amount = tile_count * 5},
     },
-    order = "mova-e"
+    order = "mova-e",
 }:add_unlock("mega-farm-mova")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mova-super-6",
     categories = {"mova-farm"},
@@ -110,10 +110,10 @@ RECIPE {
     results = {
         {type = "item", name = "mova", amount = tile_count * 6},
     },
-    order = "mova-f"
+    order = "mova-f",
 }:add_unlock("mega-farm-mova")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mova-super-7",
     categories = {"mova-farm"},
@@ -131,10 +131,10 @@ RECIPE {
     results = {
         {type = "item", name = "mova", amount = tile_count * 7},
     },
-    order = "mova-g"
+    order = "mova-g",
 }:add_unlock("mega-farm-mova")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mova-super-8",
     categories = {"mova-farm"},
@@ -152,10 +152,10 @@ RECIPE {
     results = {
         {type = "item", name = "mova", amount = tile_count * 8},
     },
-    order = "mova-h"
+    order = "mova-h",
 }:add_unlock("mega-farm-mova")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mova-super-9",
     categories = {"mova-farm"},
@@ -174,10 +174,10 @@ RECIPE {
     results = {
         {type = "item", name = "mova", amount = tile_count * 9},
     },
-    order = "mova-i"
+    order = "mova-i",
 }:add_unlock("mega-farm-mova")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mova-super-10",
     categories = {"mova-farm"},
@@ -196,5 +196,5 @@ RECIPE {
     results = {
         {type = "item", name = "mova", amount = tile_count * 10},
     },
-    order = "mova-j"
+    order = "mova-j",
 }:add_unlock("mega-farm-mova")

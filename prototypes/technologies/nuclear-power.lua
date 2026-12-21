@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "nuclear-power",
     icon_size = 128,
@@ -16,12 +16,12 @@ TECHNOLOGY {
             --{'py-science-pack-3', 1},
         },
         time = 30,
-        count = 800
+        count = 800,
     },
-    order = "e-p-b-c"
+    order = "e-p-b-c",
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "nuclear-power-mk02",
     icon_size = 128,
@@ -37,15 +37,15 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   1},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
         time = 30,
-        count = 800
+        count = 800,
     },
-    order = "e-p-b-c"
+    order = "e-p-b-c",
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "nuclear-power-mk03",
     icon_size = 128,
@@ -63,15 +63,15 @@ TECHNOLOGY {
             {"py-science-pack-2",       1},
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
-            {"utility-science-pack",    1}
+            {"utility-science-pack",    1},
         },
         time = 30,
-        count = 800
+        count = 800,
     },
-    order = "e-p-b-c"
+    order = "e-p-b-c",
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "nuclear-power-mk04",
     icon_size = 128,
@@ -90,10 +90,10 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
             {"utility-science-pack",    1},
-            {"space-science-pack",      1}
+            {"space-science-pack",      1},
         },
         time = 30,
-        count = 800
+        count = 800,
     },
-    order = "e-p-b-c"
+    order = "e-p-b-c",
 }
