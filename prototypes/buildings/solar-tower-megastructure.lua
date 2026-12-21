@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "solar-concentration",
     icon = "__pyalternativeenergygraphics__/graphics/icons/solar-tower.png",
@@ -12,10 +12,10 @@ FLUID {
     subgroup = "py-nuclear",
     order = "c",
     hidden = true,
-    auto_barrel = false
+    auto_barrel = false,
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "solar-tower-building",
     energy_required = 10,
@@ -34,14 +34,14 @@ RECIPE {
         {type = "item", name = "metastable-quasicrystal", amount = 50},
         {type = "item", name = "intelligent-unit",        amount = 10},
         {type = "item", name = "low-density-structure",   amount = 400},
-        {type = "item", name = "mechanical-parts-04",     amount = 10}
+        {type = "item", name = "mechanical-parts-04",     amount = 10},
     },
     results = {
-        {type = "item", name = "solar-tower-building", amount = 1}
-    }
+        {type = "item", name = "solar-tower-building", amount = 1},
+    },
 }:add_unlock("thermal-mk04")
 
-ITEM {
+ITEM{
     type = "item",
     name = "solar-tower-building",
     icon = "__pyalternativeenergygraphics__/graphics/icons/solar-tower.png",
@@ -50,7 +50,7 @@ ITEM {
     subgroup = "py-alternativeenergy-thermosolar",
     order = "da",
     place_result = "solar-tower-building",
-    stack_size = 10
+    stack_size = 10,
 }
 
 local structure = {
@@ -60,7 +60,7 @@ local structure = {
             width = 640,
             height = 1343,
             frame_count = 1,
-            shift = util.by_pixel(0, -352)
+            shift = util.by_pixel(0, -352),
         },
         {
             filename = "__pyalternativeenergygraphics__/graphics/entity/solar-tower/light.png",
@@ -68,7 +68,7 @@ local structure = {
             height = 1343,
             frame_count = 1,
             shift = util.by_pixel(0, -352),
-            draw_as_light = true
+            draw_as_light = true,
         },
         {
             filename = "__pyalternativeenergygraphics__/graphics/entity/solar-tower/sh.png",
@@ -76,9 +76,9 @@ local structure = {
             height = 1343,
             frame_count = 1,
             shift = util.by_pixel(368, -352),
-            draw_as_shadow = true
-        }
-    }
+            draw_as_shadow = true,
+        },
+    },
 }
 
 local fire = {
@@ -90,7 +90,7 @@ local fire = {
             width = 224,
             height = 224,
             animation_speed = 0.2,
-            shift = util.by_pixel(-176, 81)
+            shift = util.by_pixel(-176, 81),
             --draw_as_glow = true,
         },
         {
@@ -100,7 +100,7 @@ local fire = {
             width = 224,
             height = 224,
             animation_speed = 0.2,
-            shift = util.by_pixel(48, 81)
+            shift = util.by_pixel(48, 81),
         },
         {
             filename = "__pyalternativeenergygraphics__/graphics/entity/solar-tower/mid-left.png",
@@ -109,7 +109,7 @@ local fire = {
             width = 224,
             height = 224,
             animation_speed = 0.2,
-            shift = util.by_pixel(-176, -143)
+            shift = util.by_pixel(-176, -143),
             --draw_as_glow = true,
         },
         {
@@ -119,7 +119,7 @@ local fire = {
             width = 224,
             height = 224,
             animation_speed = 0.2,
-            shift = util.by_pixel(48, -143)
+            shift = util.by_pixel(48, -143),
             --draw_as_glow = true,
         },
         {
@@ -129,7 +129,7 @@ local fire = {
             width = 224,
             height = 224,
             animation_speed = 0.2,
-            shift = util.by_pixel(-176, -367)
+            shift = util.by_pixel(-176, -367),
             --draw_as_glow = true,
         },
         {
@@ -139,7 +139,7 @@ local fire = {
             width = 224,
             height = 224,
             animation_speed = 0.2,
-            shift = util.by_pixel(48, -367)
+            shift = util.by_pixel(48, -367),
             --draw_as_glow = true,
         },
         {
@@ -149,7 +149,7 @@ local fire = {
             width = 96,
             height = 672,
             animation_speed = 0.2,
-            shift = util.by_pixel(208, -143)
+            shift = util.by_pixel(208, -143),
             --draw_as_glow = true,
         },
         {
@@ -159,10 +159,10 @@ local fire = {
             width = 288,
             height = 288,
             animation_speed = 0.2,
-            shift = util.by_pixel(-16, -720)
+            shift = util.by_pixel(-16, -720),
             --draw_as_glow = true,
-        }
-    }
+        },
+    },
 }
 
 local fire_glow = {
@@ -170,10 +170,10 @@ local fire_glow = {
     priority = "extra-high",
     frame_count = 1,
     width = 1,
-    height = 1
+    height = 1,
 }
 
-ENTITY {
+ENTITY{
     type = "boiler",
     name = "solar-tower-building",
     icon = "__pyalternativeenergygraphics__/graphics/icons/solar-tower.png",
@@ -195,10 +195,10 @@ ENTITY {
             {flow_direction = "input", position = {7.5, 9.5},  direction = defines.direction.south},
             {flow_direction = "input", position = {6.5, 9.5},  direction = defines.direction.south},
             {flow_direction = "input", position = {-7.5, 9.5}, direction = defines.direction.south},
-            {flow_direction = "input", position = {-6.5, 9.5}, direction = defines.direction.south}
+            {flow_direction = "input", position = {-6.5, 9.5}, direction = defines.direction.south},
         },
         production_type = "input",
-        filter = "molten-salt"
+        filter = "molten-salt",
     },
     output_fluid_box = {
         volume = 10000,
@@ -210,13 +210,13 @@ ENTITY {
             {flow_direction = "output", position = {-6.5, -9.5}, direction = defines.direction.north},
         },
         production_type = "output",
-        filter = "hot-molten-salt"
+        filter = "hot-molten-salt",
     },
     energy_consumption = "16GW",
     energy_source = {
         type = "fluid",
         emissions_per_minute = {
-            pollution = 0
+            pollution = 0,
         },
         destroy_non_fuel_fluid = false,
         fluid_box = {
@@ -225,20 +225,20 @@ ENTITY {
             pipe_covers = py.pipe_covers(false, true, true, true),
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             production_type = "input",
-            filter = "solar-concentration"
+            filter = "solar-concentration",
         },
         effectivity = 1,
         burns_fluid = false,
         scale_fluid_usage = false,
         fluid_usage_per_tick = 1,
-        render_no_power_icon = false
+        render_no_power_icon = false,
     },
     working_sound = {
         sound = {
             filename = "__base__/sound/boiler.ogg",
-            volume = 0.8
+            volume = 0.8,
         },
-        max_sounds_per_prototype = 3
+        max_sounds_per_prototype = 3,
     },
     burning_cooldown = 60,
     pictures = {
@@ -262,5 +262,5 @@ ENTITY {
             fire = fire,
             fire_glow = fire_glow,
         },
-    }
+    },
 }

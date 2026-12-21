@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "acrylic",
     icon = "__pyalternativeenergygraphics__/graphics/technology/acrylic.png",
@@ -13,6 +13,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

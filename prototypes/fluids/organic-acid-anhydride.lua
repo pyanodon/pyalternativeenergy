@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "organic-acid-anhydride",
     icon = "__pyalternativeenergygraphics__/graphics/icons/organic-acid-anhydride.png",
@@ -9,10 +9,10 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alternativeenergy-fluids",
-    order = "ca"
+    order = "ca",
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "organic-acid-anhydride",
     categories = {"mixer"}, --change for future chemical plant

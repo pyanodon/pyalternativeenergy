@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "pre-fiber-1",
     icon = "__pyalternativeenergygraphics__/graphics/icons/pre-fiber-1.png",
@@ -9,9 +9,9 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-zungror",
-    order = "h"
+    order = "h",
 }
-FLUID {
+FLUID{
     type = "fluid",
     name = "pre-fiber-2",
     icon = "__pyalternativeenergygraphics__/graphics/icons/pre-fiber-2.png",
@@ -22,9 +22,9 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-zungror",
-    order = "h"
+    order = "h",
 }
-FLUID {
+FLUID{
     type = "fluid",
     name = "pre-fiber-3",
     icon = "__pyalternativeenergygraphics__/graphics/icons/pre-fiber-3.png",
@@ -35,5 +35,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alienlife-zungror",
-    order = "h"
+    order = "h",
 }

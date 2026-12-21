@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "gasplant-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/technology/gasplant-mk01.png",
@@ -10,13 +10,13 @@ TECHNOLOGY {
         count = 500,
         ingredients = {
             {"automation-science-pack", 1},
-            {"logistic-science-pack",   1}
+            {"logistic-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "gasplant-mk02",
     icon = "__pyalternativeenergygraphics__/graphics/technology/gasplant-mk02.png",
@@ -29,13 +29,13 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
-            {"chemical-science-pack",   1}
+            {"chemical-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "gasplant-mk03",
     icon = "__pyalternativeenergygraphics__/graphics/technology/gasplant-mk03.png",
@@ -49,13 +49,13 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "gasplant-mk04",
     icon = "__pyalternativeenergygraphics__/graphics/technology/gasplant-mk04.png",
@@ -71,8 +71,8 @@ TECHNOLOGY {
             {"military-science-pack",   1},
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
-            {"utility-science-pack",    1}
+            {"utility-science-pack",    1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

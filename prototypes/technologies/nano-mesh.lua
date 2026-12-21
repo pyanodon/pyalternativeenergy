@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "nano-mesh",
     icon = "__pyalternativeenergygraphics__/graphics/technology/nano-mesh.png",
@@ -15,6 +15,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

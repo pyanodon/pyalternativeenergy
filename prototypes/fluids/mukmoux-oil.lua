@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "mukmoux-oil",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mukmoux-oil.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alternativeenergy-fluids",
-    order = "d"
+    order = "d",
 }

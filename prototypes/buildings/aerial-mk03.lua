@@ -1,7 +1,7 @@
 ---@diagnostic disable: missing-parameter
 local util = require "util"
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "aerial-blimp-mk03",
     energy_required = 50,
@@ -24,10 +24,10 @@ RECIPE {
         {type = "item",  name = "mechanical-parts-03", amount = 1},
         {type = "fluid", name = "helium",              amount = 4000},
     },
-    results = {{type = "item", name = "aerial-blimp-mk03", amount = 1}}
+    results = {{type = "item", name = "aerial-blimp-mk03", amount = 1}},
 }:add_unlock("renewable-mk03")
 
-ITEM {
+ITEM{
     type = "item-with-tags",
     name = "aerial-blimp-mk03",
     icon = "__pyalternativeenergygraphics__/graphics/icons/aerial-mk03.png",
@@ -36,7 +36,7 @@ ITEM {
     order = "fa",
     place_result = "aerial-blimp-mk03",
     stack_size = 1,
-    flags = {"not-stackable"}
+    flags = {"not-stackable"},
 }
 
 data:extend
@@ -59,7 +59,7 @@ data:extend
         {
             {
                 type = "physical",
-                percent = 100
+                percent = 100,
             },
         },
         healing_per_tick = 0.02,
@@ -73,7 +73,7 @@ data:extend
             ammo_category = "melee",
             ammo_type = _G.make_unit_melee_ammo_type(0),
             --sound = make_biter_roars(0.4),
-            animation = py.empty_image()
+            animation = py.empty_image(),
         },
         vision_distance = 0,
         movement_speed = 0.06,
@@ -119,9 +119,9 @@ data:extend
                     shift = util.mul_shift(util.by_pixel(128, 224)),
                     scale = 0.55,
                 },
-            }
+            },
         },
-        render_layer = "air-object"
-    }
+        render_layer = "air-object",
+    },
 
 }

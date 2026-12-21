@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mother-liquor",
     categories = {"chemistry"},
@@ -16,7 +16,7 @@ RECIPE {
     main_product = "lithium-carbonate",
 }:add_unlock("lithium-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mother-liquor-prime",
     categories = {"chemistry"},
@@ -32,7 +32,7 @@ RECIPE {
     --main_product = "r2",
 }:add_unlock("lithium-processing")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "mother-liquor",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mother-liquor.png",
@@ -43,5 +43,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alternativeenergy-lithium-processing",
-    order = "m"
+    order = "m",
 }

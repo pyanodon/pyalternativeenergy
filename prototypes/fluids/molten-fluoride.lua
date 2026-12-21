@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "molten-fluoride-thorium",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/molten-fluoride-thorium.png",
@@ -9,10 +9,10 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-nuclear",
-    order = "ca"
+    order = "ca",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "molten-fluoride-thorium-pa233",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/molten-fluoride-thorium-pa233.png",
@@ -23,5 +23,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-nuclear",
-    order = "cb"
+    order = "cb",
 }

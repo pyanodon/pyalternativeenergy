@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mdh",
     energy_required = 5,
@@ -14,14 +14,14 @@ RECIPE {
         {type = "item", name = "sc-engine",               amount = 20},
         {type = "item", name = "sc-unit",                 amount = 200},
         {type = "item", name = "hts-coil",                amount = 4000},
-        {type = "item", name = "mechanical-parts-04",     amount = 50}
+        {type = "item", name = "mechanical-parts-04",     amount = 50},
     },
     results = {
-        {type = "item", name = "mdh", amount = 1}
+        {type = "item", name = "mdh", amount = 1},
     },
 }:add_unlock("fusion-mk02")
 
-ITEM {
+ITEM{
     type = "item",
     name = "mdh",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mdh.png",
@@ -30,10 +30,10 @@ ITEM {
     subgroup = "py-alternativeenergy-special-buildings",
     order = "e",
     place_result = "mdh",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "generator",
     name = "mdh",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mdh.png",
@@ -48,17 +48,17 @@ ENTITY {
     minimum_input_temperature = 500,
     destroy_non_fuel_fluid = false,
     custom_tooltip_fields = { -- remove whenever wube https://forums.factorio.com/viewtopic.php?t=130073
-      {
-        name = {"description.minimum-temperature"},
-        value = {"", "500", {"si-unit-degree-celsius"}},
-        order = 255
-      }
+        {
+            name = {"description.minimum-temperature"},
+            value = {"", "500", {"si-unit-degree-celsius"}},
+            order = 255,
+        },
     },
     resistances = {
         {
             type = "fire",
-            percent = 70
-        }
+            percent = 70,
+        },
     },
     collision_box = {{-2.8, -7.8}, {2.8, 7.8}},
     selection_box = {{-3.0, -8.0}, {3.0, 8.0}},
@@ -73,13 +73,13 @@ ENTITY {
             {flow_direction = "input-output", position = {-2.5, 5.5},  direction = defines.direction.west},
             {flow_direction = "input-output", position = {2.5, -5.5},  direction = defines.direction.east},
             {flow_direction = "input-output", position = {-2.5, -5.5}, direction = defines.direction.west},
-        }
+        },
     },
     energy_source = {
         type = "electric",
         usage_priority = "secondary-output",
         emissions_per_minute = {
-            pollution = 0.0
+            pollution = 0.0,
         },
     },
     two_direction_only = true,
@@ -116,9 +116,9 @@ ENTITY {
                         shift = util.by_pixel(16, 16),
                         animation_speed = 1 / 5,
                         draw_as_shadow = true,
-                    }
-                }
-            }
+                    },
+                },
+            },
         },
         east = {
             animation = {
@@ -152,16 +152,16 @@ ENTITY {
                         shift = util.by_pixel(16, 16),
                         animation_speed = 1 / 5,
                         draw_as_shadow = true,
-                    }
-                }
-            }
-        }
+                    },
+                },
+            },
+        },
     },
     perceived_performance = {minimum = 1},
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pypetroleumhandlinggraphics__/sounds/gas-extractor.ogg", volume = 0.45},
         idle_sound = {filename = "__pypetroleumhandlinggraphics__/sounds/gas-extractor.ogg", volume = 0.35},
-        activity_to_speed_modifiers = {multiplier = 1}
-    }
+        activity_to_speed_modifiers = {multiplier = 1},
+    },
 }

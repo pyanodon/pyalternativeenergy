@@ -1,21 +1,21 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "propene-to-butanol",
     ingredients =
     {
         {type = "fluid", name = "propene",        amount = 50},
         {type = "fluid", name = "hydrogen",       amount = 50},
-        {type = "fluid", name = "carbon-dioxide", amount = 25}
+        {type = "fluid", name = "carbon-dioxide", amount = 25},
     },
     results =
     {
-        {type = "fluid", name = "butanol", amount = 50}
+        {type = "fluid", name = "butanol", amount = 50},
     },
     main_product = "butanol",
-    categories = {"electrolyzer"}
+    categories = {"electrolyzer"},
 }:add_unlock("tbp")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "butanol",
     icon = "__pyalternativeenergygraphics__/graphics/icons/butanol.png",
@@ -27,5 +27,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alternativeenergy-fluids",
-    order = "db"
+    order = "db",
 }

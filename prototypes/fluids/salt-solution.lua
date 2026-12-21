@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "salt-solution",
     categories = {"chemistry"},
@@ -15,7 +15,7 @@ RECIPE {
     main_product = "salt-solution",
 }:add_unlock("lithium-processing")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "salt-solution",
     icon = "__pyalternativeenergygraphics__/graphics/icons/salt-solution.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alternativeenergy-lithium-processing",
-    order = "a"
+    order = "a",
 }

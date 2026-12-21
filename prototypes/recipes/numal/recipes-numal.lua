@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "numal",
     categories = {"creature-chamber"},
@@ -21,10 +21,10 @@ RECIPE {
     results = {
         {type = "item", name = "numal", amount = 1},
     },
-    icons = py.composite_icon("numal", "numal-codex")
+    icons = py.composite_icon("numal", "numal-codex"),
 }:add_unlock("numal-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "numal-codex",
     categories = {"crafting"},
@@ -42,7 +42,7 @@ RECIPE {
 }:add_unlock("numal-mk01")
 
 ----food----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "numal-food-01",
     categories = {"crafting-with-fluid"},
@@ -63,7 +63,7 @@ RECIPE {
     },
 }:add_unlock("numal-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "numal-food-02",
     categories = {"crafting-with-fluid"},
@@ -136,8 +136,9 @@ RECIPE {
         {type = 'item', name = 'numal', amount = 10},
     },
 }:add_unlock("mass-production")
-]] --
-RECIPE {
+]]
+--
+RECIPE{
     type = "recipe",
     name = "numal-ink-to-antimony",
     categories = {"atomizer"},
@@ -149,6 +150,6 @@ RECIPE {
     results = {
         {type = "item", name = "antimonium-ore", amount = 10},
     },
-    icons = py.composite_icon("antimonium-ore", "numal-ink")
+    icons = py.composite_icon("antimonium-ore", "numal-ink"),
     --main_product = "cocoon",
 }:add_unlock("molecular-decohesion-mk03")

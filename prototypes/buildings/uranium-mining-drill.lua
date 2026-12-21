@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uranium-mining-drill",
     energy_required = 0.5,
@@ -14,11 +14,11 @@ RECIPE {
         {type = "item", name = "small-parts-02",         amount = 100},
     },
     results = {
-        {type = "item", name = "uranium-mining-drill", amount = 1}
-    }
+        {type = "item", name = "uranium-mining-drill", amount = 1},
+    },
 }:add_unlock("uranium-processing")
 
-ITEM {
+ITEM{
     type = "item",
     name = "uranium-mining-drill",
     icon = "__pyalternativeenergygraphics__/graphics/icons/uranium-mining-drill-mk01.png",
@@ -27,17 +27,17 @@ ITEM {
     subgroup = "py-alternativeenergy-special-buildings",
     order = "a",
     place_result = "uranium-mining-drill",
-    stack_size = 10
+    stack_size = 10,
 }
 
-data:extend {{
+data:extend{{
     type = "resource-category",
     name = "uranium",
 }}
 
 data.raw["resource"]["uranium-ore"].category = "uranium"
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "uranium-mining-drill",
     icon = "__pyalternativeenergygraphics__/graphics/icons/uranium-mining-drill-mk01.png",
@@ -58,7 +58,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 0.2
+            pollution = 0.2,
         },
     },
     energy_usage = "180MW",
@@ -68,7 +68,7 @@ ENTITY {
     radius_visualisation_picture = {
         filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     circuit_connector = circuit_connector_definitions["ree-mining-drill-mkxx"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -103,12 +103,12 @@ ENTITY {
                     animation_speed = 0.5,
                     shift = util.by_pixel(16, 0),
                 },
-            }
+            },
         },
     },
     impact_category = "metal-large",
     working_sound = {
         sound = {filename = "__pycoalprocessinggraphics__/sounds/borax-mine.ogg"},
         idle_sound = {filename = "__pycoalprocessinggraphics__/sounds/borax-mine.ogg", volume = 0.3},
-    }
+    },
 }

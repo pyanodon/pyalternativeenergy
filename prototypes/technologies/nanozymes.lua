@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "nanozymes",
     icon = "__pyalternativeenergygraphics__/graphics/technology/nanozymes.png",
@@ -14,6 +14,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   2},
             {"production-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }

@@ -1,71 +1,71 @@
-data:extend {
+data:extend{
     {
         type = "recipe-category",
-        name = "lrf"
+        name = "lrf",
     },
     {
         type = "recipe-category",
-        name = "lrf2"
+        name = "lrf2",
     },
     {
         type = "recipe-category",
-        name = "lrf3"
+        name = "lrf3",
     },
     {
         type = "recipe-category",
-        name = "lrf4"
+        name = "lrf4",
     },
     {
         type = "recipe-category",
-        name = "lrf-panel"
+        name = "lrf-panel",
     },
     {
         type = "recipe-category",
-        name = "simik-boiler"
+        name = "simik-boiler",
     },
     {
         type = "recipe-category",
-        name = "solar-tower"
+        name = "solar-tower",
     },
     {
         type = "recipe-category",
-        name = "nuclear-fission"
+        name = "nuclear-fission",
     },
     {
         type = "recipe-category",
-        name = "nuclear-fission-2"
+        name = "nuclear-fission-2",
     },
     {
         type = "recipe-category",
-        name = "nuclear-fission-3"
+        name = "nuclear-fission-3",
     },
     {
         type = "recipe-category",
-        name = "nuclear-fission-4"
+        name = "nuclear-fission-4",
     },
     {
         type = "recipe-category",
-        name = "nuclear-mox-fission"
+        name = "nuclear-mox-fission",
     },
     {
         type = "recipe-category",
-        name = "nuclear-mox-fission-2"
+        name = "nuclear-mox-fission-2",
     },
     {
         type = "recipe-category",
-        name = "nuclear-mox-fission-3"
+        name = "nuclear-mox-fission-3",
     },
     {
         type = "recipe-category",
-        name = "nuclear-mox-fission-4"
+        name = "nuclear-mox-fission-4",
     },
     {
         type = "recipe-category",
-        name = "neutron-absorber"
+        name = "neutron-absorber",
     },
     {
         type = "recipe-category",
-        name = "neutron-moderator"
+        name = "neutron-moderator",
     },
     {
         type = "recipe-category",
@@ -74,47 +74,47 @@ data:extend {
     },
     { -- categories are kept per tier since factoriopedia can't tell that a thing has a fixed recipe
         type = "recipe-category",
-        name = "powerplant-mk01"
+        name = "powerplant-mk01",
     },
     {
         type = "recipe-category",
-        name = "powerplant-mk02"
+        name = "powerplant-mk02",
     },
     {
         type = "recipe-category",
-        name = "powerplant-mk03"
+        name = "powerplant-mk03",
     },
     {
         type = "recipe-category",
-        name = "powerplant-mk04"
+        name = "powerplant-mk04",
     },
     {
         type = "recipe-category",
-        name = "mova-farm"
+        name = "mova-farm",
     },
     {
         type = "recipe-category",
-        name = "slaughterhouse"
+        name = "slaughterhouse",
     },
     {
         type = "recipe-category",
-        name = "electric-boiler"
+        name = "electric-boiler",
     },
     --resources
     {
         type = "resource-category",
-        name = "geothermal-crack"
+        name = "geothermal-crack",
     },
     {
         type = "resource-category",
-        name = "ree"
+        name = "ree",
     },
     {
         type = "resource-category",
-        name = "antimonium"
+        name = "antimonium",
     },
     {
         type = "resource-category",
-        name = "mova"
+        name = "mova",
     },
 }

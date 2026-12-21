@@ -1,6 +1,6 @@
 --NUCLEAR ITEMS
 
-ITEM {
+ITEM{
     type = "item",
     name = "control-rod",
     icon = "__pyalternativeenergygraphics__/graphics/icons/control-rod.png",
@@ -23,7 +23,7 @@ ITEM {
                     scale = 0.25,
                     size = 64,
                 },
-            }
+            },
         },
     },
     flags = {},
@@ -32,10 +32,10 @@ ITEM {
     stack_size = 50,
     fuel_categories = {"control-rod"},
     fuel_value = "10MJ",
-    burnt_result = "used-control-rod"
+    burnt_result = "used-control-rod",
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "used-control-rod",
     icon = "__pyalternativeenergygraphics__/graphics/icons/used-control-rod.png",
@@ -43,10 +43,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear",
     order = "ab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "high-energy-waste-1",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/high-energy-waste-1.png",
@@ -54,10 +54,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-waste",
     order = "ba",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "high-energy-waste-2",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/high-energy-waste-2.png",
@@ -65,10 +65,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-waste",
     order = "bb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "thorium-232",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/th-232.png",
@@ -76,10 +76,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "90-232",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "th-233",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/th-233.png",
@@ -87,10 +87,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "90-233",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "pa-233",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/pa-233.png",
@@ -98,10 +98,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "91-233",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "uranium-oxide",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/uranium-oxide.png",
@@ -109,10 +109,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-waste",
     order = "c",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "u-232",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/u-232.png",
@@ -120,10 +120,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "92-232",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "u-233",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/u-233.png",
@@ -131,10 +131,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "92-233",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "u-234",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/u-234.png",
@@ -142,10 +142,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "92-234",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "u-235",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/u-235.png",
@@ -153,10 +153,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "92-235",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "u-236",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/u-236.png",
@@ -164,10 +164,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "92-236",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "u-237",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/u-237.png",
@@ -175,10 +175,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "92-237",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "u-238",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/u-238.png",
@@ -186,10 +186,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "92-238",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "u-239",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/u-239.png",
@@ -197,10 +197,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "92-239",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "u-240",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/u-240.png",
@@ -208,10 +208,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "92-240",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "plutonium-oxide",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/plutonium-oxide.png",
@@ -219,10 +219,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-waste",
     order = "aa",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "plutonium-oxide-mox",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/plutonium-oxide-mox.png",
@@ -230,10 +230,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-waste",
     order = "bba",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "pu-238",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/pu-238.png",
@@ -241,10 +241,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "94-238",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "pu-239",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/pu-239.png",
@@ -252,10 +252,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "94-239",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "pu-240",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/pu-240.png",
@@ -263,10 +263,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "94-240",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "pu-241",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/pu-241.png",
@@ -274,10 +274,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "94-241",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "pu-242",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/pu-242.png",
@@ -285,10 +285,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "94-242",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "americium-oxide",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/americium-oxide.png",
@@ -296,10 +296,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-waste",
     order = "d",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "am-241",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/am-241.png",
@@ -307,10 +307,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "95-241",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "am-243",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/am-243.png",
@@ -318,10 +318,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "95-243",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "cm-250",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/cm-250.png",
@@ -329,10 +329,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "96-250",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "po-210",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/po-210.png",
@@ -340,10 +340,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-isotopes",
     order = "84-210",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "vitrified-glass",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/vitrified-glass.png",
@@ -356,7 +356,7 @@ ITEM {
     send_to_orbit_mode = "automated",
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "sb-hpo-pu",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transuranic-ores/sb-hpo-pu.png",
@@ -364,10 +364,10 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear-waste",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "sb-chloride",
     icon = "__pyalternativeenergygraphics__/graphics/icons/sb-chloride.png",
@@ -375,12 +375,12 @@ ITEM {
     flags = {},
     subgroup = "py-nuclear",
     order = "z",
-    stack_size = 100
+    stack_size = 100,
 }
 
 --ANTIMONY
 
-ITEM {
+ITEM{
     type = "item",
     name = "antimonium-ore",
     icon = "__pyalternativeenergygraphics__/graphics/icons/antimonium-ore.png",
@@ -388,10 +388,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-antimony",
     order = "aaa",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "sb-grade-01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/grade-1-sb.png",
@@ -399,10 +399,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-antimony",
     order = "aab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "sb-grade-02",
     icon = "__pyalternativeenergygraphics__/graphics/icons/grade-2-sb.png",
@@ -410,10 +410,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-antimony",
     order = "aab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "sb-grade-03",
     icon = "__pyalternativeenergygraphics__/graphics/icons/grade-3-sb.png",
@@ -421,10 +421,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-antimony",
     order = "aab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "sb-grade-04",
     icon = "__pyalternativeenergygraphics__/graphics/icons/grade-4-sb.png",
@@ -432,10 +432,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-antimony",
     order = "aab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "sb-crushed",
     icon = "__pyalternativeenergygraphics__/graphics/icons/crushed-sb.png",
@@ -443,10 +443,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-antimony",
     order = "aab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "sb-dust",
     icon = "__pyalternativeenergygraphics__/graphics/icons/sb-dust.png",
@@ -454,10 +454,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-antimony",
     order = "aab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "lead-acetate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/lead-acetate.png",
@@ -465,10 +465,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-antimony",
     order = "ce",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "yellow-dextrine",
     icon = "__pyalternativeenergygraphics__/graphics/icons/yellow-dextrine.png",
@@ -476,10 +476,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-antimony",
     order = "cg",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "sodium-cyanate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/sodium-cyanate.png",
@@ -487,10 +487,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-antimony",
     order = "cf",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "high-purified-sb",
     icon = "__pyalternativeenergygraphics__/graphics/icons/high-purified-sb.png",
@@ -498,10 +498,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-antimony",
     order = "aac",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "sb-oxide",
     icon = "__pyalternativeenergygraphics__/graphics/icons/sb-oxide.png",
@@ -509,12 +509,12 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-antimony",
     order = "d",
-    stack_size = 100
+    stack_size = 100,
 }
 
 --THORIUM
 
-ITEM {
+ITEM{
     type = "item",
     name = "re-precipitate-01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/re-precipitate-01.png",
@@ -522,10 +522,10 @@ ITEM {
     flags = {},
     subgroup = "py-hightech-items",
     order = "cd",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "re-precipitate-02",
     icon = "__pyalternativeenergygraphics__/graphics/icons/re-precipitate-02.png",
@@ -533,10 +533,10 @@ ITEM {
     flags = {},
     subgroup = "py-hightech-items",
     order = "cd",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "th-dust",
     icon = "__pyalternativeenergygraphics__/graphics/icons/th-dust.png",
@@ -544,10 +544,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-thorium",
     order = "aa",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "th-oxide",
     icon = "__pyalternativeenergygraphics__/graphics/icons/th-oxide.png",
@@ -555,12 +555,12 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-thorium",
     order = "ab",
-    stack_size = 100
+    stack_size = 100,
 }
 
 --GADOLINIUM
 
-ITEM {
+ITEM{
     type = "item",
     name = "gd-oxalate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/gd-oxalate.png",
@@ -568,10 +568,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-gd",
     order = "aa",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "gd-mixture",
     icon = "__pyalternativeenergygraphics__/graphics/icons/gd-mixture.png",
@@ -579,10 +579,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-gd",
     order = "ab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "crystalized-gd",
     icon = "__pyalternativeenergygraphics__/graphics/icons/crystalized-gd.png",
@@ -590,10 +590,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-gd",
     order = "ac",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "impure-gd",
     icon = "__pyalternativeenergygraphics__/graphics/icons/impure-gd.png",
@@ -601,10 +601,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-gd",
     order = "ad",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "gd-oxide",
     icon = "__pyalternativeenergygraphics__/graphics/icons/gd-oxide.png",
@@ -612,10 +612,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-gd",
     order = "ae",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "gd-crystal",
     icon = "__pyalternativeenergygraphics__/graphics/icons/gd-crystal.png",
@@ -623,10 +623,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-gd",
     order = "af",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "gd-metal",
     icon = "__pyalternativeenergygraphics__/graphics/icons/gd-metal.png",
@@ -634,12 +634,12 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-gd",
     order = "ag",
-    stack_size = 100
+    stack_size = 100,
 }
 
 --ETC
 
-ITEM {
+ITEM{
     type = "item",
     name = "ammonium-oxalate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/ammonium-oxalate.png",
@@ -647,10 +647,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "cb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "oxalic-acid",
     icon = "__pyalternativeenergygraphics__/graphics/icons/oxalic-acid.png",
@@ -658,10 +658,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "ca",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "lithium",
     icon = "__pyalternativeenergygraphics__/graphics/icons/lithium-plate.png",
@@ -669,10 +669,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-lithium-processing",
     order = "u",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "eg-si",
     icon = "__pyalternativeenergygraphics__/graphics/icons/eg-si.png",
@@ -680,10 +680,10 @@ ITEM {
     flags = {},
     subgroup = "py-hightech-silicon-processing",
     order = "ac",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "polycrystalline-slab",
     icon = "__pyalternativeenergygraphics__/graphics/icons/polycrystalline-slab.png",
@@ -691,10 +691,10 @@ ITEM {
     flags = {},
     subgroup = "py-hightech-silicon-processing",
     order = "bab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "polycrystalline-plate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/polycrystalline-plate.png",
@@ -702,10 +702,10 @@ ITEM {
     flags = {},
     subgroup = "py-hightech-silicon-processing",
     order = "bbb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "crucible",
     icon = "__pyalternativeenergygraphics__/graphics/icons/crucible.png",
@@ -713,10 +713,10 @@ ITEM {
     flags = {},
     subgroup = "py-hightech-silicon-processing",
     order = "baa",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "diamond-wire",
     icon = "__pyalternativeenergygraphics__/graphics/icons/diamond-wire.png",
@@ -724,10 +724,10 @@ ITEM {
     flags = {},
     subgroup = "py-hightech-silicon-processing",
     order = "bba",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "anti-reflex-glass",
     icon = "__pyalternativeenergygraphics__/graphics/icons/anti-reflex-glass.png",
@@ -735,10 +735,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-panes",
     order = "ab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "polycrystalline-cell",
     icon = "__pyalternativeenergygraphics__/graphics/icons/polycrystalline-cell.png",
@@ -746,10 +746,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-panes",
     order = "ea",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "alag-alloy",
     icon = "__pyalternativeenergygraphics__/graphics/icons/alag-alloy.png",
@@ -757,10 +757,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-items",
     order = "aa",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "passivation-layer",
     icon = "__pyalternativeenergygraphics__/graphics/icons/passivation-layer.png",
@@ -768,10 +768,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-panes",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "quartz-crucible",
     icon = "__pyalternativeenergygraphics__/graphics/icons/quartz-crucible.png",
@@ -779,10 +779,10 @@ ITEM {
     flags = {},
     subgroup = "py-hightech-silicon-processing",
     order = "ca",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "eva",
     icon = "__pyalternativeenergygraphics__/graphics/icons/eva.png",
@@ -790,10 +790,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-items",
     order = "za",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "monocrystalline-slab",
     icon = "__pyalternativeenergygraphics__/graphics/icons/monocrystalline-slab.png",
@@ -801,10 +801,10 @@ ITEM {
     flags = {},
     subgroup = "py-hightech-silicon-processing",
     order = "cb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "monocrystalline-plate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/monocrystalline-plate.png",
@@ -812,10 +812,10 @@ ITEM {
     flags = {},
     subgroup = "py-hightech-silicon-processing",
     order = "cc",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "monocrystalline-cell",
     icon = "__pyalternativeenergygraphics__/graphics/icons/monocrystalline-cell.png",
@@ -823,14 +823,14 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-panes",
     order = "eb",
-    stack_size = 100
+    stack_size = 100,
 }
 
 data.raw["battery-equipment"]["battery-equipment"].take_result = "battery-mk01"
 data.raw["battery-equipment"]["battery-equipment"].localised_name = {"item-name.battery-mk01"}
 data.raw["battery-equipment"]["battery-equipment"].energy_source.buffer_capacity = "50MJ"
 
-ITEM {
+ITEM{
     type = "item",
     name = "battery-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/battery-mk01.png",
@@ -841,7 +841,7 @@ ITEM {
     stack_size = 100,
     place_as_equipment_result = "battery-equipment",
     localised_name = {"item-name.battery-mk01"},
-    localised_description = {"item-description.battery-mk01"}
+    localised_description = {"item-description.battery-mk01"},
 }
 
 --[[data:extend{{
@@ -862,7 +862,7 @@ ITEM {
     localised_name = {'item-name.battery-mk00'},
 }}--]]
 
-ITEM {
+ITEM{
     type = "item",
     name = "battery-mk00",
     icon = "__pyalternativeenergygraphics__/graphics/icons/battery-mk00.png",
@@ -876,7 +876,7 @@ ITEM {
     --place_as_equipment_result = 'battery-mk00'
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "flo",
     icon = "__pyalternativeenergygraphics__/graphics/icons/flo.png",
@@ -884,10 +884,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "ja",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "lfo",
     icon = "__pyalternativeenergygraphics__/graphics/icons/lfo.png",
@@ -895,10 +895,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "jb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "dbr",
     icon = "__pyalternativeenergygraphics__/graphics/icons/dbr.png",
@@ -906,10 +906,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-photonics",
     order = "b",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "micro-cavity-core",
     icon = "__pyalternativeenergygraphics__/graphics/icons/micro-cavity-core.png",
@@ -917,10 +917,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-items",
     order = "ae",
-    stack_size = 100
+    stack_size = 100,
 }
 
-data:extend {{
+data:extend{{
     type = "battery-equipment",
     categories = {"armor"},
     shape = {width = 2, height = 2, type = "full"},
@@ -928,19 +928,19 @@ data:extend {{
     sprite = {
         width = 64,
         height = 64,
-        filename = "__pyalternativeenergygraphics__/graphics/icons/quantum-battery.png"
+        filename = "__pyalternativeenergygraphics__/graphics/icons/quantum-battery.png",
     },
     energy_source = {
         type = "electric",
         buffer_capacity = "2GJ",
-        usage_priority = "tertiary"
+        usage_priority = "tertiary",
     },
     localised_name = {"item-name.quantum-battery"},
     localised_description = {"item-description.used-quantum-battery"},
-    take_result = "used-quantum-battery"
+    take_result = "used-quantum-battery",
 }}
 
-ITEM {
+ITEM{
     type = "item",
     name = "quantum-battery",
     icon = "__pyalternativeenergygraphics__/graphics/icons/quantum-battery.png",
@@ -954,7 +954,7 @@ ITEM {
     stack_size = 10,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "used-quantum-battery",
     icon = "__pyalternativeenergygraphics__/graphics/icons/used-quantum-battery.png",
@@ -967,7 +967,7 @@ ITEM {
     localised_name = {"item-name.used-quantum-battery"},
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "1d-photonic-crystal",
     icon = "__pyalternativeenergygraphics__/graphics/icons/1d-photonic-crystal.png",
@@ -975,10 +975,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-photonics",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "nxsb-alloy",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nxsb-alloy.png",
@@ -986,10 +986,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-metals",
     order = "b",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "fenxsb-alloy",
     icon = "__pyalternativeenergygraphics__/graphics/icons/fenxsb.png",
@@ -997,10 +997,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-1-2",
     order = "aa",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "vitreloy",
     icon = "__pyalternativeenergygraphics__/graphics/icons/vitreloy.png",
@@ -1008,10 +1008,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-1-2",
     order = "ab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "intermetallics",
     icon = "__pyalternativeenergygraphics__/graphics/icons/intermetallics.png",
@@ -1019,10 +1019,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-1-2",
     order = "az",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "ptcda",
     icon = "__pyalternativeenergygraphics__/graphics/icons/ptcda.png",
@@ -1030,10 +1030,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-1-2",
     order = "ba",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "self-assembly-monolayer",
     icon = "__pyalternativeenergygraphics__/graphics/icons/self-assembly-monolayer.png",
@@ -1041,10 +1041,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-1-2",
     order = "bz",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "nbalti",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nbalti.png",
@@ -1052,10 +1052,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-1-2",
     order = "bb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "crmoni",
     icon = "__pyalternativeenergygraphics__/graphics/icons/crmoni.png",
@@ -1063,10 +1063,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-1-2",
     order = "bc",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "citric-acid",
     icon = "__pyalternativeenergygraphics__/graphics/icons/citric-acid.png",
@@ -1074,10 +1074,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-3",
     order = "ca",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "sodium-citrate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/sodium-citrate.png",
@@ -1085,10 +1085,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-3",
     order = "cb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "metallic-core",
     icon = "__pyalternativeenergygraphics__/graphics/icons/metallic-core.png",
@@ -1096,10 +1096,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-3",
     order = "cc",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "silica-shell",
     icon = "__pyalternativeenergygraphics__/graphics/icons/silica-shell.png",
@@ -1107,10 +1107,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-3",
     order = "cd",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "plasmonic-core",
     icon = "__pyalternativeenergygraphics__/graphics/icons/plasmonic-core.png",
@@ -1118,10 +1118,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-3",
     order = "ce",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "diethylaniline",
     icon = "__pyalternativeenergygraphics__/graphics/icons/diethylaniline.png",
@@ -1129,10 +1129,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-3",
     order = "cf",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "3-diethylaminophenol",
     icon = "__pyalternativeenergygraphics__/graphics/icons/3-diethylaminophenol.png",
@@ -1140,10 +1140,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-3",
     order = "cg",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "phthalic-anhydride",
     icon = "__pyalternativeenergygraphics__/graphics/icons/phthalic-anhydride.png",
@@ -1151,10 +1151,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-3",
     order = "ch",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "rhodamine-b",
     icon = "__pyalternativeenergygraphics__/graphics/icons/rhodamine-b.png",
@@ -1162,10 +1162,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-3",
     order = "ci",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "fluorophore",
     icon = "__pyalternativeenergygraphics__/graphics/icons/fluorophore.png",
@@ -1173,10 +1173,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-3",
     order = "cj",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "lithium-niobate-nano",
     icon = "__pyalternativeenergygraphics__/graphics/icons/lithium-niobate-nano.png",
@@ -1184,10 +1184,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-3",
     order = "ck",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "dieletric-layer",
     icon = "__pyalternativeenergygraphics__/graphics/icons/dieletric-layer.png",
@@ -1195,10 +1195,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-3",
     order = "cl",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "core-shell",
     icon = "__pyalternativeenergygraphics__/graphics/icons/core-shell.png",
@@ -1206,10 +1206,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-3",
     order = "cy",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "ns-material",
     icon = "__pyalternativeenergygraphics__/graphics/icons/ns-material.png",
@@ -1217,10 +1217,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-3",
     order = "cz",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "metastable-quasicrystal",
     icon = "__pyalternativeenergygraphics__/graphics/icons/metastable-quasicrystal.png",
@@ -1228,10 +1228,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-4",
     order = "az",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "time-crystal",
     icon = "__pyalternativeenergygraphics__/graphics/icons/time-crystal.png",
@@ -1239,10 +1239,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-4",
     order = "ab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "quasicrystal",
     icon = "__pyalternativeenergygraphics__/graphics/icons/quasicrystal.png",
@@ -1250,10 +1250,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-4",
     order = "ac",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "photon-deposited-quartz",
     icon = "__pyalternativeenergygraphics__/graphics/icons/photon-deposited-quartz.png",
@@ -1261,10 +1261,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-4",
     order = "aa",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mositial-nx",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mositial-nx.png",
@@ -1272,10 +1272,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-3",
     order = "cyb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "pbsb-alloy",
     icon = "__pyalternativeenergygraphics__/graphics/icons/pbsb-alloy.png",
@@ -1283,10 +1283,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-metals",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "nxzngd",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nxzngd.png",
@@ -1294,10 +1294,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-intermetallics-4",
     order = "yb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "fdtd",
     icon = "__pyalternativeenergygraphics__/graphics/icons/fdtd.png",
@@ -1305,10 +1305,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-photonics",
     order = "f",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "fbg",
     icon = "__pyalternativeenergygraphics__/graphics/icons/fbg.png",
@@ -1316,10 +1316,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-photonics",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "dieletric-mirror",
     icon = "__pyalternativeenergygraphics__/graphics/icons/dieletric-mirror.png",
@@ -1327,10 +1327,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-photonics",
     order = "e",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "animal-reflectors",
     icon = "__pyalternativeenergygraphics__/graphics/icons/animal-reflectors.png",
@@ -1338,10 +1338,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-photonics",
     order = "c",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "inverse-opal",
     icon = "__pyalternativeenergygraphics__/graphics/icons/inverse-opal.png",
@@ -1349,10 +1349,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-photonics",
     order = "d",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "photonic-crystal",
     icon = "__pyalternativeenergygraphics__/graphics/icons/photonic-crystal.png",
@@ -1360,10 +1360,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-photonics",
     order = "d",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "hardener",
     icon = "__pyalternativeenergygraphics__/graphics/icons/hardener.png",
@@ -1371,10 +1371,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "kb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "glycidylamine",
     icon = "__pyalternativeenergygraphics__/graphics/icons/glycidylamine.png",
@@ -1382,10 +1382,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "ka",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "photonic-chip",
     icon = "__pyalternativeenergygraphics__/graphics/icons/photonic-chip.png",
@@ -1393,10 +1393,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-photonics",
     order = "h",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "gaas",
     icon = "__pyalternativeenergygraphics__/graphics/icons/gaas.png",
@@ -1404,10 +1404,10 @@ ITEM {
     flags = {},
     subgroup = "py-hightech-tier-4",
     order = "aae",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "ti-n",
     icon = "__pyalternativeenergygraphics__/graphics/icons/ti-n.png",
@@ -1415,10 +1415,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-metals",
     order = "d",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "animal-eye",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mips/e1.png",
@@ -1438,10 +1438,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-creature-product",
     order = "aaa",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "crude-top-layer",
     icon = "__pyalternativeenergygraphics__/graphics/icons/crude-top-layer.png",
@@ -1449,10 +1449,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-items",
     order = "ac",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "tio2",
     icon = "__pyalternativeenergygraphics__/graphics/icons/tio2.png",
@@ -1460,10 +1460,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "ba",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "transparent-anode",
     icon = "__pyalternativeenergygraphics__/graphics/icons/transparent-anode.png",
@@ -1471,10 +1471,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-panes",
     order = "bb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "triphenylanime",
     icon = "__pyalternativeenergygraphics__/graphics/icons/triphenylanime.png",
@@ -1482,10 +1482,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "mb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "bt",
     icon = "__pyalternativeenergygraphics__/graphics/icons/bt.png",
@@ -1493,10 +1493,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "ma",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "cyanoacetate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/cyanoacetate.png",
@@ -1504,10 +1504,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "d",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "cyanoacrylate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/cyanoacrylate.png",
@@ -1515,10 +1515,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "f",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "photosensitive-dye",
     icon = "__pyalternativeenergygraphics__/graphics/icons/photosensitive-dye.png",
@@ -1526,10 +1526,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "mc",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "conductive-sheet",
     icon = "__pyalternativeenergygraphics__/graphics/icons/conductive-sheet.png",
@@ -1537,10 +1537,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-items",
     order = "ab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "czts-slab",
     icon = "__pyalternativeenergygraphics__/graphics/icons/czts-slab.png",
@@ -1548,10 +1548,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-sc-engine",
     order = "aae",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "czts-plate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/czts-plate.png",
@@ -1559,10 +1559,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-sc-engine",
     order = "aae",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "dsnc-cell",
     icon = "__pyalternativeenergygraphics__/graphics/icons/dsnc-cell.png",
@@ -1570,10 +1570,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-items",
     order = "aae",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mqdc",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mqdc.png",
@@ -1581,10 +1581,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-items",
     order = "af",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "ingap",
     icon = "__pyalternativeenergygraphics__/graphics/icons/ingap.png",
@@ -1592,10 +1592,10 @@ ITEM {
     flags = {},
     subgroup = "py-hightech-tier-4",
     order = "ab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "ingaas",
     icon = "__pyalternativeenergygraphics__/graphics/icons/ingaas.png",
@@ -1603,10 +1603,10 @@ ITEM {
     flags = {},
     subgroup = "py-hightech-tier-4",
     order = "ab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "arsenic",
     icon = "__pyalternativeenergygraphics__/graphics/icons/arsenic.png",
@@ -1614,10 +1614,10 @@ ITEM {
     flags = {},
     subgroup = "py-hightech-tier-4",
     order = "ab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "alag-grid",
     icon = "__pyalternativeenergygraphics__/graphics/icons/alag-grid.png",
@@ -1625,10 +1625,10 @@ ITEM {
     flags = {},
     subgroup = "py-hightech-tier-4",
     order = "ab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "quantum-well",
     icon = "__pyalternativeenergygraphics__/graphics/icons/quantum-well.png",
@@ -1636,10 +1636,10 @@ ITEM {
     flags = {},
     subgroup = "py-hightech-quantum",
     order = "ab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "microwave-satellite",
     icon = "__pyalternativeenergygraphics__/graphics/icons/microwave-satellite.png",
@@ -1649,10 +1649,10 @@ ITEM {
     order = "fa",
     stack_size = 1,
     weight = 200e3,
-    send_to_orbit_mode = "automated"
+    send_to_orbit_mode = "automated",
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "dodecanoic-acid",
     icon = "__pyalternativeenergygraphics__/graphics/icons/dodecanoic-acid.png",
@@ -1660,10 +1660,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "ea",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "dodecylamine",
     icon = "__pyalternativeenergygraphics__/graphics/icons/dda.png",
@@ -1671,10 +1671,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "eb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "iron-nanoparticles",
     icon = "__pyalternativeenergygraphics__/graphics/icons/iron-nanoparticles.png",
@@ -1682,10 +1682,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-items",
     order = "ba",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "milfe",
     icon = "__pyalternativeenergygraphics__/graphics/icons/milfe.png",
@@ -1693,10 +1693,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-items",
     order = "bb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "nanocarrier",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nanocarrier.png",
@@ -1704,10 +1704,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-items",
     order = "ca",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "tbp",
     icon = "__pyalternativeenergygraphics__/graphics/icons/tbp.png",
@@ -1715,10 +1715,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "bd",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "sb-silicate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/sb-silicate.png",
@@ -1726,10 +1726,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-metals",
     order = "bb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "pyridine",
     icon = "__pyalternativeenergygraphics__/graphics/icons/pyridine.png",
@@ -1737,7 +1737,7 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "bc",
-    stack_size = 100
+    stack_size = 100,
 }
 
 -- ITEM {
@@ -1751,7 +1751,7 @@ ITEM {
 --     stack_size = 100
 -- }
 
-ITEM {
+ITEM{
     type = "item",
     name = "lithium-hydroxide",
     icon = "__pyalternativeenergygraphics__/graphics/icons/lithium-hydroxide.png",
@@ -1759,10 +1759,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-lithium-processing",
     order = "t",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "lithium-carbonate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/lithium-carbonate.png",
@@ -1770,10 +1770,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-lithium-processing",
     order = "s",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "acetaldehyde",
     icon = "__pyalternativeenergygraphics__/graphics/icons/acetaldehyde.png",
@@ -1781,10 +1781,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "bb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "acrylonitrile",
     icon = "__pyalternativeenergygraphics__/graphics/icons/acrylonitrile.png",
@@ -1792,10 +1792,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "ab",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "pan",
     icon = "__pyalternativeenergygraphics__/graphics/icons/pan.png",
@@ -1803,10 +1803,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-carbon-fiber",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "oxidized-pan-fiber",
     icon = "__pyalternativeenergygraphics__/graphics/icons/oxidized-pan-fiber.png",
@@ -1814,10 +1814,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-carbon-fiber",
     order = "b",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "pre-carbon-fiber",
     icon = "__pyalternativeenergygraphics__/graphics/icons/pre-cf.png",
@@ -1825,10 +1825,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-carbon-fiber",
     order = "c",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "cf1",
     icon = "__pyalternativeenergygraphics__/graphics/icons/cf1.png",
@@ -1836,10 +1836,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-carbon-fiber",
     order = "d",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "cf2",
     icon = "__pyalternativeenergygraphics__/graphics/icons/cf2.png",
@@ -1847,10 +1847,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-carbon-fiber",
     order = "e",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "dry-cf",
     icon = "__pyalternativeenergygraphics__/graphics/icons/dry-cf.png",
@@ -1858,10 +1858,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-carbon-fiber",
     order = "f",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "cf",
     icon = "__pyalternativeenergygraphics__/graphics/icons/cf.png",
@@ -1869,10 +1869,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-carbon-fiber",
     order = "g",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "rotor",
     icon = "__pyalternativeenergygraphics__/graphics/icons/rotor.png",
@@ -1880,10 +1880,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-engine-units",
     order = "i[electric-engine-unit]a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "stator",
     icon = "__pyalternativeenergygraphics__/graphics/icons/stator.png",
@@ -1891,10 +1891,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-engine-units",
     order = "i[electric-engine-unit]b",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "erbium",
     icon = "__pyalternativeenergygraphics__/graphics/icons/erbium.png",
@@ -1902,10 +1902,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-metals",
     order = "cd",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "ernico",
     icon = "__pyalternativeenergygraphics__/graphics/icons/ernico.png",
@@ -1913,10 +1913,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-metals",
     order = "ce",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "er-oxalate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/er-oxalate.png",
@@ -1924,10 +1924,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-metals",
     order = "ca",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "er-oxide",
     icon = "__pyalternativeenergygraphics__/graphics/icons/er-oxide.png",
@@ -1935,10 +1935,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-metals",
     order = "cc",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "impure-er-oxide",
     icon = "__pyalternativeenergygraphics__/graphics/icons/impure-er-oxide.png",
@@ -1946,10 +1946,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-metals",
     order = "cb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "fan",
     icon = "__pyalternativeenergygraphics__/graphics/icons/fan.png",
@@ -1957,10 +1957,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-sc-engine",
     order = "ca",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "hts-coil",
     icon = "__pyalternativeenergygraphics__/graphics/icons/hts-coil.png",
@@ -1968,10 +1968,10 @@ ITEM {
     flags = {},
     subgroup = "py-fusion-items",
     order = "m",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "magnetic-ring",
     icon = "__pyalternativeenergygraphics__/graphics/icons/magnetic-ring.png",
@@ -1979,10 +1979,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-sc-engine",
     order = "ca",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "rotor-m",
     icon = "__pyalternativeenergygraphics__/graphics/icons/rotor-m.png",
@@ -1990,10 +1990,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-engine-units",
     order = "j[electric-engine-unit]b",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "sc-engine",
     icon = "__pyalternativeenergygraphics__/graphics/icons/sc-engine.png",
@@ -2001,10 +2001,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-engine-units",
     order = "j[electric-engine-unit]c",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "sc-stator",
     icon = "__pyalternativeenergygraphics__/graphics/icons/sc-stator.png",
@@ -2012,10 +2012,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-engine-units",
     order = "j[electric-engine-unit]a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "ybco-monocrystal",
     icon = "__pyalternativeenergygraphics__/graphics/icons/ybco-monocrystal.png",
@@ -2023,10 +2023,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-sc-engine",
     order = "ca",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "air-duct",
     icon = "__pyalternativeenergygraphics__/graphics/icons/air-duct.png",
@@ -2034,10 +2034,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-sc-engine",
     order = "ca",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "cryostat",
     icon = "__pyalternativeenergygraphics__/graphics/icons/cryostat.png",
@@ -2045,10 +2045,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-sc-engine",
     order = "ca",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "cryocooler",
     icon = "__pyalternativeenergygraphics__/graphics/icons/cryocooler.png",
@@ -2056,10 +2056,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-sc-engine",
     order = "ca",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "libr",
     icon = "__pyalternativeenergygraphics__/graphics/icons/libr.png",
@@ -2067,10 +2067,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "gb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "hfip",
     icon = "__pyalternativeenergygraphics__/graphics/icons/hfip.png",
@@ -2078,10 +2078,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "ge",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "guhcl",
     icon = "__pyalternativeenergygraphics__/graphics/icons/guhcl.png",
@@ -2089,10 +2089,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "gc",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "rpc-mesh",
     icon = "__pyalternativeenergygraphics__/graphics/icons/rpc-mesh.png",
@@ -2100,10 +2100,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-panes",
     order = "ha",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "nano-mesh",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nano-mesh.png",
@@ -2111,10 +2111,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-panes",
     order = "hb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "crude-salt",
     icon = "__pyalternativeenergygraphics__/graphics/icons/crude-salt.png",
@@ -2122,10 +2122,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-items",
     order = "zc",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "hbr",
     icon = "__pyalternativeenergygraphics__/graphics/icons/hbr.png",
@@ -2133,10 +2133,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "ga",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "ammonium-mixture",
     icon = "__pyalternativeenergygraphics__/graphics/icons/ammonium-mixture.png",
@@ -2144,10 +2144,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-items",
     order = "zb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "hexafluoroacetone",
     icon = "__pyalternativeenergygraphics__/graphics/icons/hexafluoroacetone.png",
@@ -2155,10 +2155,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "gd",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "triethoxysilane",
     icon = "__pyalternativeenergygraphics__/graphics/icons/triethoxysilane.png",
@@ -2166,10 +2166,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "lb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "phenothiazine",
     icon = "__pyalternativeenergygraphics__/graphics/icons/phenothiazine.png",
@@ -2177,10 +2177,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "la",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "neodymium-nitrate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/neodymium-nitrate.png",
@@ -2188,10 +2188,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-items",
     order = "fa",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "nickel-nitrate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nickel-nitrate.png",
@@ -2199,10 +2199,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-items",
     order = "fb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "pvp",
     icon = "__pyalternativeenergygraphics__/graphics/icons/pvp.png",
@@ -2210,10 +2210,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "lf",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "gbl",
     icon = "__pyalternativeenergygraphics__/graphics/icons/gbl.png",
@@ -2221,10 +2221,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "le",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "butynediol",
     icon = "__pyalternativeenergygraphics__/graphics/icons/butynediol.png",
@@ -2232,10 +2232,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "ld",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "perovskite-nickelate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/perovskite-nickelate.png",
@@ -2243,10 +2243,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-items",
     order = "fc",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "bioreceptor",
     icon = "__pyalternativeenergygraphics__/graphics/icons/bioreceptors.png",
@@ -2254,10 +2254,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-items",
     order = "fd",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "aptes",
     icon = "__pyalternativeenergygraphics__/graphics/icons/aptes.png",
@@ -2265,10 +2265,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "lc",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "biofet",
     icon = "__pyalternativeenergygraphics__/graphics/icons/biofet.png",
@@ -2276,12 +2276,12 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-items",
     order = "fe",
-    stack_size = 100
+    stack_size = 100,
 }
 
 ----MOVA-----
 
-ITEM {
+ITEM{
     type = "item",
     name = "replicator-mova",
     icon = "__pyalternativeenergygraphics__/graphics/icons/replicator-mova.png",
@@ -2291,10 +2291,10 @@ ITEM {
     order = "x",
     stack_size = 1,
     weight = 1,
-    send_to_orbit_mode = "automated"
+    send_to_orbit_mode = "automated",
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mova",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mova.png",
@@ -2302,10 +2302,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-mova",
     order = "a",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "ammonium-sulfate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/ammonium-sulfate.png",
@@ -2313,10 +2313,10 @@ ITEM {
     flags = {},
     subgroup = "py-rawores-items",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "guaiacol",
     icon = "__pyalternativeenergygraphics__/graphics/icons/guaiacol.png",
@@ -2324,10 +2324,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "i",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mpa",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mpa.png",
@@ -2335,10 +2335,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-genetics",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "nanozymes",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nanozymes.png",
@@ -2346,10 +2346,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-genetics",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "washed-mova",
     icon = "__pyalternativeenergygraphics__/graphics/icons/washed-mova.png",
@@ -2357,10 +2357,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-mova",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "polished-glass-surface",
     icon = "__pyalternativeenergygraphics__/graphics/icons/polished-glass-surface.png",
@@ -2368,10 +2368,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-panes",
     order = "ca",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "clean-glass-sheet",
     icon = "__pyalternativeenergygraphics__/graphics/icons/clean-glass-sheet.png",
@@ -2379,10 +2379,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-panes",
     order = "cb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "stannous-chloride",
     icon = "__pyalternativeenergygraphics__/graphics/icons/stannous-chloride.png",
@@ -2390,10 +2390,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "ha",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "prepared-glass",
     icon = "__pyalternativeenergygraphics__/graphics/icons/prepared-glass.png",
@@ -2401,10 +2401,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-panes",
     order = "cc",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "crude-mirror",
     icon = "__pyalternativeenergygraphics__/graphics/icons/crude-mirror.png",
@@ -2412,10 +2412,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-panes",
     order = "cd",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "silver-nitrate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/silver-nitrate.png",
@@ -2423,10 +2423,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "hb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "polishing-wheel",
     icon = "__pyalternativeenergygraphics__/graphics/icons/polishing-wheel.png",
@@ -2434,10 +2434,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-parts",
     order = "b",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mirror-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mirror.png",
@@ -2445,10 +2445,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-panes",
     order = "da",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mirror-mk02",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mirror-mk02.png",
@@ -2456,10 +2456,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-panes",
     order = "db",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mirror-mk03",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mirror-mk03.png",
@@ -2467,10 +2467,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-panes",
     order = "dc",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mirror-mk04",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mirror-mk04.png",
@@ -2478,10 +2478,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-panes",
     order = "dd",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "cerium-oxide",
     icon = "__pyalternativeenergygraphics__/graphics/icons/cerium-oxide.png",
@@ -2489,10 +2489,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "hc",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "axis-tracker",
     icon = "__pyalternativeenergygraphics__/graphics/icons/axis-tracker.png",
@@ -2500,10 +2500,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-parts",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "acrylic",
     icon = "__pyalternativeenergygraphics__/graphics/icons/acrylic.png",
@@ -2511,10 +2511,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-panes",
     order = "ba",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "ometad",
     icon = "__pyalternativeenergygraphics__/graphics/icons/ometad.png",
@@ -2522,10 +2522,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-chemicals",
     order = "n",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "aeroorgan",
     icon = "__pyalternativeenergygraphics__/graphics/icons/aeroorgan.png",
@@ -2533,82 +2533,82 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-numal",
     order = "d",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "blood-numal",
     icons = {
         {icon = "__pyalternativeenergygraphics__/graphics/icons/numal.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/arthropod-blood.png", scale = 0.25, shift = {-8, -8}}
+        {icon = "__pyalienlifegraphics__/graphics/icons/arthropod-blood.png", scale = 0.25, shift = {-8, -8}},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-numal",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "chitin-numal",
     icons = {
         {icon = "__pyalternativeenergygraphics__/graphics/icons/numal.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/chitin.png",       scale = 0.25, shift = {-8, -8}}
+        {icon = "__pyalienlifegraphics__/graphics/icons/chitin.png",       scale = 0.25, shift = {-8, -8}},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-numal",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "guts-numal",
     icons = {
         {icon = "__pyalternativeenergygraphics__/graphics/icons/numal.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/mip/guts-07.png",  scale = 0.25, shift = {-8, -8}}
+        {icon = "__pyalienlifegraphics__/graphics/icons/mip/guts-07.png",  scale = 0.25, shift = {-8, -8}},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-numal",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "meat-numal",
     icons = {
         {icon = "__pyalternativeenergygraphics__/graphics/icons/numal.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/mip/meat-01.png",  scale = 0.25, shift = {-8, -8}}
+        {icon = "__pyalienlifegraphics__/graphics/icons/mip/meat-01.png",  scale = 0.25, shift = {-8, -8}},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-numal",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "skin-numal",
     icons = {
         {icon = "__pyalternativeenergygraphics__/graphics/icons/numal.png"},
-        {icon = "__pyalienlifegraphics__/graphics/icons/skin.png",         scale = 0.25, shift = {-8, -8}}
+        {icon = "__pyalienlifegraphics__/graphics/icons/skin.png",         scale = 0.25, shift = {-8, -8}},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-numal",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
 --------------NUMAL-------------------
 
-ITEM {
+ITEM{
     type = "module",
     name = "numal",
     icons =
@@ -2626,7 +2626,7 @@ ITEM {
     effect = {speed = 1, pollution = 1},
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "numal-mk02",
     icons =
@@ -2644,7 +2644,7 @@ ITEM {
     effect = {speed = 1.5, pollution = 1},
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "numal-mk03",
     icons =
@@ -2662,7 +2662,7 @@ ITEM {
     effect = {speed = 2, pollution = 1},
 }
 
-ITEM {
+ITEM{
     type = "module",
     name = "numal-mk04",
     icons =
@@ -2680,7 +2680,7 @@ ITEM {
     effect = {speed = 2.5, pollution = 1},
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "numal-egg",
     icon = "__pyalternativeenergygraphics__/graphics/icons/numal-egg.png",
@@ -2688,10 +2688,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-numal",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "numal-food-01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/numal-food-01.png",
@@ -2699,10 +2699,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-numal",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "numal-food-02",
     icon = "__pyalternativeenergygraphics__/graphics/icons/numal-food-02.png",
@@ -2710,10 +2710,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-numal",
     order = "a",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "numal-codex",
     icon = "__pyalternativeenergygraphics__/graphics/icons/numal-codex.png",
@@ -2721,12 +2721,12 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-codex",
     order = "x",
-    stack_size = 100
+    stack_size = 100,
 }
 
 ---STIRLING---
 
-ITEM {
+ITEM{
     type = "item",
     name = "stirling-engine",
     icon = "__pyalternativeenergygraphics__/graphics/icons/stirling-engine.png",
@@ -2734,10 +2734,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-parts",
     order = "f",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "regenerator",
     icon = "__pyalternativeenergygraphics__/graphics/icons/regenerator.png",
@@ -2745,10 +2745,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-parts",
     order = "c",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "heatsink",
     icon = "__pyalternativeenergygraphics__/graphics/icons/heatsink.png",
@@ -2756,10 +2756,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-parts",
     order = "d",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "displacer",
     icon = "__pyalternativeenergygraphics__/graphics/icons/displacer.png",
@@ -2767,12 +2767,12 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-parts",
     order = "e",
-    stack_size = 10
+    stack_size = 10,
 }
 
 ---bio-ore---
 
-ITEM {
+ITEM{
     type = "item",
     name = "enriched-ash",
     icon = "__pyalternativeenergygraphics__/graphics/icons/enriched-ash.png",
@@ -2780,10 +2780,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-bioash",
     order = "fa",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "washed-ash",
     icon = "__pyalternativeenergygraphics__/graphics/icons/washed-ash.png",
@@ -2791,10 +2791,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-bioash",
     order = "fb",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "processed-ash",
     icon = "__pyalternativeenergygraphics__/graphics/icons/processed-ash.png",
@@ -2802,10 +2802,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-bioash",
     order = "fc",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "advanced-substrate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/advanced-substrate.png",
@@ -2813,10 +2813,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-bioash",
     order = "fd",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "bio-ore",
     icon = "__pyalternativeenergygraphics__/graphics/icons/bio-ore.png",
@@ -2824,10 +2824,10 @@ ITEM {
     flags = {},
     subgroup = "py-alienlife-bioash",
     order = "fe",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mechanical-parts-01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mips/mp101.png",
@@ -2846,10 +2846,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-parts-mechanical-parts",
     order = "1",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mechanical-parts-02",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mips/mp201.png",
@@ -2868,10 +2868,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-parts-mechanical-parts",
     order = "2",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mechanical-parts-03",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mips/mp301.png",
@@ -2890,10 +2890,10 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-parts-mechanical-parts",
     order = "3",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "mechanical-parts-04",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mips/mp401.png",
@@ -2912,52 +2912,52 @@ ITEM {
     flags = {},
     subgroup = "py-alternativeenergy-parts-mechanical-parts",
     order = "4",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "numal-codex-mk02",
     icons =
     {
-        {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk02.png",},
+        {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk02.png"},
         {icon = "__pyalternativeenergygraphics__/graphics/icons/numal.png", scale = 0.22},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk02",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
 
-ITEM {
+ITEM{
     type = "item",
     name = "numal-codex-mk03",
     icons =
     {
-        {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk03.png",},
+        {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk03.png"},
         {icon = "__pyalternativeenergygraphics__/graphics/icons/numal.png", scale = 0.22},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk03",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }
 
 
-ITEM {
+ITEM{
     type = "item",
     name = "numal-codex-mk04",
     icons =
     {
-        {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk04.png",},
+        {icon = "__pyalienlifegraphics3__/graphics/icons/codex-mk04.png"},
         {icon = "__pyalternativeenergygraphics__/graphics/icons/numal.png", scale = 0.22},
     },
     icon_size = 64,
     flags = {},
     subgroup = "py-alienlife-codex-mk04",
     order = "k",
-    stack_size = 50
+    stack_size = 50,
 }

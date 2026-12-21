@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vawt-turbine-mk02",
     energy_required = 0.5,
@@ -19,11 +19,11 @@ RECIPE {
         {type = "item", name = "electronics-mk02",        amount = 1},
     },
     results = {
-        {type = "item", name = "vawt-turbine-mk02", amount = 1}
-    }
+        {type = "item", name = "vawt-turbine-mk02", amount = 1},
+    },
 }:add_unlock("wind-mk02")
 
-ITEM {
+ITEM{
     type = "item",
     name = "vawt-turbine-mk02",
     icon = "__pyalternativeenergygraphics__/graphics/icons/vawt-turbine-mk02.png",
@@ -32,12 +32,12 @@ ITEM {
     subgroup = "py-alternativeenergy-buildings-mk02",
     order = "fd",
     place_result = "vawt-turbine-mk02",
-    stack_size = 10
+    stack_size = 10,
 }
 
 local frame_sequence = py.range(1, 50)
 
-ENTITY {
+ENTITY{
     type = "solar-panel",
     name = "vawt-turbine-mk02",
     icon = "__pyalternativeenergygraphics__/graphics/icons/vawt-turbine-mk02.png",
@@ -55,7 +55,7 @@ ENTITY {
         type = "electric",
         usage_priority = "solar",
         buffer_capacity = "20MJ",
-        render_no_power_icon = false
+        render_no_power_icon = false,
     },
     production = "400kW",
     solar_coefficient_property = "py-wind-speed",
@@ -79,7 +79,7 @@ ENTITY {
                     shift = util.by_pixel(0, -48),
                     animation_speed = 0.3,
                     variation_count = 1,
-                    frame_sequence = frame_sequence
+                    frame_sequence = frame_sequence,
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/vawt-turbine-mk02/sh.png",
@@ -90,15 +90,15 @@ ENTITY {
                     shift = util.by_pixel(144, 0),
                     animation_speed = 0.3,
                     variation_count = 1,
-                    frame_sequence = frame_sequence
+                    frame_sequence = frame_sequence,
                     --draw_as_shadow = true
-                }
-            }
-        }
-    }
+                },
+            },
+        },
+    },
 }
 
-data:extend {{
+data:extend{{
     type = "simple-entity-with-force",
     name = "vawt-turbine-mk02-collision",
     render_layer = "wires-above",
@@ -124,8 +124,8 @@ data:extend {{
             type = "instant",
             target_effects = {{
                 type = "script",
-                effect_id = "turbine-area"
-            }}
-        }
-    }
+                effect_id = "turbine-area",
+            }},
+        },
+    },
 }}

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-rtg",
     energy_required = 5,
@@ -15,11 +15,11 @@ RECIPE {
         {type = "item", name = "mechanical-parts-03", amount = 1},
     },
     results = {
-        {type = "item", name = "py-rtg", amount = 1}
-    }
+        {type = "item", name = "py-rtg", amount = 1},
+    },
 }:add_unlock("nuclear-power-mk02")
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-rtg",
     icon = "__pyalternativeenergygraphics__/graphics/icons/rtg.png",
@@ -28,10 +28,10 @@ ITEM {
     subgroup = "py-alternativeenergy-special-buildings",
     order = "d",
     place_result = "py-rtg",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "burner-generator",
     name = "py-rtg",
     icon = "__pyalternativeenergygraphics__/graphics/icons/rtg.png",
@@ -57,7 +57,7 @@ ENTITY {
         fuel_inventory_size = 1,
         burnt_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 0
+            pollution = 0,
         },
     },
     max_power_output = "40GW",
@@ -70,7 +70,7 @@ ENTITY {
                 frame_count = 1,
                 line_length = 1,
                 scale = 0.5,
-                shift = util.by_pixel(0, -16)
+                shift = util.by_pixel(0, -16),
             },
             {
                 filename = "__pyalternativeenergygraphics__/graphics/entity/rtg/l.png",
@@ -80,7 +80,7 @@ ENTITY {
                 draw_as_light = true,
                 line_length = 1,
                 scale = 0.5,
-                shift = util.by_pixel(0, -16)
+                shift = util.by_pixel(0, -16),
             },
             {
                 filename = "__pyalternativeenergygraphics__/graphics/entity/rtg/g.png",
@@ -90,7 +90,7 @@ ENTITY {
                 draw_as_glow = true,
                 line_length = 1,
                 scale = 0.5,
-                shift = util.by_pixel(0, -16)
+                shift = util.by_pixel(0, -16),
             },
             {
                 filename = "__pyalternativeenergygraphics__/graphics/entity/rtg/sh.png",
@@ -100,9 +100,9 @@ ENTITY {
                 line_length = 1,
                 draw_as_shadow = true,
                 scale = 0.5,
-                shift = util.by_pixel(16, 32)
+                shift = util.by_pixel(16, 32),
             },
-        }
+        },
     },
     impact_category = "metal-large",
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dodecanoic-acid",
     categories = {"fluid-separator"},
@@ -15,7 +15,7 @@ RECIPE {
     main_product = "dodecanoic-acid",
 }:add_unlock("mof")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dodecylamine",
     categories = {"chemistry"},
@@ -34,7 +34,7 @@ RECIPE {
     --main_product = "dodecanoic-acid",
 }:add_unlock("mof")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "iron-nanoparticles",
     categories = {"drp"},
@@ -54,7 +54,7 @@ RECIPE {
     --main_product = "dodecanoic-acid",
 }:add_unlock("mof")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "milfe",
     categories = {"nano"},
@@ -72,7 +72,7 @@ RECIPE {
     --main_product = "dodecanoic-acid",
 }:add_unlock("mof")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nanocarrier",
     categories = {"biofactory"},

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "chloroauric-acid",
     categories = {"electrolyzer"},
@@ -15,7 +15,7 @@ RECIPE {
     main_product = "chloroauric-acid",
 }:add_unlock("intermetallics-mk03")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "chloroauric-acid",
     icon = "__pyalternativeenergygraphics__/graphics/icons/chloroauric-acid.png",

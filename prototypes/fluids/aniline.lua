@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "aniline-01",
     categories = {"hpf"},
@@ -14,7 +14,7 @@ RECIPE {
     main_product = "aniline",
 }:add_unlock("additives")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "aniline-02",
     categories = {"hpf"},
@@ -30,7 +30,7 @@ RECIPE {
     main_product = "aniline",
 }:add_unlock("additives")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "aniline",
     icon = "__pyalternativeenergygraphics__/graphics/icons/aniline.png",

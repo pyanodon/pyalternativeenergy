@@ -4,7 +4,7 @@ RECIPE("bhoddos-mk03"):remove_ingredient("70-u-powder")
 RECIPE("fuelrod-mk01"):remove_unlock("advanced-material-processing-2")
 
 --removing old enrichement recipes
-for _, recipe_name in pairs {
+for _, recipe_name in pairs{
     "u-15",
     "u-15-2",
     "u-20",
@@ -99,7 +99,7 @@ data.raw.item["70-u-powder"] = nil
 --need pu238 for rtg for satelite limited amount from uranium. thorium can be used as a better breeding source as it can produce only pu238 which removes the need to spend effort seperating the pu238 from higher isotopes.
 --isotope seperation is hard and expensive. most pu238 made from neutron bombardment of neptunium-237 itself made from u236 separated from spent fuel which thorium is a good sorce for a more pure pu238. can also be made from americium thru curium. pu239 can be bombarded to pu240 and again to pu241. pu241 decays to am241. am241 bombarded to am242 which decays to cm242. cm242 decays to pu238. during element changes it also easier seperation of the elements chemically vs isotope seperation of mixed plutonium.
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "control-rod",
     categories = {"crafting"},
@@ -112,11 +112,11 @@ RECIPE {
         {type = "item", name = "boron",           amount = 10},
     },
     results = {
-        {type = "item", name = "control-rod", amount = 1}
-    }
+        {type = "item", name = "control-rod", amount = 1},
+    },
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "used-control-rod",
     categories = {"electrolyzer"},
@@ -131,10 +131,10 @@ RECIPE {
         {type = "item",  name = "control-rod", amount = 1, independent_probability = 0.5},
         {type = "fluid", name = "molten-salt", amount = 50},
     },
-    main_product = "control-rod"
+    main_product = "control-rod",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "neutron-absorbston",
     categories = {"neutron-absorber"},
@@ -143,11 +143,11 @@ RECIPE {
     enabled = false,
     energy_required = 50,
     ingredients = {
-        {type = "fluid", name = "neutron", amount = 50}
+        {type = "fluid", name = "neutron", amount = 50},
     },
     results = {},
     subgroup = "py-nuclear",
-    order = "c"
+    order = "c",
 }:add_unlock("nuclear-power")
 
 --PUREX
@@ -170,7 +170,8 @@ step 5a: UON + heat -> UO3 + off gas
 step 4b: P-solution + nitrous -> Pu-sol2
 step 5b: Pu-sol2 + ethanol + H2O2 -> Pu-sol3
 steb 6b: Pu-sol3 + heat -> PuO2 + offgas
-]] --
+]]
+--
 
 --varsol == kerosene/acetone
 
@@ -178,7 +179,7 @@ steb 6b: Pu-sol3 + heat -> PuO2 + offgas
 --mostly u238 from light enrichment
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tbp-2",
     ingredients =
@@ -186,7 +187,7 @@ RECIPE {
         {type = "fluid", name = "phosphoryl-chloride", amount = 50},
         {type = "item",  name = "barrel",              amount = 1},
         {type = "item",  name = "pyridine",            amount = 1},
-        {type = "fluid", name = "butanol",             amount = 50}
+        {type = "fluid", name = "butanol",             amount = 50},
     },
     results =
     {
@@ -194,10 +195,10 @@ RECIPE {
         {type = "fluid", name = "hydrogen-chloride", amount = 30},
     },
     main_product = "tbp",
-    categories = {"electrolyzer"}
+    categories = {"electrolyzer"},
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lithium-salt-fuel-seperation",
     categories = {"fluid-separator"},
@@ -210,25 +211,25 @@ RECIPE {
     results = {
         {type = "fluid", name = "hot-molten-salt",     amount = 10000, temperature = 5000},
         {type = "item",  name = "high-energy-waste-1", amount = 40},
-        {type = "fluid", name = "salt-solution",       amount = 200}
+        {type = "fluid", name = "salt-solution",       amount = 200},
     },
-    main_product = "high-energy-waste-1"
+    main_product = "high-energy-waste-1",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lithium-salt-fuel-seperation2",
     categories = {"fluid-separator"},
     enabled = false,
     energy_required = 20,
     ingredients = {
-        {type = "fluid", name = "reactor-waste-12",  amount = 100},
+        {type = "fluid", name = "reactor-waste-12", amount = 100},
         {type = "item",  name = "lithium-peroxide", amount = 7},
     },
     results = {
         {type = "fluid", name = "hot-molten-salt",     amount = 10000, temperature = 5000},
         {type = "item",  name = "high-energy-waste-1", amount = 40},
-        {type = "fluid", name = "salt-solution",       amount = 140}
+        {type = "fluid", name = "salt-solution",       amount = 140},
     },
     main_product = "high-energy-waste-1",
     icons =
@@ -237,23 +238,23 @@ RECIPE {
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png"},
     },
     subgroup = "py-nuclear-waste",
-    order = "b"
+    order = "b",
 }:add_unlock("nuclear-power-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lithium-salt-fuel-seperation3",
     categories = {"fluid-separator"},
     enabled = false,
     energy_required = 20,
     ingredients = {
-        {type = "fluid", name = "reactor-waste-13",  amount = 100},
+        {type = "fluid", name = "reactor-waste-13", amount = 100},
         {type = "item",  name = "lithium-peroxide", amount = 4},
     },
     results = {
         {type = "fluid", name = "hot-molten-salt",     amount = 10000, temperature = 5000},
         {type = "item",  name = "high-energy-waste-1", amount = 40},
-        {type = "fluid", name = "salt-solution",       amount = 80}
+        {type = "fluid", name = "salt-solution",       amount = 80},
     },
     main_product = "high-energy-waste-1",
     icons =
@@ -262,23 +263,23 @@ RECIPE {
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png"},
     },
     subgroup = "py-nuclear-waste",
-    order = "b"
+    order = "b",
 }:add_unlock("nuclear-power-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lithium-salt-fuel-seperation4",
     categories = {"fluid-separator"},
     enabled = false,
     energy_required = 20,
     ingredients = {
-        {type = "fluid", name = "reactor-waste-14",  amount = 100},
+        {type = "fluid", name = "reactor-waste-14", amount = 100},
         {type = "item",  name = "lithium-peroxide", amount = 1},
     },
     results = {
         {type = "fluid", name = "hot-molten-salt",     amount = 10000, temperature = 5000},
         {type = "item",  name = "high-energy-waste-1", amount = 40},
-        {type = "fluid", name = "salt-solution",       amount = 20}
+        {type = "fluid", name = "salt-solution",       amount = 20},
     },
     main_product = "high-energy-waste-1",
     icons =
@@ -287,10 +288,10 @@ RECIPE {
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png"},
     },
     subgroup = "py-nuclear-waste",
-    order = "b"
+    order = "b",
 }:add_unlock("nuclear-power-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "waste-uranium-disolving",
     categories = {"chemistry"},
@@ -298,15 +299,15 @@ RECIPE {
     energy_required = 10,
     ingredients = {
         {type = "item",  name = "high-energy-waste-1", amount = 5},
-        {type = "fluid", name = "sulfuric-acid",       amount = 50}
+        {type = "fluid", name = "sulfuric-acid",       amount = 50},
     },
     results = {
-        {type = "fluid", name = "purex-concentrate-1", amount = 100}
-    }
+        {type = "fluid", name = "purex-concentrate-1", amount = 100},
+    },
 }:add_unlock("nuclear-power")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purex-washing-1",
     categories = {"hydroclassifier"},
@@ -321,10 +322,10 @@ RECIPE {
         {type = "fluid", name = "purex-concentrate-2", amount = 60},
         {type = "fluid", name = "purex-waste-1",       amount = 30},
     },
-    main_product = "purex-concentrate-2"
+    main_product = "purex-concentrate-2",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purex-washing-2",
     categories = {"fluid-separator"},
@@ -339,10 +340,10 @@ RECIPE {
         {type = "fluid", name = "purex-concentrate-4", amount = 50},
         {type = "fluid", name = "purex-waste-1",       amount = 20},
     },
-    main_product = "purex-concentrate-3"
+    main_product = "purex-concentrate-3",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purex-washing-3",
     categories = {"compressor"},
@@ -357,10 +358,10 @@ RECIPE {
         {type = "fluid", name = "purex-pu-concentrate-2", amount = 50},
         {type = "fluid", name = "purex-waste-1",          amount = 10},
     },
-    main_product = "purex-concentrate-5"
+    main_product = "purex-concentrate-5",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purex-washing-4",
     categories = {"fluid-separator"},
@@ -374,12 +375,12 @@ RECIPE {
         {type = "fluid", name = "purex-concentrate-4",   amount = 60},
         {type = "fluid", name = "purex-waste-1",         amount = 5},
     },
-    main_product = "purex-concentrate-4"
+    main_product = "purex-concentrate-4",
 }:add_unlock("nuclear-power")
 
 --purex waste
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purex-waste-washing-1",
     categories = {"fluid-separator"},
@@ -392,12 +393,12 @@ RECIPE {
     results = {
         {type = "fluid", name = "purex-concentrate-1", amount = 25},
         {type = "fluid", name = "purex-waste-2",       amount = 40},
-        {type = "item",  name = "sb-chloride",         amount = 5}
+        {type = "item",  name = "sb-chloride",         amount = 5},
     },
-    main_product = "purex-waste-2"
+    main_product = "purex-waste-2",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purex-waste-washing-2",
     categories = {"hydroclassifier"},
@@ -411,10 +412,10 @@ RECIPE {
         {type = "fluid", name = "purex-concentrate-5", amount = 40},
         {type = "fluid", name = "purex-waste-3",       amount = 40},
     },
-    main_product = "purex-waste-3"
+    main_product = "purex-waste-3",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purex-waste-vitrification",
     categories = {"bof"},
@@ -424,7 +425,7 @@ RECIPE {
         {type = "fluid", name = "purex-waste-3",   amount = 250},
         {type = "item",  name = "stainless-steel", amount = 2},
         {type = "item",  name = "sugar",           amount = 5},
-        {type = "fluid", name = "molten-glass",    amount = 50}
+        {type = "fluid", name = "molten-glass",    amount = 50},
     },
     results = {
         {type = "fluid", name = "purex-concentrate-5",   amount = 15},
@@ -432,11 +433,11 @@ RECIPE {
         {type = "item",  name = "molybdenum-ore",        amount = 5},
         {type = "item",  name = "vitrified-glass",       amount = 1},
     },
-    main_product = "vitrified-glass"
+    main_product = "vitrified-glass",
 }:add_unlock("nuclear-power")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purex-raffinate-vitrification",
     categories = {"bof"},
@@ -446,7 +447,7 @@ RECIPE {
         {type = "fluid", name = "purex-raffinate", amount = 200},
         {type = "item",  name = "stainless-steel", amount = 2},
         {type = "item",  name = "sugar",           amount = 5},
-        {type = "fluid", name = "molten-glass",    amount = 50}
+        {type = "fluid", name = "molten-glass",    amount = 50},
     },
     results = {
         {type = "fluid", name = "purex-concentrate-5",   amount = 40},
@@ -454,13 +455,13 @@ RECIPE {
         {type = "item",  name = "molybdenum-ore",        amount = 5},
         {type = "item",  name = "vitrified-glass",       amount = 1},
     },
-    main_product = "vitrified-glass"
+    main_product = "vitrified-glass",
 }:add_unlock("nuclear-power")
 
 
 --plutonium washing
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plutonium-washing-1",
     categories = {"hydroclassifier"},
@@ -475,10 +476,10 @@ RECIPE {
         {type = "fluid", name = "purex-concentrate-3",    amount = 40},
         {type = "fluid", name = "purex-waste-1",          amount = 5},
     },
-    main_product = "purex-pu-concentrate-1"
+    main_product = "purex-pu-concentrate-1",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plutonium-washing-2",
     categories = {"hydroclassifier"},
@@ -493,10 +494,10 @@ RECIPE {
         {type = "fluid", name = "purex-concentrate-4",    amount = 40},
         {type = "fluid", name = "purex-raffinate",        amount = 30},
     },
-    main_product = "purex-pu-concentrate-2"
+    main_product = "purex-pu-concentrate-2",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plutonium-washing-3",
     categories = {"flotation"},
@@ -511,10 +512,10 @@ RECIPE {
         {type = "fluid", name = "purex-u-concentrate-1",  amount = 100},
         {type = "fluid", name = "purex-raffinate",        amount = 20},
     },
-    main_product = "purex-pu-concentrate-3"
+    main_product = "purex-pu-concentrate-3",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plutonium-peroxide",
     categories = {"chemistry"},
@@ -522,15 +523,15 @@ RECIPE {
     energy_required = 10,
     ingredients = {
         {type = "fluid", name = "purex-pu-concentrate-3", amount = 100},
-        {type = "fluid", name = "hydrogen-peroxide",      amount = 100}
+        {type = "fluid", name = "hydrogen-peroxide",      amount = 100},
     },
     results = {
-        {type = "fluid", name = "plutonium-peroxide", amount = 50}
+        {type = "fluid", name = "plutonium-peroxide", amount = 50},
     },
-    main_product = "plutonium-peroxide"
+    main_product = "plutonium-peroxide",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plutonium",
     categories = {"evaporator"},
@@ -538,17 +539,17 @@ RECIPE {
     energy_required = 2,
     ingredients = {
         {type = "fluid", name = "plutonium-peroxide", amount = 100},
-        {type = "fluid", name = "ethanol",            amount = 50}
+        {type = "fluid", name = "ethanol",            amount = 50},
     },
     results = {
-        {type = "item", name = "plutonium-oxide", amount = 10}
+        {type = "item", name = "plutonium-oxide", amount = 10},
     },
-    main_product = "plutonium-oxide"
+    main_product = "plutonium-oxide",
 }:add_unlock("uranium-processing")
 
 --URANIUM
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uranium-washing-1",
     categories = {"hydroclassifier"},
@@ -561,10 +562,10 @@ RECIPE {
         {type = "fluid", name = "purex-u-concentrate-2", amount = 50},
         {type = "fluid", name = "purex-raffinate",       amount = 30},
     },
-    main_product = "purex-u-concentrate-2"
+    main_product = "purex-u-concentrate-2",
 }:add_unlock("nuclear-power-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uranium-washing-2",
     categories = {"hydroclassifier"},
@@ -580,10 +581,10 @@ RECIPE {
         {type = "fluid", name = "purex-raffinate",       amount = 10},
         {type = "item",  name = "tbp",                   amount = 1, independent_probability = 0.5, ignored_by_productivity = 1},
     },
-    main_product = "purex-u-concentrate-3"
+    main_product = "purex-u-concentrate-3",
 }:add_unlock("nuclear-power-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uranium",
     categories = {"evaporator"},
@@ -593,13 +594,13 @@ RECIPE {
         {type = "fluid", name = "purex-u-concentrate-3", amount = 10},
     },
     results = {
-        {type = "item", name = "uranium-oxide", amount = 1}
-    }
+        {type = "item", name = "uranium-oxide", amount = 1},
+    },
 }:add_unlock("nuclear-power-mk02")
 
 --purex raffinate
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purex-raffinate-1",
     categories = {"pan"},
@@ -607,16 +608,16 @@ RECIPE {
     energy_required = 10,
     ingredients = {
         {type = "fluid", name = "purex-raffinate", amount = 150},
-        {type = "fluid", name = "ammonia",         amount = 50}
+        {type = "fluid", name = "ammonia",         amount = 50},
     },
     results = {
         {type = "item",  name = "niobium-ore",       amount = 5},
         {type = "fluid", name = "purex-raffinate-2", amount = 50},
     },
-    main_product = "purex-raffinate-2"
+    main_product = "purex-raffinate-2",
 }:add_unlock("nuclear-power-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purex-raffinate-2",
     categories = {"hydroclassifier"},
@@ -624,16 +625,16 @@ RECIPE {
     energy_required = 10,
     ingredients = {
         {type = "fluid", name = "purex-raffinate-2",   amount = 150},
-        {type = "fluid", name = "acid-strip-solution", amount = 40}
+        {type = "fluid", name = "acid-strip-solution", amount = 40},
     },
     results = {
         {type = "fluid", name = "purex-raffinate-3", amount = 50},
         {type = "fluid", name = "re-pulp-01",        amount = 50},
     },
-    main_product = "purex-raffinate-3"
+    main_product = "purex-raffinate-3",
 }:add_unlock("nuclear-power-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "purex-raffinate-3",
     categories = {"pan"},
@@ -641,16 +642,16 @@ RECIPE {
     energy_required = 10,
     ingredients = {
         {type = "fluid", name = "purex-raffinate-3", amount = 100},
-        {type = "item",  name = "sodium-carbonate",  amount = 4}
+        {type = "item",  name = "sodium-carbonate",  amount = 4},
     },
     results = {
         {type = "fluid", name = "ac", amount = 50},
-    }
+    },
 }:add_unlock("nuclear-power-mk03")
 
 --ac reduction
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ac-oxygenated",
     categories = {"hydroclassifier"},
@@ -658,14 +659,14 @@ RECIPE {
     energy_required = 10,
     ingredients = {
         {type = "fluid", name = "ac",     amount = 80},
-        {type = "fluid", name = "oxygen", amount = 200}
+        {type = "fluid", name = "oxygen", amount = 200},
     },
     results = {
         {type = "fluid", name = "ac-oxygenated", amount = 40},
-    }
+    },
 }:add_unlock("nuclear-power-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "americium-reduction",
     categories = {"pan"},
@@ -673,16 +674,16 @@ RECIPE {
     energy_required = 10,
     ingredients = {
         {type = "fluid", name = "ac-oxygenated", amount = 60},
-        {type = "item",  name = "th-oxide",      amount = 10}
+        {type = "item",  name = "th-oxide",      amount = 10},
     },
     results = {
         {type = "fluid", name = "c-oxygenated",    amount = 20},
         {type = "item",  name = "americium-oxide", amount = 5},
     },
-    main_product = "americium-oxide"
+    main_product = "americium-oxide",
 }:add_unlock("nuclear-power-mk03") --thorium is a reducing agent and therefore should be an oxide
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "curium-reduction",
     categories = {"hpf"},
@@ -690,16 +691,16 @@ RECIPE {
     energy_required = 10,
     ingredients = {
         {type = "fluid", name = "c-oxygenated", amount = 60},
-        {type = "item",  name = "lithium",      amount = 3}
+        {type = "item",  name = "lithium",      amount = 3},
     },
     results = {
         {type = "item", name = "cm-250", amount = 2},
     },
     subgroup = "py-nuclear-isotopes",
-    order = "96-250"
+    order = "96-250",
 }:add_unlock("nuclear-power-mk03") --lithium is a reducing agent and therefore should be an oxide
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-chloride-to-ore",
     categories = {"hpf"},
@@ -707,19 +708,19 @@ RECIPE {
     energy_required = 10,
     ingredients = {
         {type = "item",  name = "sb-chloride", amount = 10},
-        {type = "fluid", name = "water",       amount = 200}
+        {type = "fluid", name = "water",       amount = 200},
     },
     results = {
         {type = "item",  name = "antimonium-ore",    amount = 4},
-        {type = "fluid", name = "hydrogen-chloride", amount = 50}
+        {type = "fluid", name = "hydrogen-chloride", amount = 50},
     },
     icons = py.composite_icon("antimonium-ore", "sb-chloride"),
-    main_product = "antimonium-ore"
+    main_product = "antimonium-ore",
 }:add_unlock("nuclear-power-mk03")
 
 --MANHATTEN PROJECT--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "split-yellowcake",
     enabled = false,
@@ -733,14 +734,14 @@ RECIPE {
     },
     results = {
         {type = "item", name = "u-235", amount = 10, independent_probability = 0.1},
-        {type = "item", name = "u-238", amount = 10, independent_probability = 0.9}
+        {type = "item", name = "u-238", amount = 10, independent_probability = 0.9},
     },
     --main_product = "u-235",
     subgroup = "py-rawores-uranium",
-    order = "q-3"
+    order = "q-3",
 }:add_unlock("uranium-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fuel-cell-dissolve",
     enabled = false,
@@ -751,14 +752,14 @@ RECIPE {
         {type = "item",  name = "depleted-uranium-fuel-cell", amount = 10},
         {type = "item",  name = "sodium-hydroxide",           amount = 15},
         {type = "fluid", name = "water",                      amount = 250},
-        {type = "fluid", name = "sulfuric-acid",              amount = 250}
+        {type = "fluid", name = "sulfuric-acid",              amount = 250},
     },
     results = {
-        {type = "fluid", name = "sb-phosphate-1", amount = 100}
+        {type = "fluid", name = "sb-phosphate-1", amount = 100},
     },
 }:add_unlock("uranium-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "antimony-phosphate",
     enabled = false,
@@ -768,16 +769,16 @@ RECIPE {
     {
         {type = "fluid", name = "sb-phosphate-1",  amount = 5},
         {type = "item",  name = "sb-oxide",        amount = 5},
-        {type = "fluid", name = "phosphoric-acid", amount = 250}
+        {type = "fluid", name = "phosphoric-acid", amount = 250},
     },
     results = {
         {type = "item",  name = "sb-hpo-pu",           amount = 10},
-        {type = "fluid", name = "purex-concentrate-1", amount = 100}
+        {type = "fluid", name = "purex-concentrate-1", amount = 100},
     },
     main_product = "sb-hpo-pu",
 }:add_unlock("uranium-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plutonium-oxidation",
     enabled = false,
@@ -786,16 +787,16 @@ RECIPE {
     ingredients =
     {
         {type = "item",  name = "sb-hpo-pu",         amount = 5},
-        {type = "fluid", name = "hydrogen-peroxide", amount = 250}
+        {type = "fluid", name = "hydrogen-peroxide", amount = 250},
     },
     results = {
         {type = "fluid", name = "plutonium-peroxide", amount = 100},
-        {type = "fluid", name = "sb-phosphate-2",     amount = 100}
+        {type = "fluid", name = "sb-phosphate-2",     amount = 100},
     },
     main_product = "plutonium-peroxide",
 }:add_unlock("uranium-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "antimony-phosphate-2",
     enabled = false,
@@ -811,12 +812,12 @@ RECIPE {
     results = {
         {type = "fluid", name = "plutonium-peroxide",  amount = 100},
         {type = "fluid", name = "purex-concentrate-1", amount = 100},
-        {type = "fluid", name = "sb-phosphate-3",      amount = 100}
+        {type = "fluid", name = "sb-phosphate-3",      amount = 100},
     },
     main_product = "plutonium-peroxide",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plutonium-oxidation-2",
     enabled = false,
@@ -829,12 +830,12 @@ RECIPE {
     },
     results = {
         {type = "fluid", name = "plutonium-peroxide", amount = 100},
-        {type = "fluid", name = "purex-raffinate",    amount = 100}
+        {type = "fluid", name = "purex-raffinate",    amount = 100},
     },
     main_product = "plutonium-peroxide",
 }:add_unlock("nuclear-power-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yellow-cake-uf6",
     categories = {"hydroclassifier"}, --pyfe screener
@@ -843,7 +844,7 @@ RECIPE {
     ingredients = {
         {type = "item",  name = "yellow-cake",       amount = 5},
         {type = "fluid", name = "hydrofluoric-acid", amount = 50},
-        {type = "fluid", name = "fluorine-gas",      amount = 50}
+        {type = "fluid", name = "fluorine-gas",      amount = 50},
     },
     results = {
         {type = "fluid", name = "uf6", amount = 100, temperature = 70},

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mova-pulp3",
     categories = {"carbonfilter"},
@@ -16,7 +16,7 @@ RECIPE {
     main_product = "mova-pulp3",
 }:add_unlock("nanozymes")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "mova-pulp3",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mova-pulp3.png",

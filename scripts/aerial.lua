@@ -100,12 +100,13 @@ Aerial.events = {}
         refresh_networks = false,
     }
 
-]] --
+]]
+--
 
 local pathfind_flags = {
     allow_destroy_friendly_entities = true,
     allow_paths_through_own_entities = true,
-    low_priority = true
+    low_priority = true,
 }
 
 -- Set up a metamethod to guarantee tables have sub-tables when indexed
@@ -115,7 +116,7 @@ local dynamic_index = {
         local tbl = {}
         rawset(self, index, tbl)
         return tbl
-    end
+    end,
 }
 script.register_metatable("dynamic_index", dynamic_index)
 
@@ -137,7 +138,7 @@ local buffer_capacities = {
     ["aerial-blimp-mk01"] = (200 * 2 ^ 1) * 1000000, -- x * MJ
     ["aerial-blimp-mk02"] = (200 * 2 ^ 2) * 1000000, -- x * MJ
     ["aerial-blimp-mk03"] = (200 * 2 ^ 3) * 1000000, -- x * MJ
-    ["aerial-blimp-mk04"] = (200 * 2 ^ 4) * 1000000  -- x * MJ
+    ["aerial-blimp-mk04"] = (200 * 2 ^ 4) * 1000000, -- x * MJ
 }
 
 local placement_restriction_text_color = {255, 60, 60}
@@ -237,7 +238,7 @@ local function add_pole(pole_entity)
         entity = pole_entity,
         network_id = network_id,
         list_index = #storage.aerials.poles_by_network[network_id] + 1,
-        unit_number = unit_number
+        unit_number = unit_number,
     }
     storage.aerials.poles[unit_number] = pole
     storage.aerials.poles_by_network[network_id][pole.list_index] = pole
@@ -260,7 +261,7 @@ local function remove_pole(pole_data)
     -- This maintains a contiguous table
     if target_index ~= final_index then
         network_poles[target_index] = network_poles[final_index]
-        network_poles[target_index]--[[@cast -?]].list_index = target_index
+        network_poles[target_index] --[[@cast -?]].list_index = target_index
     end
     network_poles[final_index] = nil
     -- Remove or migrate the accumulators
@@ -389,11 +390,11 @@ local function get_or_create_accumulator(aerial_entity, network_override)
         end
         -- Yep, we have a pole to base on
         ---@cast accumulator LuaEntity?
-        accumulator = aerial_entity.surface.create_entity {
+        accumulator = aerial_entity.surface.create_entity{
             name = name .. "-accumulator",
             position = first_pole.position,
             force = aerial_entity.force,
-            create_build_effect_smoke = false
+            create_build_effect_smoke = false,
         }
         ---@cast accumulator LuaEntity shows as LuaEntity? otherwise
         accumulator.destructible = false
@@ -409,7 +410,7 @@ local function get_or_create_accumulator(aerial_entity, network_override)
                 local unit_id = aerial_entity.unit_number
                 log(string.format("Accumulator created for network %d (turbine ID %d) ended up on network %d at [%.2f, %.2f]", network_override, unit_id, network_id, position.x, position.y))
                 -- Migrate the aerial to the new network - it's highly likely the old network isn't usable
-                storage.aerials.aerial_data[unit_id--[[@as uint]]].network_id = network_id
+                storage.aerials.aerial_data[ unit_id --[[@as uint]] ].network_id = network_id
                 increment_turbine_count(network_id, name, -1)
                 increment_turbine_count(network_override, name, 1)
                 -- Check if the network already has an accumulator that we've now duplicated
@@ -429,11 +430,11 @@ local function get_or_create_accumulator(aerial_entity, network_override)
         end
         -- implied return nil
     else -- Make an accumulator and get its network ID, checking for an accumulator on that network
-        local accumulator = aerial_entity.surface.create_entity {
+        local accumulator = aerial_entity.surface.create_entity{
             name = name .. "-accumulator",
             position = aerial_entity.position,
             force = aerial_entity.force,
-            create_build_effect_smoke = false
+            create_build_effect_smoke = false,
         }
         ---@cast accumulator LuaEntity shows as LuaEntity? otherwise
         accumulator.destructible = false
@@ -479,7 +480,7 @@ local function refresh_networks()
     storage.aerials.poles = {}
     storage.aerials.poles_by_network = solid_table()
     for _, surface in pairs(game.surfaces) do
-        for _, pole in pairs(surface.find_entities_filtered {type = "electric-pole"}) do
+        for _, pole in pairs(surface.find_entities_filtered{type = "electric-pole"}) do
             local network_id = pole.electric_network_id
             if network_id then
                 -- One is an array, one is a list. This allows ease of selecting a random pole.
@@ -489,7 +490,7 @@ local function refresh_networks()
                     entity = pole,
                     list_index = index,
                     network_id = network_id,
-                    unit_number = unit_number
+                    unit_number = unit_number,
                 }
                 storage.aerials.poles[unit_number] = pole_data
                 storage.aerials.poles_by_network[network_id][index] = pole_data
@@ -514,7 +515,7 @@ local function refresh_networks()
                 network_id = target_network_id
             end
         end
-        local type_name = aerial.entity.name--[[@as AerialTurbineName]]
+        local type_name = aerial.entity.name --[[@as AerialTurbineName]]
         get_or_create_accumulator(aerial.entity, network_id)
         increment_turbine_count(network_id, type_name, 1, true)
         ::continue::
@@ -601,8 +602,8 @@ Aerial.on_init = function()
     end
     local yeeted_count = 0
     for _, surface in pairs(game.surfaces) do
-        for _, entity in pairs(surface.find_entities_filtered {
-            name = accumulator_array
+        for _, entity in pairs(surface.find_entities_filtered{
+            name = accumulator_array,
         }) do
             -- Check every accumulator to see if it's in our global table
             if entity.valid then
@@ -648,7 +649,7 @@ local function calc_stored_energy(aerial)
     end
     if previous_position then
         local distance = calc_distance(previous_position, entity.position)
-        return distance * energy_per_distance[entity.name--[[@as AerialTurbineName]]] * distance_bonus, distance_bonus
+        return distance * energy_per_distance[ entity.name --[[@as AerialTurbineName]] ] * distance_bonus, distance_bonus
     end
     return 0, distance_bonus
 end
@@ -705,7 +706,7 @@ local function validate_base(base, unit_number)
             for i = 1, #inventory do
                 local stack = inventory[i]
                 if stack.valid_for_read then
-                    local spilled_results = chest.surface.spill_item_stack {position = position, stack = stack, enable_looted = true, force = force, allow_belts = false}
+                    local spilled_results = chest.surface.spill_item_stack{position = position, stack = stack, enable_looted = true, force = force, allow_belts = false}
                     for ii = 1, #spilled_results do
                         spilled_results[ii].order_deconstruction(force)
                     end
@@ -737,9 +738,9 @@ local function store_turbine(electric_network_id, name, inventory)
             and aerial.network_id == electric_network_id
         then
             accumulate(aerial)
-            stack.set_stack {
+            stack.set_stack{
                 name = name,
-                count = 1
+                count = 1,
             }
             stack.tags = {lifetime_generation = aerial.lifetime_generation}
             stack.custom_description = {"", aerial.entity.prototype.localised_description, "\n", {"aerial-gui.lifetime-generation", py.format_energy(aerial.lifetime_generation, "J")}}
@@ -763,24 +764,24 @@ local function release_turbine(aerial_base_data, name, stack)
     -- Return if we don't mee the minimum 3 poles per turbine
     if 3 * (aerial_turbines + 1) > electric_poles then
         for _, player in pairs(game.connected_players) do
-            player.create_local_flying_text {
+            player.create_local_flying_text{
                 position = position,
                 create_at_cursor = false,
                 text = {"aerial-gui.airspace-too-crowded"},
-                color = {255, 60, 60}
+                color = {255, 60, 60},
             }
         end
         return false
     end
 
     storage.aerials.electric_network_id_override = electric_network_id
-    surface.create_entity {
+    surface.create_entity{
         name = name,
         position = position,
         force = combinator.force_index,
         create_build_effect_smoke = false,
         item = stack,
-        raise_built = true
+        raise_built = true,
     }
     storage.aerials.electric_network_id_override = nil
     stack.clear()
@@ -831,9 +832,9 @@ Aerial.events[117] = function()
                 local force = chest.force
                 -- Spill the inventory and mark the items on the ground for deconstruction
                 for i = 1, #inventory do
-                    local stack = inventory[i]--[[@as LuaItemStack]]
+                    local stack = inventory[i] --[[@as LuaItemStack]]
                     if stack.valid_for_read then
-                        local spilled_results = chest.surface.spill_item_stack {position = position, stack = stack, enable_looted = true, force = force, allow_belts = false}
+                        local spilled_results = chest.surface.spill_item_stack{position = position, stack = stack, enable_looted = true, force = force, allow_belts = false}
                         for ii = 1, #spilled_results do
                             spilled_results[ii].order_deconstruction(force)
                         end
@@ -846,7 +847,7 @@ Aerial.events[117] = function()
         end
 
 
-        local control = combinator.get_or_create_control_behavior()--[[@as LuaConstantCombinatorControlBehavior]].sections[1]--[[@as LuaLogisticSection]]
+        local control = combinator.get_or_create_control_behavior() --[[@as LuaConstantCombinatorControlBehavior]].sections[1] --[[@as LuaLogisticSection]]
 
         -- I guess we do this to make the combinator not use power and thus not flicker at low power? Seems weird...
         if animation.energy == 0 then
@@ -921,7 +922,7 @@ Aerial.events[117] = function()
                 local accumulator = storage.aerials.accumulators[electric_network_id][name]
                 if exists_and_valid(accumulator) then
                     stored_energy = stored_energy + accumulator.energy
-                    max_energy = max_energy + accumulator.electric_buffer_size--[[@as number]]
+                    max_energy = max_energy + accumulator.electric_buffer_size --[[@as number]]
                 end
             end
         end
@@ -945,7 +946,7 @@ Aerial.events[117] = function()
         })
         control.set_slot(10, {
             value = "signal-green",
-            min = max_energy
+            min = max_energy,
         })
 
         -- Update the blimp count signals
@@ -953,11 +954,11 @@ Aerial.events[117] = function()
             local name = "aerial-blimp-mk0" .. i
             control.set_slot(i, {
                 value = "signal-" .. i,
-                min = existing_turbines[name] or 0
+                min = existing_turbines[name] or 0,
             })
             control.set_slot(i + 4, {
                 value = "signal-" .. letter,
-                min = inventory.get_item_count(name)
+                min = inventory.get_item_count(name),
             })
         end
 
@@ -968,21 +969,21 @@ end
 ---Parks the given turbine, prints an error in chat, and removes it from the global data tables
 ---@param entity LuaEntity the turbine to park
 local function park_and_error(entity)
-    rendering.draw_sprite {
+    rendering.draw_sprite{
         sprite = "utility.electricity_icon",
         target = entity,
         surface = entity.surface,
-        render_layer = "air-entity-info-icon"
+        render_layer = "air-entity-info-icon",
     }
-    game.print {"aerial-gui.stranded", entity.name, entity.position.x, entity.position.y}--[[@as LocalisedString]]
-    Aerial.events.on_destroyed {entity = entity}
+    game.print{"aerial-gui.stranded", entity.name, entity.position.x, entity.position.y} --[[@as LocalisedString]]
+    Aerial.events.on_destroyed{entity = entity}
 end
 
 ---Finds a target electric pole for the given turbine and issues the AI command to travel to it, if found
 ---@param aerial AerialsTurbineDataTableEntry the data table of the turbine to command
 local function find_target(aerial)
     local entity = aerial.entity
-    local name = entity.name--[[@as AerialTurbineName]]
+    local name = entity.name --[[@as AerialTurbineName]]
 
     -- Store the previous target
     local previous_target = aerial.target --[[@as LuaEntity?]]
@@ -1032,7 +1033,7 @@ local function find_target(aerial)
         end
     end
 
-    local all_poles = storage.aerials.poles_by_network[network_id]--[[@as AerialPolesTableEntry[] ]]
+    local all_poles = storage.aerials.poles_by_network[network_id] --[[@as AerialPolesTableEntry[] ]]
     local pole_count = #all_poles
 
     if pole_count < 2 then
@@ -1051,11 +1052,11 @@ local function find_target(aerial)
     local target
     repeat
         local index = math.random(pole_count)
-        target = all_poles[index]--[[@cast -?]].entity
+        target = all_poles[index] --[[@cast -?]].entity
         -- ruh roh
         if not target or not target.valid then
             target = nil
-            remove_pole(all_poles[index]--[[@cast -?]])
+            remove_pole(all_poles[index] --[[@cast -?]])
             -- re-count for our random indexing
             pole_count = #all_poles
             -- We removed the only valid target!
@@ -1071,12 +1072,12 @@ local function find_target(aerial)
     aerial.target = target
     aerial.starting_position = entity.position
     local target_position = target.position
-    entity.commandable--[[@cast -?]].set_command {
+    entity.commandable --[[@cast -?]].set_command{
         type = defines.command.go_to_location,
-        destination = {target_position.x, target_position.y--[[@cast -?]] - 5},
+        destination = {target_position.x, target_position.y --[[@cast -?]] - 5},
         distraction = defines.distraction.none,
         radius = 7, -- Length of the blimp
-        pathfind_flags = pathfind_flags
+        pathfind_flags = pathfind_flags,
     }
 end
 
@@ -1121,7 +1122,7 @@ Aerial.events.on_built = function(event)
         local aerial = {
             entity = entity,
             network_id = electric_network_id,
-            lifetime_generation = tags.lifetime_generation or 0
+            lifetime_generation = tags.lifetime_generation or 0,
         }
 
         storage.aerials.aerial_data[entity.unit_number] = aerial
@@ -1135,7 +1136,7 @@ Aerial.events.on_built = function(event)
         accumulator.electric_buffer_size = buffer_capacities[entity_name] * new_count
 
         -- Pick our target
-        find_target(aerial--[[@as AerialsTurbineDataTableEntry]])
+        find_target(aerial --[[@as AerialsTurbineDataTableEntry]])
         return
     end
     -- Pole?
@@ -1151,25 +1152,25 @@ Aerial.events.on_built = function(event)
     -- Base compound entity
     if entity_name == "aerial-base-combinator" then
         entity.operable = false
-        local animation = entity.surface.create_entity {
+        local animation = entity.surface.create_entity{
             name = "aerial-base-animation",
             position = entity.position,
             force = entity.force,
-            create_build_effect_smoke = false
+            create_build_effect_smoke = false,
         }
         animation.destructible = false
         animation.operable = false
-        local chest = entity.surface.create_entity {
+        local chest = entity.surface.create_entity{
             name = "aerial-base-chest",
             position = entity.position,
             force = entity.force,
-            create_build_effect_smoke = false
+            create_build_effect_smoke = false,
         }
         chest.destructible = false
         local aerial_base_data = {
             combinator = entity,
             animation = animation,
-            chest = chest
+            chest = chest,
         }
         storage.aerials.base_data[entity.unit_number] = aerial_base_data
         local inventory = aerial_base_data.chest.get_inventory(defines.inventory.chest)
@@ -1246,7 +1247,7 @@ Aerial.events.on_destroyed = function(event)
                         end
                     end
                     if stack.valid_for_read then
-                        chest.surface.spill_item_stack {position = chest.position, stack = stack, enable_looted = true, force = chest.force_index, allow_belts = false}
+                        chest.surface.spill_item_stack{position = chest.position, stack = stack, enable_looted = true, force = chest.force_index, allow_belts = false}
                     end
                 end
             end
@@ -1280,11 +1281,11 @@ local function build_aerial_gui(player, aerial)
     local entity = aerial.entity
 
     player.opened = nil
-    local main_frame = player.gui.screen.add {
+    local main_frame = player.gui.screen.add{
         type = "frame",
         name = "aerial_gui",
         caption = entity.prototype.localised_name,
-        direction = "vertical"
+        direction = "vertical",
     }
     main_frame.style.width = 336
     main_frame.tags = {unit_number = entity.unit_number}
@@ -1292,41 +1293,41 @@ local function build_aerial_gui(player, aerial)
     -- "I think that was needed to fix some weird error" --notnotmelon
     player.opened = main_frame
 
-    local content_frame = main_frame.add {type = "frame", name = "content_frame", direction = "vertical", style = "inside_shallow_frame_with_padding"}
+    local content_frame = main_frame.add{type = "frame", name = "content_frame", direction = "vertical", style = "inside_shallow_frame_with_padding"}
     content_frame.style.vertically_stretchable = true
-    local content_flow = content_frame.add {type = "flow", name = "content_flow", direction = "vertical"}
+    local content_flow = content_frame.add{type = "flow", name = "content_flow", direction = "vertical"}
     content_flow.style.vertical_spacing = 8
     content_flow.style.margin = {-4, 0, -4, 0}
     content_flow.style.vertical_align = "center"
 
-    local status_flow = content_flow.add {type = "flow", name = "status_flow", direction = "horizontal"}
+    local status_flow = content_flow.add{type = "flow", name = "status_flow", direction = "horizontal"}
     status_flow.style.vertical_align = "center"
-    local status_sprite = status_flow.add {type = "sprite", name = "status_sprite"}
+    local status_sprite = status_flow.add{type = "sprite", name = "status_sprite"}
     status_sprite.resize_to_sprite = false
     status_sprite.style.size = {16, 16}
     status_sprite.sprite = "utility/status_working"
-    status_flow.add {type = "label", name = "status_text"}.caption = {"entity-status.working"}
+    status_flow.add{type = "label", name = "status_text"}.caption = {"entity-status.working"}
 
-    content_flow.add {type = "progressbar", name = "progressbar", style = "electric_satisfaction_statistics_progressbar"}.style.horizontally_stretchable = true
+    content_flow.add{type = "progressbar", name = "progressbar", style = "electric_satisfaction_statistics_progressbar"}.style.horizontally_stretchable = true
 
-    local camera_frame = content_flow.add {type = "frame", name = "camera_frame", style = "py_nice_frame"}
-    local camera = camera_frame.add {type = "camera", name = "camera", style = "py_caravan_camera", position = entity.position, surface_index = entity.surface_index}
+    local camera_frame = content_flow.add{type = "frame", name = "camera_frame", style = "py_nice_frame"}
+    local camera = camera_frame.add{type = "camera", name = "camera", style = "py_caravan_camera", position = entity.position, surface_index = entity.surface_index}
     camera.visible = true
     camera.entity = entity
     camera.style.height = 180
     camera.zoom = 0.7
 
-    local camera_frame_2 = content_flow.add {type = "frame", name = "camera_frame_2", style = "py_nice_frame"}
-    camera = camera_frame_2.add {type = "camera", name = "camera", style = "py_caravan_camera", position = entity.position, surface_index = entity.surface_index}
+    local camera_frame_2 = content_flow.add{type = "frame", name = "camera_frame_2", style = "py_nice_frame"}
+    camera = camera_frame_2.add{type = "camera", name = "camera", style = "py_caravan_camera", position = entity.position, surface_index = entity.surface_index}
     camera.visible = true
     camera.entity = entity
     camera.style.height = 180
     camera.zoom = 0.7
 
-    content_flow.add {type = "label", name = "distance_bonus"}
-    content_flow.add {type = "label", name = "lifetime_generation"}
-    content_flow.add {type = "label", name = "airspace_traffic_flow"}
-    content_flow.add {type = "label", name = "arrival"}
+    content_flow.add{type = "label", name = "distance_bonus"}
+    content_flow.add{type = "label", name = "lifetime_generation"}
+    content_flow.add{type = "label", name = "airspace_traffic_flow"}
+    content_flow.add{type = "label", name = "arrival"}
 
     Aerial.update_gui(player)
 end
@@ -1435,7 +1436,7 @@ function Aerial.update_gui(player)
         local count = #last_20
         local sum = 0.0
         for I = 1, count do
-            sum = sum + last_20[I]--[[@as number]]
+            sum = sum + last_20[I] --[[@as number]]
         end
         local average = math.ceil(sum / count * 1000) / 10
         content_flow.distance_bonus.caption = {"aerial-gui.rpm-bonus-avg", distance_bonus_string, count, average}
@@ -1453,7 +1454,7 @@ function Aerial.update_gui(player)
         camera.entity = target
 
         local distance = math.max(0, calc_distance(target.position, entity.position) - 5)
-        local seconds = distance / travel_speeds[entity.name--[[@as AerialTurbineName]]]
+        local seconds = distance / travel_speeds[ entity.name --[[@as AerialTurbineName]] ]
         local minutes = math.floor(seconds / 60)
         local seconds_string = tostring(math.floor(seconds % 60))
         -- zero-pad the seconds to a length of two digits

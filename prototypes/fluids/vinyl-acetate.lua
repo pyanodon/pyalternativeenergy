@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "vinyl-acetate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/vinyl-acetate.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alternativeenergy-fluids",
-    order = "bb"
+    order = "bb",
 }

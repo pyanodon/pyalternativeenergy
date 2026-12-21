@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "photonic-chip",
     categories = {"electronic"},
@@ -23,7 +23,7 @@ RECIPE {
     --main_product = "middle-processed-lard",
 }:add_unlock("photonics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fbg",
     categories = {"pcb"},
@@ -44,7 +44,7 @@ RECIPE {
     --main_product = "middle-processed-lard",
 }:add_unlock("photonics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fdtd",
     categories = {"nano"},
@@ -63,7 +63,7 @@ RECIPE {
     --main_product = "middle-processed-lard",
 }:add_unlock("photonics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dieletric-mirror",
     categories = {"glassworks"},
@@ -83,7 +83,7 @@ RECIPE {
     --main_product = "middle-processed-lard",
 }:add_unlock("photonics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ti-n",
     categories = {"py-rawores-smelter"},
@@ -100,7 +100,7 @@ RECIPE {
     --main_product = "middle-processed-lard",
 }:add_unlock("photonics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "animal-reflectors",
     categories = {"gas-separator"},
@@ -121,7 +121,7 @@ RECIPE {
     --main_product = "middle-processed-lard",
 }:add_unlock("photonics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "photonic-crystal",
     categories = {"nmf"},
@@ -138,7 +138,7 @@ RECIPE {
     --main_product = "middle-processed-lard",
 }:add_unlock("photonics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "inverse-opal",
     categories = {"research"},
@@ -158,7 +158,7 @@ RECIPE {
     main_product = "inverse-opal",
 }:add_unlock("photonics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hardener",
     categories = {"chemistry"},
@@ -178,7 +178,7 @@ RECIPE {
     --main_product = "middle-processed-lard",
 }:add_unlock("photonics")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "glycidylamine",
     categories = {"research"},

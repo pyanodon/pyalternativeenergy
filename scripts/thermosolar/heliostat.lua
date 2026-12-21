@@ -30,7 +30,7 @@ function Heliostat.is_heliostat(heliostat)
 end
 
 function Heliostat.find_tower(heliostat)
-    return heliostat.surface.find_entities_filtered {name = "solar-tower-building", force = heliostat.force, radius = Thermosolar.tower_range, limit = 1, position = heliostat.position}[1]
+    return heliostat.surface.find_entities_filtered{name = "solar-tower-building", force = heliostat.force, radius = Thermosolar.tower_range, limit = 1, position = heliostat.position}[1]
 end
 
 Heliostat.min_void_temp = 0
@@ -40,10 +40,10 @@ function Heliostat.update_power_generation(tower, excluded_heliostat)
     if not tower_data then return end
 
     tower_data.heliostats = 0
-    for _, heliostat in pairs(tower.surface.find_entities_filtered {position = tower.position, radius = Thermosolar.tower_range, force = tower.force, type = "simple-entity-with-owner"}) do
+    for _, heliostat in pairs(tower.surface.find_entities_filtered{position = tower.position, radius = Thermosolar.tower_range, force = tower.force, type = "simple-entity-with-owner"}) do
         if heliostat ~= excluded_heliostat and Heliostat.is_heliostat(heliostat) then
             tower_data.heliostats = tower_data.heliostats + 1
-            heliostat = Heliostat.rotate_heliostat(heliostat, tower)--[[@as LuaEntity]]
+            heliostat = Heliostat.rotate_heliostat(heliostat, tower) --[[@as LuaEntity]]
         end
     end
     tower_data.max_production = (storage.energy_per_heliostat * tower_data.heliostats) * tower.surface.solar_power_multiplier
@@ -74,10 +74,10 @@ function Heliostat.rotate_heliostat(heliostat, tower)
 
     if sprite_num == old_sprite_num then return heliostat end
 
-    local rotated = heliostat.surface.create_entity {
+    local rotated = heliostat.surface.create_entity{
         name = "solar-tower-panel" .. sprite_num,
         position = heliostat.position,
-        force = heliostat.force
+        force = heliostat.force,
     }
     heliostat.destroy()
     ---@diagnostic disable-next-line: return-type-mismatch
@@ -90,11 +90,11 @@ Heliostat.events.on_built = function(event)
     if not entity.valid then return end
 
     if Heliostat.is_heliostat(entity) then
-        entity = Heliostat.rotate_heliostat(entity)--[[@as LuaEntity]]
+        entity = Heliostat.rotate_heliostat(entity) --[[@as LuaEntity]]
         local tower = Heliostat.find_tower(entity)
         if tower then Heliostat.update_power_generation(tower) end
     elseif entity.name == "solar-tower-building" then
-        local placement_restriction = entity.surface.create_entity {name = "sut-placement-distance", position = entity.position, force = entity.force}
+        local placement_restriction = entity.surface.create_entity{name = "sut-placement-distance", position = entity.position, force = entity.force}
         placement_restriction.destructible = false
         storage.heliostat_towers[entity.unit_number] = {entity = entity, unit_number = entity.unit_number, placement_restriction = placement_restriction, heliostats = 0}
         Heliostat.update_power_generation(entity)
@@ -121,50 +121,50 @@ end
 
 ---@param event EventData.on_gui_opened
 Heliostat.events.on_gui_opened = function(event)
-    local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
+    local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
     local entity = event.entity
     if event.gui_type ~= defines.gui_type.entity or not entity or entity.name ~= "solar-tower-building" then return end
 
     if player.gui.screen.heliostat_gui then player.gui.screen.heliostat_gui.destroy() end
-    local main_frame = player.gui.screen.add {type = "frame", name = "heliostat_gui", caption = entity.prototype.localised_name, direction = "vertical"}
-    main_frame.tags = {unit_number = entity.unit_number--[[@as number]]}
+    local main_frame = player.gui.screen.add{type = "frame", name = "heliostat_gui", caption = entity.prototype.localised_name, direction = "vertical"}
+    main_frame.tags = {unit_number = entity.unit_number --[[@as number]]}
     main_frame.auto_center = true
     main_frame.style.vertically_stretchable = true
     player.opened = main_frame
 
-    local content_frame = main_frame.add {type = "frame", name = "content_frame", style = "inside_shallow_frame_with_padding"}
+    local content_frame = main_frame.add{type = "frame", name = "content_frame", style = "inside_shallow_frame_with_padding"}
 
-    local camera_frame = content_frame.add {type = "frame", name = "camera_frame", style = "py_nice_frame"}
-    local camera = camera_frame.add {type = "camera", name = "camera", style = "py_caravan_camera", position = {x = entity.position.x,y = entity.position.y--[[@cast -?]] - 10}, surface_index = entity.surface.index}
+    local camera_frame = content_frame.add{type = "frame", name = "camera_frame", style = "py_nice_frame"}
+    local camera = camera_frame.add{type = "camera", name = "camera", style = "py_caravan_camera", position = {x = entity.position.x, y = entity.position.y --[[@cast -?]] - 10}, surface_index = entity.surface.index}
     camera.visible = true
     camera.style.height = 380
     camera.style.width = 200
     camera.zoom = 0.36
 
-    local content_flow = content_frame.add {type = "flow", name = "content_flow", direction = "vertical"}
+    local content_flow = content_frame.add{type = "flow", name = "content_flow", direction = "vertical"}
     content_flow.style.vertical_spacing = 8
     content_flow.style.left_margin = 4
     content_flow.style.vertical_align = "center"
     content_flow.style.width = 260
 
-    content_flow.add {type = "progressbar", name = "progressbar", style = "electric_satisfaction_statistics_progressbar"}.style.horizontally_stretchable = true
+    content_flow.add{type = "progressbar", name = "progressbar", style = "electric_satisfaction_statistics_progressbar"}.style.horizontally_stretchable = true
 
-    content_flow.add {type = "line"}
+    content_flow.add{type = "line"}
 
-    content_flow.add {type = "label", name = "total_heliostats"}
-    content_flow.add {type = "label", name = "average_generation"}
-    content_flow.add {type = "label", name = "effective_generation"}
-    content_flow.add {type = "label", name = "daylight"}
-    content_flow.add {type = "label", caption = {"heliostat-gui.range", Thermosolar.tower_range}}
-    content_flow.add {type = "label", caption = {"heliostat-gui.energy-per-heliostat", py.format_energy(storage.energy_per_heliostat, "W")}}
-    content_flow.add {type = "label", caption = {"heliostat-gui.target-temperature"}}
+    content_flow.add{type = "label", name = "total_heliostats"}
+    content_flow.add{type = "label", name = "average_generation"}
+    content_flow.add{type = "label", name = "effective_generation"}
+    content_flow.add{type = "label", name = "daylight"}
+    content_flow.add{type = "label", caption = {"heliostat-gui.range", Thermosolar.tower_range}}
+    content_flow.add{type = "label", caption = {"heliostat-gui.energy-per-heliostat", py.format_energy(storage.energy_per_heliostat, "W")}}
+    content_flow.add{type = "label", caption = {"heliostat-gui.target-temperature"}}
 
     Heliostat.update_gui(main_frame)
 end
 
 ---@param event EventData.on_gui_closed
 Heliostat.events.on_gui_closed = function(event)
-    local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
+    local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
     if (event.gui_type or player.opened_gui_type) == defines.gui_type.custom then
         local gui = player.gui.screen.heliostat_gui
         if gui then gui.destroy() end
@@ -191,7 +191,7 @@ end
 
 ---@param event EventData.CustomInputEvent
 py.on_event(py.events.on_entity_clicked(), function(event)
-    local player = game.get_player(event.player_index)--[[@as LuaPlayer]]
+    local player = game.get_player(event.player_index) --[[@as LuaPlayer]]
     if player.cursor_stack and player.cursor_stack.valid_for_read then return end
     local entity = player.selected
     if not entity or not Heliostat.is_heliostat(entity) then return end

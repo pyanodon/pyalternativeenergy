@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nickel-carbonyl",
     categories = {"chemistry"},
@@ -12,12 +12,12 @@ RECIPE {
     },
     results =
     {
-        {type = "fluid", name = "nickel-carbonyl", amount = 50}
+        {type = "fluid", name = "nickel-carbonyl", amount = 50},
     },
     --main_product = "butanol",
 }:add_unlock("biofet")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "nickel-carbonyl",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nickel-carbonyl.png",
@@ -26,5 +26,5 @@ FLUID {
     base_color = {r = 0.807, g = 0.1, b = 0.1},
     flow_color = {r = 1, g = 1, b = 1},
     subgroup = "py-alternativeenergy-fluids",
-    order = "ha"
+    order = "ha",
 }

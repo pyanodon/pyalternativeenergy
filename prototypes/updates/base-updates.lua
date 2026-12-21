@@ -3,7 +3,7 @@ local nuke_shockwave_starting_speed_deviation = 0.075
 
 -- TECH CHANGES
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mining-productivity-1",
     icon_size = 256,
@@ -12,8 +12,8 @@ TECHNOLOGY {
     {
         {
             type = "mining-drill-productivity-bonus",
-            modifier = 0.1
-        }
+            modifier = 0.1,
+        },
     },
     prerequisites = {"machines-mk01"},
     unit =
@@ -22,15 +22,15 @@ TECHNOLOGY {
         ingredients =
         {
             {"automation-science-pack", 1},
-            {"py-science-pack-1",       1}
+            {"py-science-pack-1",       1},
         },
-        time = 60
+        time = 60,
     },
     upgrade = true,
-    order = "c-k-f-e"
+    order = "c-k-f-e",
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mining-productivity-2",
     icon_size = 256,
@@ -39,8 +39,8 @@ TECHNOLOGY {
     {
         {
             type = "mining-drill-productivity-bonus",
-            modifier = 0.1
-        }
+            modifier = 0.1,
+        },
     },
     prerequisites = {"mining-productivity-1"},
     unit =
@@ -49,15 +49,15 @@ TECHNOLOGY {
         ingredients =
         {
             {"automation-science-pack", 1},
-            {"py-science-pack-1",       1}
+            {"py-science-pack-1",       1},
         },
-        time = 60
+        time = 60,
     },
     upgrade = true,
-    order = "c-k-f-e"
+    order = "c-k-f-e",
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mining-productivity-3",
     icon_size = 256,
@@ -66,8 +66,8 @@ TECHNOLOGY {
     {
         {
             type = "mining-drill-productivity-bonus",
-            modifier = 0.1
-        }
+            modifier = 0.1,
+        },
     },
     prerequisites = {"machines-mk02", "mining-productivity-2"},
     unit =
@@ -78,13 +78,13 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 60
+        time = 60,
     },
     upgrade = true,
-    order = "c-k-f-e"
+    order = "c-k-f-e",
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mining-productivity-4",
     icon_size = 256,
@@ -93,8 +93,8 @@ TECHNOLOGY {
     {
         {
             type = "mining-drill-productivity-bonus",
-            modifier = 0.1
-        }
+            modifier = 0.1,
+        },
     },
     prerequisites = {"machines-mk02", "mining-productivity-3"},
     unit =
@@ -108,13 +108,13 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"military-science-pack",   1},
         },
-        time = 60
+        time = 60,
     },
     upgrade = true,
-    order = "c-k-f-e"
+    order = "c-k-f-e",
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mining-productivity-5",
     icon_size = 256,
@@ -123,8 +123,8 @@ TECHNOLOGY {
     {
         {
             type = "mining-drill-productivity-bonus",
-            modifier = 0.1
-        }
+            modifier = 0.1,
+        },
     },
     prerequisites = {"mining-productivity-4"},
     unit =
@@ -134,15 +134,15 @@ TECHNOLOGY {
         {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
-            {"py-science-pack-2",   1}
+            {"py-science-pack-2",       1},
         },
-        time = 60
+        time = 60,
     },
     upgrade = true,
-    order = "c-k-f-e"
+    order = "c-k-f-e",
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mining-productivity-6",
     icon_size = 256,
@@ -151,8 +151,8 @@ TECHNOLOGY {
     {
         {
             type = "mining-drill-productivity-bonus",
-            modifier = 0.1
-        }
+            modifier = 0.1,
+        },
     },
     prerequisites = {"machines-mk03", "mining-productivity-5"},
     unit =
@@ -162,15 +162,15 @@ TECHNOLOGY {
         {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
-            {"chemical-science-pack",   1}
+            {"chemical-science-pack",   1},
         },
-        time = 60
+        time = 60,
     },
     upgrade = true,
-    order = "c-k-f-e"
+    order = "c-k-f-e",
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mining-productivity-7",
     icon_size = 256,
@@ -179,8 +179,8 @@ TECHNOLOGY {
     {
         {
             type = "mining-drill-productivity-bonus",
-            modifier = 0.1
-        }
+            modifier = 0.1,
+        },
     },
     prerequisites = {"mining-productivity-6"},
     unit =
@@ -191,15 +191,15 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
-            {"py-science-pack-3", 1}
+            {"py-science-pack-3",       1},
         },
-        time = 60
+        time = 60,
     },
     upgrade = true,
-    order = "c-k-f-e"
+    order = "c-k-f-e",
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mining-productivity-8",
     icon_size = 256,
@@ -208,8 +208,8 @@ TECHNOLOGY {
     {
         {
             type = "mining-drill-productivity-bonus",
-            modifier = 0.1
-        }
+            modifier = 0.1,
+        },
     },
     prerequisites = {"machines-mk04", "mining-productivity-7"},
     unit =
@@ -220,15 +220,15 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
-        time = 60
+        time = 60,
     },
     upgrade = true,
-    order = "c-k-f-e"
+    order = "c-k-f-e",
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mining-productivity-9",
     icon_size = 256,
@@ -237,8 +237,8 @@ TECHNOLOGY {
     {
         {
             type = "mining-drill-productivity-bonus",
-            modifier = 0.1
-        }
+            modifier = 0.1,
+        },
     },
     prerequisites = {"mining-productivity-8"},
     unit =
@@ -250,15 +250,15 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
-            {"py-science-pack-4",    1}
+            {"py-science-pack-4",       1},
         },
-        time = 60
+        time = 60,
     },
     upgrade = true,
-    order = "c-k-f-e"
+    order = "c-k-f-e",
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mining-productivity-10",
     icon_size = 256,
@@ -267,8 +267,8 @@ TECHNOLOGY {
     {
         {
             type = "mining-drill-productivity-bonus",
-            modifier = 0.1
-        }
+            modifier = 0.1,
+        },
     },
     prerequisites = {"mining-productivity-9"},
     unit =
@@ -280,15 +280,15 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
-            {"utility-science-pack",    1}
+            {"utility-science-pack",    1},
         },
-        time = 60
+        time = 60,
     },
     upgrade = true,
-    order = "c-k-f-e"
+    order = "c-k-f-e",
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mining-productivity-11",
     icon_size = 256,
@@ -297,8 +297,8 @@ TECHNOLOGY {
     {
         {
             type = "mining-drill-productivity-bonus",
-            modifier = 0.1
-        }
+            modifier = 0.1,
+        },
     },
     prerequisites = {"mining-productivity-10"},
     unit =
@@ -311,15 +311,15 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
             {"utility-science-pack",    1},
-            {"space-science-pack",      1}
+            {"space-science-pack",      1},
         },
-        time = 60
+        time = 60,
     },
     upgrade = true,
-    order = "c-k-f-e"
+    order = "c-k-f-e",
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "mining-productivity-12",
     icon_size = 256,
@@ -328,8 +328,8 @@ TECHNOLOGY {
     {
         {
             type = "mining-drill-productivity-bonus",
-            modifier = 0.1
-        }
+            modifier = 0.1,
+        },
     },
     prerequisites = {"mining-productivity-11"},
     unit =
@@ -342,13 +342,13 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
             {"utility-science-pack",    1},
-            {"space-science-pack",      1}
+            {"space-science-pack",      1},
         },
-        time = 60
+        time = 60,
     },
     max_level = "infinite",
     upgrade = true,
-    order = "c-k-f-e"
+    order = "c-k-f-e",
 }
 
 TECHNOLOGY("uranium-processing"):unhide().enabled = true
@@ -371,13 +371,13 @@ TECHNOLOGY("speed-module-3"):add_pack("military-science-pack")
 TECHNOLOGY("productivity-module-3"):add_pack("military-science-pack")
 TECHNOLOGY("efficiency-module-3"):add_pack("military-science-pack")
 
-TECHNOLOGY("advanced-material-processing-2"):set_fields {prerequisites = {}}:remove_pack("chemical-science-pack"):remove_pack("py-science-pack-3")
+TECHNOLOGY("advanced-material-processing-2"):set_fields{prerequisites = {}}:remove_pack("chemical-science-pack"):remove_pack("py-science-pack-3")
 
 RECIPE("heat-pipe"):add_unlock("advanced-material-processing-2")
 RECIPE("heat-exchanger"):add_unlock("advanced-material-processing-2")
 RECIPE("steam-turbine"):add_unlock("advanced-material-processing-2"):replace_ingredient("super-steel", "stainless-steel")
 
-RECIPE("assembling-machine-3"):remove_ingredient("small-parts-02"):add_ingredient {type = "item", name = "mechanical-parts-02", amount = 5}
+RECIPE("assembling-machine-3"):remove_ingredient("small-parts-02"):add_ingredient{type = "item", name = "mechanical-parts-02", amount = 5}
 
 --modify heat exchanger
 --data.raw.boiler['heat-exchanger'].target_temperature = 500
@@ -399,14 +399,14 @@ if not mods.pystellarexpedition then
     end
 end
 
-RECIPE("chemical-science-pack"):add_ingredient {type = "item", name = "nuclear-sample", amount = 1}:add_ingredient {type = "fluid", name = "organic-acid-anhydride", amount = 50}
-RECIPE("chemical-science-pack"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 2}
+RECIPE("chemical-science-pack"):add_ingredient{type = "item", name = "nuclear-sample", amount = 1}:add_ingredient{type = "fluid", name = "organic-acid-anhydride", amount = 50}
+RECIPE("chemical-science-pack"):add_ingredient{type = "item", name = "self-assembly-monolayer", amount = 2}
 RECIPE("chemical-science-pack"):replace_ingredient("tinned-cable", {type = "item", name = "small-parts-02", amount = 3})
-RECIPE("chemical-science-pack"):set_fields {
+RECIPE("chemical-science-pack"):set_fields{
     results = {
-        {type = "item", name = "chemical-science-pack", amount = 12}
+        {type = "item", name = "chemical-science-pack", amount = 12},
     },
-    energy_required = 240
+    energy_required = 240,
 }
 
 RECIPE("nuclear-reactor"):add_unlock("uranium-processing"):remove_ingredient("super-steel")
@@ -417,47 +417,47 @@ RECIPE("nuclear-reactor"):add_unlock("uranium-processing"):remove_ingredient("su
 
 data.raw.technology["atomic-bomb"].prerequisites = {}
 TECHNOLOGY("atomic-bomb"):add_prereq("uranium-processing")
-data.raw.technology["atomic-bomb"].unit--[[@cast -?]].ingredients = {
+data.raw.technology["atomic-bomb"].unit --[[@cast -?]].ingredients = {
     {"automation-science-pack", 1},
     {"logistic-science-pack",   1},
-    {"py-science-pack-2",       1}
+    {"py-science-pack-2",       1},
 }
 
 RECIPE("atomic-bomb"):replace_ingredient("fuelrod-mk01", "pu-239"):replace_ingredient("neuromorphic-chip", "controler-mk02")
 RECIPE("uranium-rounds-magazine"):replace_ingredient("uranium-238", "u-238")
 RECIPE("uranium-cannon-shell"):replace_ingredient("uranium-238", "u-238")
 RECIPE("explosive-uranium-cannon-shell"):replace_ingredient("uranium-238", "u-238")
-RECIPE("logistic-science-pack"):add_ingredient {type = "item", name = "battery-mk01", amount = 3}
+RECIPE("logistic-science-pack"):add_ingredient{type = "item", name = "battery-mk01", amount = 3}
 
-RECIPE("inserter"):clear_ingredients():add_ingredient {type = "item", name = "burner-inserter", amount = 1}:add_ingredient {type = "item", name = "electronic-circuit", amount = 2}
-    :add_ingredient {type = "item", name = "small-parts-01", amount = 3}:add_ingredient {type = "item", name = "duralumin", amount = 1}
-RECIPE("long-handed-inserter"):set_fields {
+RECIPE("inserter"):clear_ingredients():add_ingredient{type = "item", name = "burner-inserter", amount = 1}:add_ingredient{type = "item", name = "electronic-circuit", amount = 2}
+                  :add_ingredient{type = "item", name = "small-parts-01", amount = 3}:add_ingredient{type = "item", name = "duralumin", amount = 1}
+RECIPE("long-handed-inserter"):set_fields{
     ingredients = {
         {type = "item", name = "inserter",           amount = 1},
         {type = "item", name = "electronic-circuit", amount = 1},
         {type = "item", name = "small-parts-01",     amount = 5},
         {type = "item", name = "belt",               amount = 1},
         {type = "item", name = "fenxsb-alloy",       amount = 1},
-        {type = "item", name = "chromium",           amount = 10}
+        {type = "item", name = "chromium",           amount = 10},
     },
     results = {{type = "item", name = "long-handed-inserter", amount = 2}},
-    energy_required = 1
+    energy_required = 1,
 }
 
-RECIPE("fast-inserter"):set_fields {
+RECIPE("fast-inserter"):set_fields{
     ingredients = {
         {type = "item", name = "inserter",           amount = 1},
         {type = "item", name = "electronic-circuit", amount = 4},
         {type = "item", name = "belt",               amount = 1},
         {type = "item", name = "nbfe-alloy",         amount = 3},
         {type = "item", name = "vitreloy",           amount = 1},
-        {type = "item", name = "small-parts-01",     amount = 10}
+        {type = "item", name = "small-parts-01",     amount = 10},
     },
     results = {{type = "item", name = "fast-inserter", amount = 1}},
-    energy_required = 0.5
+    energy_required = 0.5,
 }
 
-RECIPE("bulk-inserter"):set_fields {
+RECIPE("bulk-inserter"):set_fields{
     ingredients = {
         {type = "item", name = "fast-inserter",        amount = 1},
         {type = "item", name = "advanced-circuit",     amount = 1},
@@ -467,9 +467,9 @@ RECIPE("bulk-inserter"):set_fields {
     },
 }
 
-RECIPE("medium-electric-pole"):add_unlock("electric-energy-distribution-1"):remove_ingredient("niobium-plate"):remove_ingredient("nbfe-alloy"):add_ingredient {type = "item", name = "aluminium-plate", amount = 4}:add_ingredient {type = "item", name = "chromium", amount = 1}
+RECIPE("medium-electric-pole"):add_unlock("electric-energy-distribution-1"):remove_ingredient("niobium-plate"):remove_ingredient("nbfe-alloy"):add_ingredient{type = "item", name = "aluminium-plate", amount = 4}:add_ingredient{type = "item", name = "chromium", amount = 1}
 
-RECIPE("big-electric-pole"):remove_unlock("electric-energy-distribution-1"):add_unlock("electric-energy-distribution-2"):add_ingredient {type = "item", name = "concrete", amount = 4}:replace_ingredient("copper-cable", "tinned-cable")
+RECIPE("big-electric-pole"):remove_unlock("electric-energy-distribution-1"):add_unlock("electric-energy-distribution-2"):add_ingredient{type = "item", name = "concrete", amount = 4}:replace_ingredient("copper-cable", "tinned-cable")
 
 RECIPE("substation"):replace_ingredient("steel-plate", "stainless-steel"):remove_unlock("electric-energy-distribution-2"):add_unlock("electric-energy-distribution-4")
 
@@ -481,19 +481,19 @@ RECIPE("centrifuge"):remove_unlock("filtration"):hide()
 ITEM("centrifuge"):hide()
 ENTITY("centrifuge"):hide()
 
-ITEM("speed-module").effect--[[@as data.Effect]].consumption = 1.0
-ITEM("speed-module-2").effect--[[@as data.Effect]].consumption = 1.2
-ITEM("speed-module-3").effect--[[@as data.Effect]].consumption = 1.5
+ITEM("speed-module").effect --[[@as data.Effect]].consumption = 1.0
+ITEM("speed-module-2").effect --[[@as data.Effect]].consumption = 1.2
+ITEM("speed-module-3").effect --[[@as data.Effect]].consumption = 1.5
 
-ITEM("productivity-module").effect--[[@as data.Effect]].consumption = 1.2
-ITEM("productivity-module-2").effect--[[@as data.Effect]].consumption = 1.5
-ITEM("productivity-module-3").effect--[[@as data.Effect]].consumption = 2.0
+ITEM("productivity-module").effect --[[@as data.Effect]].consumption = 1.2
+ITEM("productivity-module-2").effect --[[@as data.Effect]].consumption = 1.5
+ITEM("productivity-module-3").effect --[[@as data.Effect]].consumption = 2.0
 
 ENTITY("beacon"):hide().energy_usage = "2MW"
 
 data.raw.item["space-science-pack"].stack_size = 200
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "speed-module",
     enabled = false,
@@ -501,13 +501,13 @@ RECIPE {
     {
         {type = "item", name = "utility-box-mk02", amount = 1},
         {type = "item", name = "controler-mk02",   amount = 1},
-        {type = "item", name = "electronics-mk02", amount = 2}
+        {type = "item", name = "electronics-mk02", amount = 2},
     },
     energy_required = 15,
-    results = {{type = "item", name = "speed-module", amount = 1}}
+    results = {{type = "item", name = "speed-module", amount = 1}},
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "speed-module-2",
     enabled = false,
@@ -516,13 +516,13 @@ RECIPE {
         {type = "item", name = "speed-module",     amount = 1},
         {type = "item", name = "utility-box-mk03", amount = 1},
         {type = "item", name = "controler-mk03",   amount = 1},
-        {type = "item", name = "electronics-mk03", amount = 2}
+        {type = "item", name = "electronics-mk03", amount = 2},
     },
     energy_required = 30,
-    results = {{type = "item", name = "speed-module-2", amount = 1}}
+    results = {{type = "item", name = "speed-module-2", amount = 1}},
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "speed-module-3",
     enabled = false,
@@ -532,13 +532,13 @@ RECIPE {
         {type = "item", name = "utility-box-mk04", amount = 1},
         {type = "item", name = "controler-mk04",   amount = 1},
         {type = "item", name = "electronics-mk04", amount = 2},
-        {type = "item", name = "fes",              amount = 1}
+        {type = "item", name = "fes",              amount = 1},
     },
     energy_required = 60,
-    results = {{type = "item", name = "speed-module-3", amount = 1}}
+    results = {{type = "item", name = "speed-module-3", amount = 1}},
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "efficiency-module",
     enabled = false,
@@ -546,13 +546,13 @@ RECIPE {
     {
         {type = "item", name = "utility-box-mk02", amount = 1},
         {type = "item", name = "controler-mk02",   amount = 1},
-        {type = "item", name = "electronics-mk02", amount = 2}
+        {type = "item", name = "electronics-mk02", amount = 2},
     },
     energy_required = 15,
-    results = {{type = "item", name = "efficiency-module", amount = 1}}
+    results = {{type = "item", name = "efficiency-module", amount = 1}},
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "efficiency-module-2",
     enabled = false,
@@ -561,13 +561,13 @@ RECIPE {
         {type = "item", name = "efficiency-module", amount = 1},
         {type = "item", name = "utility-box-mk03",  amount = 1},
         {type = "item", name = "controler-mk03",    amount = 1},
-        {type = "item", name = "electronics-mk03",  amount = 2}
+        {type = "item", name = "electronics-mk03",  amount = 2},
     },
     energy_required = 30,
-    results = {{type = "item", name = "efficiency-module-2", amount = 1}}
+    results = {{type = "item", name = "efficiency-module-2", amount = 1}},
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "efficiency-module-3",
     enabled = false,
@@ -577,13 +577,13 @@ RECIPE {
         {type = "item", name = "utility-box-mk04",    amount = 1},
         {type = "item", name = "controler-mk04",      amount = 1},
         {type = "item", name = "electronics-mk04",    amount = 2},
-        {type = "item", name = "fes",                 amount = 1}
+        {type = "item", name = "fes",                 amount = 1},
     },
     energy_required = 60,
-    results = {{type = "item", name = "efficiency-module-3", amount = 1}}
+    results = {{type = "item", name = "efficiency-module-3", amount = 1}},
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "productivity-module",
     enabled = false,
@@ -591,13 +591,13 @@ RECIPE {
     {
         {type = "item", name = "utility-box-mk02", amount = 1},
         {type = "item", name = "controler-mk02",   amount = 1},
-        {type = "item", name = "electronics-mk02", amount = 2}
+        {type = "item", name = "electronics-mk02", amount = 2},
     },
     energy_required = 15,
-    results = {{type = "item", name = "productivity-module", amount = 1}}
+    results = {{type = "item", name = "productivity-module", amount = 1}},
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "productivity-module-2",
     enabled = false,
@@ -606,13 +606,13 @@ RECIPE {
         {type = "item", name = "productivity-module", amount = 1},
         {type = "item", name = "utility-box-mk03",    amount = 1},
         {type = "item", name = "controler-mk03",      amount = 1},
-        {type = "item", name = "electronics-mk03",    amount = 2}
+        {type = "item", name = "electronics-mk03",    amount = 2},
     },
     energy_required = 30,
-    results = {{type = "item", name = "productivity-module-2", amount = 1}}
+    results = {{type = "item", name = "productivity-module-2", amount = 1}},
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "productivity-module-3",
     enabled = false,
@@ -622,14 +622,14 @@ RECIPE {
         {type = "item", name = "utility-box-mk04",      amount = 1},
         {type = "item", name = "controler-mk04",        amount = 1},
         {type = "item", name = "electronics-mk04",      amount = 2},
-        {type = "item", name = "fes",                   amount = 1}
+        {type = "item", name = "fes",                   amount = 1},
     },
     energy_required = 60,
-    results = {{type = "item", name = "productivity-module-3", amount = 1}}
+    results = {{type = "item", name = "productivity-module-3", amount = 1}},
 }
 
 if mods["quality"] then
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "quality-module",
         enabled = false,
@@ -637,13 +637,13 @@ if mods["quality"] then
         {
             {type = "item", name = "utility-box-mk02", amount = 1},
             {type = "item", name = "controler-mk02",   amount = 1},
-            {type = "item", name = "electronics-mk02", amount = 2}
+            {type = "item", name = "electronics-mk02", amount = 2},
         },
         energy_required = 15,
-        results = {{type = "item", name = "quality-module", amount = 1}}
+        results = {{type = "item", name = "quality-module", amount = 1}},
     }
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "quality-module",
         enabled = false,
@@ -651,13 +651,13 @@ if mods["quality"] then
         {
             {type = "item", name = "utility-box-mk02", amount = 1},
             {type = "item", name = "controler-mk02",   amount = 1},
-            {type = "item", name = "electronics-mk02", amount = 2}
+            {type = "item", name = "electronics-mk02", amount = 2},
         },
         energy_required = 15,
-        results = {{type = "item", name = "quality-module", amount = 1}}
+        results = {{type = "item", name = "quality-module", amount = 1}},
     }
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "quality-module-2",
         enabled = false,
@@ -666,13 +666,13 @@ if mods["quality"] then
             {type = "item", name = "quality-module",   amount = 1},
             {type = "item", name = "utility-box-mk03", amount = 1},
             {type = "item", name = "controler-mk03",   amount = 1},
-            {type = "item", name = "electronics-mk03", amount = 2}
+            {type = "item", name = "electronics-mk03", amount = 2},
         },
         energy_required = 30,
-        results = {{type = "item", name = "quality-module-2", amount = 1}}
+        results = {{type = "item", name = "quality-module-2", amount = 1}},
     }
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "quality-module-3",
         enabled = false,
@@ -682,10 +682,10 @@ if mods["quality"] then
             {type = "item", name = "utility-box-mk04", amount = 1},
             {type = "item", name = "controler-mk04",   amount = 1},
             {type = "item", name = "electronics-mk04", amount = 2},
-            {type = "item", name = "fes",              amount = 1}
+            {type = "item", name = "fes",              amount = 1},
         },
         energy_required = 60,
-        results = {{type = "item", name = "quality-module-3", amount = 1}}
+        results = {{type = "item", name = "quality-module-3", amount = 1}},
     }
 end
 
@@ -703,7 +703,7 @@ data.raw.furnace["steel-furnace"].energy_source.fluid_box = {
     volume = 200,
     pipe_connections = {
         {flow_direction = "input-output", position = {0.5, 0.5},  direction = defines.direction.south},
-        {flow_direction = "input-output", position = {0.5, -0.5}, direction = defines.direction.north}
+        {flow_direction = "input-output", position = {0.5, -0.5}, direction = defines.direction.north},
     },
     pipe_covers = py.pipe_covers(false, true, true, true),
     pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
@@ -715,28 +715,28 @@ data.raw["roboport"]["py-ze-mk02"].energy_usage = "700kW"
 data.raw["roboport"]["py-ze-mk03"].energy_usage = "1MW"
 data.raw["roboport"]["py-ze-mk04"].energy_usage = "2MW"
 
-RECIPE("py-ze-mk02"):remove_unlock("py-accumulator-mk02"):add_unlock("robotics"):replace_ingredient("iron-gear-wheel", "small-parts-02"):add_ingredient {type = "item", name = "self-assembly-monolayer", amount = 1}:add_ingredient {type = "item", name = "mechanical-parts-02", amount = 1}:add_ingredient {type = "item", name = "eva", amount = 20}
-RECIPE("py-ze-mk03"):remove_unlock("py-accumulator-mk03"):add_unlock("advanced-robotics"):replace_ingredient("iron-gear-wheel", "small-parts-03"):add_ingredient {type = "item", name = "ns-material", amount = 1}:add_ingredient {type = "item", name = "mechanical-parts-03", amount = 1}:replace_ingredient("plastic-bar", "biopolymer"):add_ingredient {type = "item", name = "super-steel", amount = 15}:add_ingredient {type = "item", name = "cf", amount = 10}:add_ingredient {type = "item", name = "heavy-fermion", amount = 5}:add_ingredient {type = "item", name = "superconductor", amount = 3}
-RECIPE("py-ze-mk04"):remove_unlock("kevlar-mk02"):add_unlock("ht-robotics"):add_ingredient {type = "item", name = "harmonic-absorber", amount = 4}:add_ingredient {type = "item", name = "hyperelastic-material", amount = 2}:add_ingredient {type = "item", name = "intelligent-unit", amount = 1}:add_ingredient {type = "item", name = "metastable-quasicrystal", amount = 1}:add_ingredient {type = "item", name = "sc-engine", amount = 1}:add_ingredient {type = "item", name = "mechanical-parts-04", amount = 1}
+RECIPE("py-ze-mk02"):remove_unlock("py-accumulator-mk02"):add_unlock("robotics"):replace_ingredient("iron-gear-wheel", "small-parts-02"):add_ingredient{type = "item", name = "self-assembly-monolayer", amount = 1}:add_ingredient{type = "item", name = "mechanical-parts-02", amount = 1}:add_ingredient{type = "item", name = "eva", amount = 20}
+RECIPE("py-ze-mk03"):remove_unlock("py-accumulator-mk03"):add_unlock("advanced-robotics"):replace_ingredient("iron-gear-wheel", "small-parts-03"):add_ingredient{type = "item", name = "ns-material", amount = 1}:add_ingredient{type = "item", name = "mechanical-parts-03", amount = 1}:replace_ingredient("plastic-bar", "biopolymer"):add_ingredient{type = "item", name = "super-steel", amount = 15}:add_ingredient{type = "item", name = "cf", amount = 10}:add_ingredient{type = "item", name = "heavy-fermion", amount = 5}:add_ingredient{type = "item", name = "superconductor", amount = 3}
+RECIPE("py-ze-mk04"):remove_unlock("kevlar-mk02"):add_unlock("ht-robotics"):add_ingredient{type = "item", name = "harmonic-absorber", amount = 4}:add_ingredient{type = "item", name = "hyperelastic-material", amount = 2}:add_ingredient{type = "item", name = "intelligent-unit", amount = 1}:add_ingredient{type = "item", name = "metastable-quasicrystal", amount = 1}:add_ingredient{type = "item", name = "sc-engine", amount = 1}:add_ingredient{type = "item", name = "mechanical-parts-04", amount = 1}
 
 --mechanical-parts on vanilla stuff--
 --RECIPE('train-stop'):add_ingredient { type = 'item', name = 'mechanical-parts-01', amount = 1 }
-RECIPE("power-switch"):add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}
-RECIPE("electric-furnace"):add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}
-RECIPE("rocket-silo"):add_ingredient {type = "item", name = "mechanical-parts-02", amount = 4}
-RECIPE("flying-robot-frame"):add_ingredient {type = "item", name = "mechanical-parts-01", amount = 2}
-RECIPE("chemical-science-pack"):add_ingredient {type = "item", name = "mechanical-parts-01", amount = 1}
-RECIPE("space-science-pack"):add_ingredient {type = "item", name = "mechanical-parts-04", amount = 1}
+RECIPE("power-switch"):add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}
+RECIPE("electric-furnace"):add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}
+RECIPE("rocket-silo"):add_ingredient{type = "item", name = "mechanical-parts-02", amount = 4}
+RECIPE("flying-robot-frame"):add_ingredient{type = "item", name = "mechanical-parts-01", amount = 2}
+RECIPE("chemical-science-pack"):add_ingredient{type = "item", name = "mechanical-parts-01", amount = 1}
+RECIPE("space-science-pack"):add_ingredient{type = "item", name = "mechanical-parts-04", amount = 1}
 
-RECIPE("light-armor"):set_fields {
+RECIPE("light-armor"):set_fields{
     ingredients = {
         {type = "item", name = "small-parts-01", amount = 20},
         {type = "item", name = "inductor1",      amount = 4},
         {type = "item", name = "steel-plate",    amount = 20},
     },
-    enabled = false
+    enabled = false,
 }:add_unlock("steel-axe")
-RECIPE("heavy-armor"):set_fields {
+RECIPE("heavy-armor"):set_fields{
     ingredients = {
         {type = "item", name = "duralumin",          amount = 20},
         {type = "item", name = "titanium-plate",     amount = 40},
@@ -744,10 +744,10 @@ RECIPE("heavy-armor"):set_fields {
         {type = "item", name = "plastic-bar",        amount = 10},
         {type = "item", name = "small-parts-01",     amount = 20},
         {type = "item", name = "latex-slab",         amount = 4},
-        {type = "item", name = "intermetallics",     amount = 5}
+        {type = "item", name = "intermetallics",     amount = 5},
     },
 }
-RECIPE("modular-armor"):set_fields {
+RECIPE("modular-armor"):set_fields{
     ingredients = {
         {type = "item",  name = "advanced-circuit",        amount = 55},
         {type = "item",  name = "electronics-mk02",        amount = 10},
@@ -761,9 +761,9 @@ RECIPE("modular-armor"):set_fields {
         {type = "item",  name = "kevlar",                  amount = 80},
         {type = "fluid", name = "molten-titanium",         amount = 400},
     },
-    categories = {"crafting-with-fluid"}
+    categories = {"crafting-with-fluid"},
 }
-RECIPE("power-armor"):set_fields {
+RECIPE("power-armor"):set_fields{
     ingredients = {
         {type = "item",  name = "processing-unit",       amount = 80},
         {type = "item",  name = "biobattery",            amount = 12},
@@ -781,9 +781,9 @@ RECIPE("power-armor"):set_fields {
         {type = "item",  name = "kevlar",                amount = 100},
         {type = "fluid", name = "molten-nexelit",        amount = 600},
     },
-    categories = {"crafting-with-fluid"}
+    categories = {"crafting-with-fluid"},
 }
-RECIPE("power-armor-mk2"):set_fields {
+RECIPE("power-armor-mk2"):set_fields{
     ingredients = {
         {type = "item",  name = "intelligent-unit",      amount = 115},
         {type = "item",  name = "quantum-battery",       amount = 12},
@@ -806,9 +806,9 @@ RECIPE("power-armor-mk2"):set_fields {
         {type = "item",  name = "kevlar",                amount = 120},
         {type = "fluid", name = "molten-super-steel",    amount = 800},
     },
-    categories = {"crafting-with-fluid"}
+    categories = {"crafting-with-fluid"},
 }
-RECIPE("fission-reactor-equipment"):set_fields {
+RECIPE("fission-reactor-equipment"):set_fields{
     ingredients = {
         {type = "item", name = "low-density-structure", amount = 40},
         {type = "item", name = "gastrocapacitor",       amount = 10},
@@ -820,9 +820,9 @@ RECIPE("fission-reactor-equipment"):set_fields {
         {type = "item", name = "big-electric-pole",     amount = 1},
         {type = "item", name = "biopolymer",            amount = 135},
     },
-    categories = {"crafting"}
+    categories = {"crafting"},
 }
-RECIPE("personal-fusion-cell"):set_fields {
+RECIPE("personal-fusion-cell"):set_fields{
     ingredients = {
         {type = "item",  name = "sc-unit",                amount = 2},
         {type = "item",  name = "reinforced-wall-shield", amount = 1},
@@ -837,34 +837,34 @@ RECIPE("personal-fusion-cell"):set_fields {
         {type = "fluid", name = "deuterium",              amount = 100},
         {type = "fluid", name = "tritium",                amount = 100},
     },
-    categories = {"crafting-with-fluid"}
+    categories = {"crafting-with-fluid"},
 }
-RECIPE("personal-fusion-cell-refuel"):set_fields {
+RECIPE("personal-fusion-cell-refuel"):set_fields{
     ingredients = {
         {type = "item",  name = "personal-fusion-cell-used", amount = 1},
         {type = "fluid", name = "deuterium",                 amount = 100},
         {type = "fluid", name = "tritium",                   amount = 100},
     },
-    categories = {"crafting-with-fluid"}
+    categories = {"crafting-with-fluid"},
 }
-RECIPE("belt-immunity-equipment"):set_fields {
+RECIPE("belt-immunity-equipment"):set_fields{
     ingredients = {
         {type = "item", name = "brake-mk01",         amount = 1},
         {type = "item", name = "intermetallics",     amount = 5},
         {type = "item", name = "electronic-circuit", amount = 5},
     },
-    categories = {"crafting"}
+    categories = {"crafting"},
 }
-RECIPE("night-vision-equipment"):set_fields {
+RECIPE("night-vision-equipment"):set_fields{
     ingredients = {
         {type = "item", name = "lens",               amount = 2},
         {type = "item", name = "small-parts-01",     amount = 10},
         {type = "item", name = "electronic-circuit", amount = 5},
         {type = "item", name = "plastic-bar",        amount = 5},
     },
-    categories = {"crafting"}
+    categories = {"crafting"},
 }
-RECIPE("personal-roboport-mk2-equipment"):set_fields {
+RECIPE("personal-roboport-mk2-equipment"):set_fields{
     ingredients = {
         {type = "item", name = "py-ze",                       amount = 1},
         {type = "item", name = "small-parts-01",              amount = 10},
@@ -873,18 +873,18 @@ RECIPE("personal-roboport-mk2-equipment"):set_fields {
         {type = "item", name = "personal-roboport-equipment", amount = 5},
         {type = "item", name = "aluminium-plate",             amount = 20},
     },
-    categories = {"crafting"}
+    categories = {"crafting"},
 }
-RECIPE("solar-panel-equipment"):set_fields {
+RECIPE("solar-panel-equipment"):set_fields{
     ingredients = {
         {type = "item", name = "solar-panel-mk01",     amount = 1},
         {type = "item", name = "plastic-bar",          amount = 5},
         {type = "item", name = "lithium",              amount = 10},
-        {type = "item", name = "medium-electric-pole", amount = 1}
+        {type = "item", name = "medium-electric-pole", amount = 1},
     },
-    categories = {"crafting"}
+    categories = {"crafting"},
 }
-RECIPE("exoskeleton-equipment"):set_fields {
+RECIPE("exoskeleton-equipment"):set_fields{
     ingredients = {
         {type = "item", name = "neuromorphic-chip",       amount = 1},
         {type = "item", name = "low-density-structure",   amount = 4},
@@ -899,7 +899,7 @@ RECIPE("exoskeleton-equipment"):set_fields {
         {type = "item", name = "metastable-quasicrystal", amount = 1},
         {type = "item", name = "small-parts-03",          amount = 30},
     },
-    categories = {"crafting"}
+    categories = {"crafting"},
 }
 
 data.raw.technology["solar-panel-equipment"].prerequisites = {"solar-mk01", "modular-armor"}
@@ -932,12 +932,12 @@ if not mods.pystellarexpedition then
         {
             {
                 position = {1.2, 0},
-                direction = defines.direction.east
+                direction = defines.direction.east,
             },
             {
                 position = {-1.2, 0},
-                direction = defines.direction.west
-            }
+                direction = defines.direction.west,
+            },
         },
         pipe_covers =
             make_4way_animation_from_spritesheet
@@ -946,16 +946,16 @@ if not mods.pystellarexpedition then
                 width = 64,
                 height = 64,
                 direction_count = 4,
-                scale = 0.5
+                scale = 0.5,
             },
         heat_pipe_covers =
             make_4way_animation_from_spritesheet(
-                apply_heat_pipe_glow {
+                apply_heat_pipe_glow{
                     filename = "__base__/graphics/entity/heat-exchanger/heatex-endings-heated.png",
                     width = 64,
                     height = 64,
                     direction_count = 4,
-                    scale = 0.5
+                    scale = 0.5,
                 }),
         heat_picture =
         {
@@ -966,7 +966,7 @@ if not mods.pystellarexpedition then
                     width = 44,
                     height = 96,
                     shift = util.by_pixel(-0.5, 8.5),
-                    scale = 0.5
+                    scale = 0.5,
                 },
             east = apply_heat_pipe_glow
                 {
@@ -975,7 +975,7 @@ if not mods.pystellarexpedition then
                     width = 80,
                     height = 80,
                     shift = util.by_pixel(-21, -13),
-                    scale = 0.5
+                    scale = 0.5,
                 },
             south = apply_heat_pipe_glow
                 {
@@ -984,7 +984,7 @@ if not mods.pystellarexpedition then
                     width = 28,
                     height = 40,
                     shift = util.by_pixel(-1, -30),
-                    scale = 0.5
+                    scale = 0.5,
                 },
             west = apply_heat_pipe_glow
                 {
@@ -993,18 +993,18 @@ if not mods.pystellarexpedition then
                     width = 64,
                     height = 76,
                     shift = util.by_pixel(23, -13),
-                    scale = 0.5
-                }
-        }
+                    scale = 0.5,
+                },
+        },
     }
 end
 
 ITEM("space-science-pack"):set("icon", "__pyalternativeenergygraphics__/graphics/icons/space-science-pack.png")
 ITEM("space-science-pack"):set("icon_size", 64)
 
-data.raw.recipe["empty-boric-acid-barrel"].results--[[@cast -?]][1]--[[@cast -?]].temperature = 10
+data.raw.recipe["empty-boric-acid-barrel"].results --[[@cast -?]][1] --[[@cast -?]].temperature = 10
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nuclear-artillery-shell",
     categories = {"crafting"},
@@ -1024,7 +1024,7 @@ RECIPE {
     main_product = "nuclear-artillery-shell",
 }:add_unlock("artillery-2")
 
-data:extend {
+data:extend{
     {
         type = "ammo",
         name = "nuclear-artillery-shell",
@@ -1047,14 +1047,14 @@ data:extend {
                     source_effects =
                     {
                         type = "create-explosion",
-                        entity_name = "artillery-cannon-muzzle-flash"
-                    }
-                }
-            }
+                        entity_name = "artillery-cannon-muzzle-flash",
+                    },
+                },
+            },
         },
         subgroup = "ammo",
         order = "d[explosive-cannon-shell]-d[artillery]",
-        stack_size = 1
+        stack_size = 1,
     },
     {
         type = "artillery-projectile",
@@ -1069,14 +1069,14 @@ data:extend {
             draw_as_glow = true,
             width = 64,
             height = 64,
-            scale = 0.5
+            scale = 0.5,
         },
         shadow =
         {
             filename = "__base__/graphics/entity/artillery-projectile/shell-shadow.png",
             width = 64,
             height = 64,
-            scale = 0.5
+            scale = 0.5,
         },
         chart_picture =
         {
@@ -1085,7 +1085,7 @@ data:extend {
             width = 64,
             height = 64,
             priority = "high",
-            scale = 0.25
+            scale = 0.25,
         },
         action =
         {
@@ -1100,7 +1100,7 @@ data:extend {
                         tile_name = "nuclear-ground",
                         radius = 12,
                         apply_projection = true,
-                        tile_collision_mask = {layers = {water_tile = true}}
+                        tile_collision_mask = {layers = {water_tile = true}},
                     },
                     {
                         type = "destroy-cliffs",
@@ -1108,7 +1108,7 @@ data:extend {
                     },
                     {
                         type = "create-entity",
-                        entity_name = "nuke-explosion"
+                        entity_name = "nuke-explosion",
                     },
                     {
                         type = "camera-effect",
@@ -1118,7 +1118,7 @@ data:extend {
                         delay = 0,
                         strength = 6,
                         full_strength_max_distance = 200,
-                        max_distance = 800
+                        max_distance = 800,
                     },
                     {
                         type = "play-sound",
@@ -1138,17 +1138,17 @@ data:extend {
                     },
                     {
                         type = "damage",
-                        damage = {amount = 400, type = "explosion"}
+                        damage = {amount = 400, type = "explosion"},
                     },
                     {
                         type = "create-entity",
                         entity_name = "huge-scorchmark",
                         offsets = {{0, -0.5}},
-                        check_buildability = true
+                        check_buildability = true,
                     },
                     {
                         type = "invoke-tile-trigger",
-                        repeat_count = 1
+                        repeat_count = 1,
                     },
                     {
                         type = "destroy-decoratives",
@@ -1156,7 +1156,7 @@ data:extend {
                         include_decals = true,
                         invoke_decorative_trigger = true,
                         decoratives_with_trigger_only = false, -- if true, destroys only decoratives that have trigger_effect set
-                        radius = 14                            -- large radius for demostrative purposes
+                        radius = 14,                           -- large radius for demostrative purposes
                     },
                     {
                         type = "create-decorative",
@@ -1166,7 +1166,7 @@ data:extend {
                         spawn_min = 30,
                         spawn_max = 40,
                         apply_projection = true,
-                        spread_evenly = true
+                        spread_evenly = true,
                     },
                     {
                         type = "nested-result",
@@ -1182,9 +1182,9 @@ data:extend {
                                 type = "projectile",
                                 projectile = "atomic-bomb-ground-zero-projectile",
                                 starting_speed = 0.6 * 0.8,
-                                starting_speed_deviation = nuke_shockwave_starting_speed_deviation
-                            }
-                        }
+                                starting_speed_deviation = nuke_shockwave_starting_speed_deviation,
+                            },
+                        },
                     },
                     {
                         type = "nested-result",
@@ -1200,9 +1200,9 @@ data:extend {
                                 type = "projectile",
                                 projectile = "atomic-bomb-wave",
                                 starting_speed = 0.5 * 0.7,
-                                starting_speed_deviation = nuke_shockwave_starting_speed_deviation
-                            }
-                        }
+                                starting_speed_deviation = nuke_shockwave_starting_speed_deviation,
+                            },
+                        },
                     },
                     {
                         type = "nested-result",
@@ -1219,9 +1219,9 @@ data:extend {
                                 type = "projectile",
                                 projectile = "atomic-bomb-wave-spawns-cluster-nuke-explosion",
                                 starting_speed = 0.5 * 0.7,
-                                starting_speed_deviation = nuke_shockwave_starting_speed_deviation
-                            }
-                        }
+                                starting_speed_deviation = nuke_shockwave_starting_speed_deviation,
+                            },
+                        },
                     },
                     {
                         type = "nested-result",
@@ -1238,9 +1238,9 @@ data:extend {
                                 type = "projectile",
                                 projectile = "atomic-bomb-wave-spawns-fire-smoke-explosion",
                                 starting_speed = 0.5 * 0.65,
-                                starting_speed_deviation = nuke_shockwave_starting_speed_deviation
-                            }
-                        }
+                                starting_speed_deviation = nuke_shockwave_starting_speed_deviation,
+                            },
+                        },
                     },
                     {
                         type = "nested-result",
@@ -1257,9 +1257,9 @@ data:extend {
                                 type = "projectile",
                                 projectile = "atomic-bomb-wave-spawns-nuke-shockwave-explosion",
                                 starting_speed = 0.5 * 0.65,
-                                starting_speed_deviation = nuke_shockwave_starting_speed_deviation
-                            }
-                        }
+                                starting_speed_deviation = nuke_shockwave_starting_speed_deviation,
+                            },
+                        },
                     },
                     {
                         type = "nested-result",
@@ -1276,9 +1276,9 @@ data:extend {
                                 type = "projectile",
                                 projectile = "atomic-bomb-wave-spawns-nuclear-smoke",
                                 starting_speed = 0.5 * 0.65,
-                                starting_speed_deviation = nuke_shockwave_starting_speed_deviation
-                            }
-                        }
+                                starting_speed_deviation = nuke_shockwave_starting_speed_deviation,
+                            },
+                        },
                     },
                     {
                         type = "nested-result",
@@ -1298,14 +1298,14 @@ data:extend {
                                     {
                                         type = "create-entity",
                                         entity_name = "nuclear-smouldering-smoke-source",
-                                        tile_collision_mask = {layers = {water_tile = true}}
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
+                                        tile_collision_mask = {layers = {water_tile = true}},
+                                    },
+                                },
+                            },
+                        },
+                    },
+                },
+            },
         },
         final_action =
         {
@@ -1318,11 +1318,11 @@ data:extend {
                     {
                         type = "create-entity",
                         entity_name = "medium-scorchmark-tintable",
-                        check_buildability = true
+                        check_buildability = true,
                     },
                     {
                         type = "invoke-tile-trigger",
-                        repeat_count = 1
+                        repeat_count = 1,
                     },
                     {
                         type = "destroy-decoratives",
@@ -1332,13 +1332,13 @@ data:extend {
                         include_decals = false,
                         invoke_decorative_trigger = true,
                         decoratives_with_trigger_only = false, -- if true, destroys only decoratives that have trigger_effect set
-                        radius = 3.5                           -- large radius for demostrative purposes
-                    }
-                }
-            }
+                        radius = 3.5,                          -- large radius for demostrative purposes
+                    },
+                },
+            },
         },
-        height_from_ground = 280 / 64
-    }
+        height_from_ground = 280 / 64,
+    },
 }
 
 data.raw["accumulator"]["accumulator"].energy_source.buffer_capacity = "150MJ"

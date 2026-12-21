@@ -5,7 +5,7 @@
 
 --Uranium transmutaion
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "uranium-seperation",
     categories = {"pa"},
@@ -25,10 +25,10 @@ RECIPE {
     },
     main_product = "u-238",
     subgroup = "py-nuclear-isotopes",
-    order = "92-238"
+    order = "92-238",
 }:add_unlock("nuclear-power-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u232-u233",
     categories = {"pa"},
@@ -36,17 +36,17 @@ RECIPE {
     energy_required = 5,
     ingredients = {
         {type = "item",  name = "u-232",   amount = 10},
-        {type = "fluid", name = "neutron", amount = 20}
+        {type = "fluid", name = "neutron", amount = 20},
     },
     results = {
         {type = "item", name = "u-233", amount = 5, independent_probability = 0.999},
     },
     main_product = "u-233",
     subgroup = "py-nuclear-isotopes",
-    order = "92-233"
+    order = "92-233",
 }:add_unlock("nuclear-power-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u234-u235",
     categories = {"pa"},
@@ -54,17 +54,17 @@ RECIPE {
     energy_required = 0.5,
     ingredients = {
         {type = "item",  name = "u-234",   amount = 10},
-        {type = "fluid", name = "neutron", amount = 20}
+        {type = "fluid", name = "neutron", amount = 20},
     },
     results = {
         {type = "item", name = "u-235", amount = 8, independent_probability = 0.999},
     },
     main_product = "u-235",
     subgroup = "py-nuclear-isotopes",
-    order = "92-235"
+    order = "92-235",
 }:add_unlock("nuclear-power-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u236-u237",
     categories = {"pa"},
@@ -72,18 +72,18 @@ RECIPE {
     energy_required = 0.5,
     ingredients = {
         {type = "item",  name = "u-236",   amount = 10, ignored_by_stats = 10},
-        {type = "fluid", name = "neutron", amount = 10}
+        {type = "fluid", name = "neutron", amount = 10},
     },
     results = {
         {type = "item", name = "u-236", amount = 10, independent_probability = 0.999, ignored_by_stats = 10, ignored_by_productivity = 10},
-        {type = "item", name = "u-237", amount = 1,  independent_probability = 0.1}
+        {type = "item", name = "u-237", amount = 1,  independent_probability = 0.1},
     },
     main_product = "u-237",
     subgroup = "py-nuclear-isotopes",
-    order = "92-237"
+    order = "92-237",
 }:add_unlock("nuclear-power-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u237-pu238",
     categories = {"pa"},
@@ -91,18 +91,18 @@ RECIPE {
     energy_required = 0.5,
     ingredients = {
         {type = "item",  name = "u-237",   amount = 10},
-        {type = "fluid", name = "neutron", amount = 20}
+        {type = "fluid", name = "neutron", amount = 20},
     },
     results = {
         {type = "item", name = "pu-238", amount = 10, independent_probability = 0.999},
-        {type = "item", name = "u-238",  amount = 1,  independent_probability = 0.001}
+        {type = "item", name = "u-238",  amount = 1,  independent_probability = 0.001},
     },
     main_product = "pu-238",
     subgroup = "py-nuclear-isotopes",
-    order = "94-238"
+    order = "94-238",
 }:add_unlock("nuclear-power-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u238-pu239",
     categories = {"pa"},
@@ -110,18 +110,18 @@ RECIPE {
     energy_required = 0.5,
     ingredients = {
         {type = "item",  name = "u-238",   amount = 10},
-        {type = "fluid", name = "neutron", amount = 20, maximum_temperature = 200}
+        {type = "fluid", name = "neutron", amount = 20, maximum_temperature = 200},
     },
     results = {
         {type = "item", name = "pu-239", amount = 9, independent_probability = 0.999},
-        {type = "item", name = "u-237",  amount = 1, independent_probability = 0.01}
+        {type = "item", name = "u-237",  amount = 1, independent_probability = 0.01},
     },
     main_product = "pu-239",
     subgroup = "py-nuclear-isotopes",
-    order = "94-239"
+    order = "94-239",
 }:add_unlock("nuclear-power-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "u234-po210",
     categories = {"neutron-moderator"},
@@ -129,18 +129,18 @@ RECIPE {
     energy_required = 4,
     ingredients = {
         {type = "item",  name = "u-234",   amount = 10},
-        {type = "fluid", name = "neutron", amount = 20}
+        {type = "fluid", name = "neutron", amount = 20},
     },
     results = {
         {type = "item",  name = "po-210", amount = 10, independent_probability = 0.999},
-        {type = "fluid", name = "helium", amount = 20}
+        {type = "fluid", name = "helium", amount = 20},
     },
     main_product = "po-210",
     subgroup = "py-nuclear-isotopes",
-    order = "84-210"
+    order = "84-210",
 }:add_unlock("nuclear-power-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fuel-cell-mk03-dissolve",
     enabled = false,
@@ -151,14 +151,14 @@ RECIPE {
         {type = "item",  name = "used-up-uranium-fuel-cell-mk03", amount = 10},
         {type = "item",  name = "sodium-hydroxide",               amount = 15},
         {type = "fluid", name = "water",                          amount = 250},
-        {type = "fluid", name = "sulfuric-acid",                  amount = 250}
+        {type = "fluid", name = "sulfuric-acid",                  amount = 250},
     },
     results = {
-        {type = "item", name = "u-234", amount = 20}
+        {type = "item", name = "u-234", amount = 20},
     },
 }:add_unlock("nuclear-power-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fuel-cell-mk04-dissolve",
     enabled = false,
@@ -169,10 +169,10 @@ RECIPE {
         {type = "item",  name = "used-up-uranium-fuel-cell-mk04", amount = 10},
         {type = "item",  name = "sodium-hydroxide",               amount = 15},
         {type = "fluid", name = "water",                          amount = 250},
-        {type = "fluid", name = "sulfuric-acid",                  amount = 250}
+        {type = "fluid", name = "sulfuric-acid",                  amount = 250},
     },
     results = {
-        {type = "item", name = "u-236", amount = 30}
+        {type = "item", name = "u-236", amount = 30},
     },
 }:add_unlock("nuclear-power-mk04")
 
@@ -184,7 +184,7 @@ RECIPE {
 --spent fuel plutonium isotope breakdown
 --53% Pu-239, 25% Pu-240, 15% Pu-241, 5% Pu-242 and 2% of Pu-238
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plutonium-fuel-cell",
     enabled = false,
@@ -201,7 +201,7 @@ RECIPE {
     main_product = "mox-fuel-cell",
 }:add_unlock("uranium-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plutonium-fuel-reprocessing",
     categories = {"centrifuging"},
@@ -212,13 +212,13 @@ RECIPE {
     },
     results = {
         {type = "item", name = "u-238",           amount = 10},
-        {type = "item", name = "plutonium-oxide", amount = 14}
+        {type = "item", name = "plutonium-oxide", amount = 14},
     },
-    main_product = "plutonium-oxide"
+    main_product = "plutonium-oxide",
 }:add_unlock("uranium-processing")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plutonium-seperation",
     categories = {"pa"},
@@ -236,10 +236,10 @@ RECIPE {
     },
     main_product = "pu-239",
     subgroup = "py-nuclear-isotopes",
-    order = "94-239"
+    order = "94-239",
 }:add_unlock("uranium-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pu-238-transmutation",
     categories = {"pa"},
@@ -247,20 +247,20 @@ RECIPE {
     energy_required = 5,
     ingredients = {
         {type = "item",  name = "pu-238",  amount = 10},
-        {type = "fluid", name = "neutron", amount = 20}
+        {type = "fluid", name = "neutron", amount = 20},
     },
     results = {
         {type = "item", name = "pu-239", amount = 8},
     },
     main_product = "pu-239",
     subgroup = "py-nuclear-isotopes",
-    order = "94-239"
+    order = "94-239",
 }:add_unlock("nuclear-power-mk02")
 
 -- notnotmelon 7/17/2025: Added new plutonium shuffling recipes to convert any excess plutonium isotopes into more useful forms.
 -- Adapted from pYHM.
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plutonium-shuffle-1",
     categories = {"neutron-absorber"},
@@ -276,10 +276,10 @@ RECIPE {
         {type = "item", name = "pu-242", amount = 1},
     },
     main_product = "pu-240",
-    localised_name = {"recipe-name.plutonium-shuffle-1"}
+    localised_name = {"recipe-name.plutonium-shuffle-1"},
 }:add_unlock("uranium-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plutonium-shuffle-2",
     categories = {"neutron-absorber"},
@@ -295,10 +295,10 @@ RECIPE {
         {type = "item", name = "pu-242", amount = 1},
     },
     main_product = "pu-242",
-    localised_name = {"recipe-name.plutonium-shuffle-2"}
+    localised_name = {"recipe-name.plutonium-shuffle-2"},
 }:add_unlock("uranium-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plutonium-shuffle-3",
     categories = {"neutron-absorber"},
@@ -313,10 +313,10 @@ RECIPE {
         {type = "item", name = "pu-239", amount = 1},
     },
     main_product = "pu-241",
-    localised_name = {"recipe-name.plutonium-shuffle-3"}
+    localised_name = {"recipe-name.plutonium-shuffle-3"},
 }:add_unlock("uranium-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "plutonium-shuffle-4",
     categories = {"neutron-absorber"},
@@ -332,12 +332,12 @@ RECIPE {
         {type = "item", name = "pu-240", amount = 1},
     },
     main_product = "pu-239",
-    localised_name = {"recipe-name.plutonium-shuffle-4"}
+    localised_name = {"recipe-name.plutonium-shuffle-4"},
 }:add_unlock("uranium-processing")
 
 --pu-239 is used as mox fuel in the burner and weapons. extra can be burnt up into pu-238
 --pu239 can be bombarded to pu240 and again to pu241. pu241 decays to am241. am241 bombarded to am242 which decays to cm242. cm242 decays to pu238.
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pu-239-transmutation",
     categories = {"pa"},
@@ -345,17 +345,17 @@ RECIPE {
     energy_required = 5,
     ingredients = {
         {type = "item",  name = "pu-239",  amount = 20},
-        {type = "fluid", name = "neutron", amount = 40}
+        {type = "fluid", name = "neutron", amount = 40},
     },
     results = {
         {type = "item", name = "pu-240", amount = 20},
     },
     main_product = "pu-240",
     subgroup = "py-nuclear-isotopes",
-    order = "94-240"
+    order = "94-240",
 }:add_unlock("nuclear-power-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pu-240-transmutation",
     categories = {"pa"},
@@ -363,17 +363,17 @@ RECIPE {
     energy_required = 10,
     ingredients = {
         {type = "item",  name = "pu-240",  amount = 40},
-        {type = "fluid", name = "neutron", amount = 80}
+        {type = "fluid", name = "neutron", amount = 80},
     },
     results = {
         {type = "item", name = "pu-241", amount = 40},
     },
     main_product = "pu-241",
     subgroup = "py-nuclear-isotopes",
-    order = "94-241"
+    order = "94-241",
 }:add_unlock("nuclear-power-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pu-241-transmutation",
     categories = {"pa"},
@@ -381,7 +381,7 @@ RECIPE {
     energy_required = 5,
     ingredients = {
         {type = "item",  name = "pu-241",  amount = 40, ignored_by_stats = 24},
-        {type = "fluid", name = "neutron", amount = 80, minimum_temperature = 750}
+        {type = "fluid", name = "neutron", amount = 80, minimum_temperature = 750},
     },
     results = {
         {type = "item", name = "pu-241", amount = 24, ignored_by_stats = 24, ignored_by_productivity = 24},
@@ -390,10 +390,10 @@ RECIPE {
     },
     main_product = "pu-242",
     subgroup = "py-nuclear-isotopes",
-    order = "94-242"
+    order = "94-242",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pu-242-transmutation",
     categories = {"pa"},
@@ -409,13 +409,13 @@ RECIPE {
     },
     main_product = "am-243",
     subgroup = "py-nuclear-isotopes",
-    order = "95-243"
+    order = "95-243",
 }:add_unlock("nuclear-power")
 
 
 --Americium
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "americium-seperation",
     categories = {"pa"},
@@ -430,10 +430,10 @@ RECIPE {
     },
     main_product = "am-241",
     subgroup = "py-nuclear-isotopes",
-    order = "95-241"
+    order = "95-241",
 }:add_unlock("nuclear-power-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "am-241-transmutation",
     categories = {"pa"},
@@ -448,10 +448,10 @@ RECIPE {
     },
     main_product = "pu-238",
     subgroup = "py-nuclear-isotopes",
-    order = "94-238"
+    order = "94-238",
 }:add_unlock("nuclear-power-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "am-243-transmutation",
     categories = {"pa"},
@@ -466,12 +466,12 @@ RECIPE {
     },
     main_product = "pu-239",
     subgroup = "py-nuclear-isotopes",
-    order = "94-239"
+    order = "94-239",
 }:add_unlock("nuclear-power-mk02")
 
 --Curium
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "am-243-transmutation-2",
     categories = {"pa"},
@@ -486,10 +486,10 @@ RECIPE {
     },
     main_product = "cm-250",
     subgroup = "py-nuclear-isotopes",
-    order = "96-250"
+    order = "96-250",
 }:add_unlock("nuclear-power-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cm-250-neutrons",
     categories = {"pa"},
@@ -501,5 +501,5 @@ RECIPE {
     results = {
         {type = "fluid", name = "neutron", amount = 2000, temperature = 100},
     },
-    main_product = "neutron"
+    main_product = "neutron",
 }:add_unlock("nuclear-power-mk02")

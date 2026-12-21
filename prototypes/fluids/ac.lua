@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "ac",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/ac.png",
@@ -10,10 +10,10 @@ FLUID {
     max_temperature = 1000,
     --gas_temperature = 15,
     subgroup = "py-nuclear-waste-fluids",
-    order = "da"
+    order = "da",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "ac-oxygenated",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/ac-oxygenated.png",
@@ -25,10 +25,10 @@ FLUID {
     max_temperature = 1000,
     --gas_temperature = 15,
     subgroup = "py-nuclear-waste-fluids",
-    order = "db"
+    order = "db",
 }
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "c-oxygenated",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/c-oxygenated.png",
@@ -40,5 +40,5 @@ FLUID {
     max_temperature = 1000,
     --gas_temperature = 15,
     subgroup = "py-nuclear-waste-fluids",
-    order = "dc"
+    order = "dc",
 }

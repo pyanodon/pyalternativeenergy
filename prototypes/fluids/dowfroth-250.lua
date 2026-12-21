@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "dowfroth-250",
     icon = "__pyalternativeenergygraphics__/graphics/icons/dowfroth-250.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-antimony",
-    order = "c"
+    order = "c",
 }

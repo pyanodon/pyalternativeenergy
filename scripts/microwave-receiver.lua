@@ -4,19 +4,19 @@ storage = storage --[[@as PyAlternativeenergyStorage]]
 
 MicrowaveReciever = MicrowaveReciever or py.mod_data.microwave_reciever --[[@as MicrowaveRecieverData]]
 
-py.assert_type (
+py.assert_type(
     MicrowaveReciever,
     "table",
     "ERROR: pY mod data [microwave_reciever] is invalid"
 )
 
-py.assert_type (
+py.assert_type(
     MicrowaveReciever.max_satellites_per_reciever,
     {"uint", "gtzero"},
     "ERROR: pY mod data [microwave_reciever] field [max_satellites_pre_reciever] is invalid"
 )
 
-py.assert_type (
+py.assert_type(
     MicrowaveReciever.production_per_satellite,
     {"energy"},
     "ERROR: pY mod data [microwave_reciever] field [max_satellites_pre_reciever] is invalid"
@@ -43,10 +43,10 @@ end
 
 ---@param gui LuaGuiElement
 local function update_gui(gui)
-    local force = game.forces[gui.tags.force --[[@as string]]]
+    local force = game.forces[ gui.tags.force --[[@as string]] ]
     if not force or not force.valid then return end
 
-    local microwave_data = storage.microwave_receivers[gui.tags.unit_number --[[@as uint]]]
+    local microwave_data = storage.microwave_receivers[ gui.tags.unit_number --[[@as uint]] ]
     if not microwave_data then
         gui.destroy(); return
     end
@@ -57,7 +57,7 @@ local function update_gui(gui)
         "",
         microwave_data.allocated_satellites .. "/" .. MicrowaveReciever.max_satellites_per_reciever,
         "    ",
-        py.format_energy(microwave_data.allocated_satellites * util.parse_energy(MicrowaveReciever.production_per_satellite), "W")
+        py.format_energy(microwave_data.allocated_satellites * util.parse_energy(MicrowaveReciever.production_per_satellite), "W"),
     }
     content_flow.total_launched.caption = {"microwave-receiver-gui.launched-satellites", force.get_item_launched("microwave-satellite")}
 
@@ -82,36 +82,36 @@ local function create_gui(player, entity)
         end
     end
 
-    local main_frame = player.gui.screen.add {type = "frame", name = "microwave_receiver_gui", caption = entity.prototype.localised_name, direction = "vertical"}
+    local main_frame = player.gui.screen.add{type = "frame", name = "microwave_receiver_gui", caption = entity.prototype.localised_name, direction = "vertical"}
     main_frame.style.width = 340
     main_frame.tags = {unit_number = entity.unit_number --[[@as uint]], force = player.force.name --[[@as string]]}
     main_frame.auto_center = true
     player.opened = main_frame
 
-    local content_frame = main_frame.add {type = "frame", name = "content_frame", direction = "vertical", style = "inside_shallow_frame_with_padding"}
-    local content_flow = content_frame.add {type = "flow", name = "content_flow", direction = "vertical"}
+    local content_frame = main_frame.add{type = "frame", name = "content_frame", direction = "vertical", style = "inside_shallow_frame_with_padding"}
+    local content_flow = content_frame.add{type = "flow", name = "content_flow", direction = "vertical"}
     content_flow.style.vertical_spacing = 8
     content_flow.style.margin = {-4, 0, -4, 0}
     content_flow.style.vertical_align = "center"
 
-    local status_flow = content_flow.add {type = "flow", name = "status_flow", direction = "horizontal"}
+    local status_flow = content_flow.add{type = "flow", name = "status_flow", direction = "horizontal"}
     status_flow.style.vertical_align = "center"
-    local status_sprite = status_flow.add {type = "sprite", name = "status_sprite"}
+    local status_sprite = status_flow.add{type = "sprite", name = "status_sprite"}
     status_sprite.resize_to_sprite = false
     status_sprite.style.size = {16, 16}
     status_sprite.sprite = "utility/status_working"
-    status_flow.add {type = "label", name = "status_text"}.caption = {"entity-status.working"}
+    status_flow.add{type = "label", name = "status_text"}.caption = {"entity-status.working"}
 
-    local camera_frame = content_flow.add {type = "frame", name = "camera_frame", style = "py_nice_frame"}
-    local camera = camera_frame.add {type = "camera", name = "camera", style = "py_caravan_camera", position = {entity.position.x, entity.position.y - 2}, surface_index = entity.surface.index}
+    local camera_frame = content_flow.add{type = "frame", name = "camera_frame", style = "py_nice_frame"}
+    local camera = camera_frame.add{type = "camera", name = "camera", style = "py_caravan_camera", position = {entity.position.x, entity.position.y - 2}, surface_index = entity.surface.index}
     camera.visible = true
     camera.style.height = 180
     camera.zoom = 0.5
 
-    content_flow.add {type = "progressbar", name = "progressbar", style = "electric_satisfaction_statistics_progressbar"}.style.horizontally_stretchable = true
-    content_flow.add {type = "line"}
-    content_flow.add {type = "label", name = "total_launched"}
-    content_flow.add {type = "label", name = "total_built"}
+    content_flow.add{type = "progressbar", name = "progressbar", style = "electric_satisfaction_statistics_progressbar"}.style.horizontally_stretchable = true
+    content_flow.add{type = "line"}
+    content_flow.add{type = "label", name = "total_launched"}
+    content_flow.add{type = "label", name = "total_built"}
 
     update_gui(main_frame)
 end
@@ -151,7 +151,7 @@ end
 py.on_event(py.events.on_built(), function(event)
     local entity = event.entity
     if entity.name ~= "microwave-receiver" then return end
-    storage.microwave_receivers[entity.unit_number --[[@cast -?]]] = {unit_number = entity.unit_number, entity = entity, allocated_satellites = 0, force = entity.force --[[@as LuaForce]]}
+    storage.microwave_receivers[ entity.unit_number --[[@cast -?]] ] = {unit_number = entity.unit_number, entity = entity, allocated_satellites = 0, force = entity.force --[[@as LuaForce]]}
     recalc_satellite_distribution(entity.force --[[@as LuaForce]])
 end)
 
@@ -159,7 +159,7 @@ end)
 py.on_event(py.events.on_destroyed(), function(event)
     local entity = event.entity
     if entity.name ~= "microwave-receiver" then return end
-    storage.microwave_receivers[entity.unit_number --[[@cast -?]]] = nil
+    storage.microwave_receivers[ entity.unit_number --[[@cast -?]] ] = nil
     recalc_satellite_distribution(entity.force --[[@as LuaForce]])
 end)
 

@@ -1,6 +1,6 @@
 local sounds = require "__base__/prototypes/entity/sounds"
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mk04-locomotive",
     energy_required = 0.5,
@@ -19,11 +19,11 @@ RECIPE {
         {type = "item", name = "low-density-structure",   amount = 20},
     },
     results = {
-        {type = "item", name = "mk04-locomotive", amount = 1}
-    }
+        {type = "item", name = "mk04-locomotive", amount = 1},
+    },
 }:add_unlock("railway-mk04")
 
-ITEM {
+ITEM{
     type = "item-with-entity-data",
     name = "mk04-locomotive",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mk04-locomotive.png",
@@ -32,10 +32,10 @@ ITEM {
     subgroup = "py-trains",
     order = "da",
     place_result = "mk04-locomotive",
-    stack_size = 5
+    stack_size = 5,
 }
 
-ENTITY {
+ENTITY{
     type = "locomotive",
     name = "mk04-locomotive",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mk04-locomotive.png",
@@ -68,28 +68,28 @@ ENTITY {
         {
             type = "fire",
             decrease = 15,
-            percent = 50
+            percent = 50,
         },
         {
             type = "physical",
             decrease = 30,
-            percent = 10
+            percent = 10,
         },
         {
             type = "impact",
             decrease = 60,
-            percent = 60
+            percent = 60,
         },
         {
             type = "explosion",
             decrease = 55,
-            percent = 30
+            percent = 30,
         },
         {
             type = "acid",
             decrease = 3,
-            percent = 90
-        }
+            percent = 90,
+        },
     },
     energy_source =
     {
@@ -112,7 +112,7 @@ ENTITY {
                 draw_as_glow = true,
                 scale = 1,
                 width = 240,
-                height = 488
+                height = 488,
             },
             shift = util.by_pixel(0, -323),
             size = 1.0,
@@ -128,7 +128,7 @@ ENTITY {
             shift = {-0.6, 3.5},
             size = 2,
             intensity = 0.6,
-            add_perspective = true
+            add_perspective = true,
         },
         {
             minimum_darkness = 0.3,
@@ -136,8 +136,8 @@ ENTITY {
             shift = {0.6, 3.5},
             size = 2,
             intensity = 0.6,
-            add_perspective = true
-        }
+            add_perspective = true,
+        },
     },
     color = {r = 1, g = 0.0, b = 0.0},
     pictures =
@@ -175,7 +175,7 @@ ENTITY {
                     line_length = 4,
                     lines_per_file = 4,
                     shift = util.by_pixel(0, -0),
-                    scale = 0.5
+                    scale = 0.5,
                 },
                 {
                     priority = "very-low",
@@ -211,7 +211,7 @@ ENTITY {
                     lines_per_file = 4,
                     shift = util.by_pixel(0, -0),
                     apply_runtime_tint = true,
-                    scale = 0.5
+                    scale = 0.5,
                 },
                 {
                     priority = "very-low",
@@ -244,23 +244,23 @@ ENTITY {
                     line_length = 4,
                     lines_per_file = 4,
                     shift = util.by_pixel(64, 10),
-                }
-            }
-        }
+                },
+            },
+        },
     },
     minimap_representation =
     {
         filename = "__pyalternativeenergygraphics__/graphics/entity/mk04-train/locomotive/icon-map.png",
         flags = {"icon"},
         size = {20, 44},
-        scale = 0.4
+        scale = 0.4,
     },
     selected_minimap_representation =
     {
         filename = "__pyalternativeenergygraphics__/graphics/entity/mk04-train/locomotive/icon-map-selected.png",
         flags = {"icon"},
         size = {20, 44},
-        scale = 0.4
+        scale = 0.4,
     },
     --wheels = standard_train_wheels,
     stop_trigger =
@@ -272,13 +272,13 @@ ENTITY {
             sound =
             {
                 filename = "__pyalternativeenergygraphics__/sounds/locomotive-break.ogg",
-                volume = 0.5
+                volume = 0.5,
             },
         },
     },
     drive_over_tie_trigger = {
         type = "play-sound",
-        sound = sound_variations("__base__/sound/train-tie", 6, 0.4, {volume_multiplier("main-menu", 2.4), volume_multiplier("driving", 1.3)})
+        sound = sound_variations("__base__/sound/train-tie", 6, 0.4, {volume_multiplier("main-menu", 2.4), volume_multiplier("driving", 1.3)}),
     },
     tie_distance = 30,
     impact_category = "default",
@@ -287,18 +287,18 @@ ENTITY {
         sound =
         {
             filename = "__pyalternativeenergygraphics__/sounds/locomotive-engine.ogg",
-            volume = 0.4
+            volume = 0.4,
         },
         deactivate_sound =
         {
             filename = "__pyalternativeenergygraphics__/sounds/locomotive-end-engine.ogg",
-            volume = 0.3
+            volume = 0.3,
         },
         match_speed_to_activity = true,
         max_sounds_per_prototype = 2,
         -- use_doppler_shift = false,
         activity_to_speed_modifiers = {minimum = 0.5},
-        activity_to_volume_modifiers ={multiplier = 0.35}
+        activity_to_volume_modifiers = {multiplier = 0.35},
     },
     open_sound = {filename = "__pyalternativeenergygraphics__/sounds/locomotive-open.ogg", volume = 0.6},
     close_sound = {filename = "__pyalternativeenergygraphics__/sounds/locomotive-close.ogg", volume = 0.6},
@@ -311,9 +311,9 @@ ENTITY {
             height = 52,
             shift = util.by_pixel(0, 40),
             variation_count = 1,
-            scale = 5
+            scale = 5,
         },
         rotate = true,
-        orientation_to_variation = false
+        orientation_to_variation = false,
     },
 }

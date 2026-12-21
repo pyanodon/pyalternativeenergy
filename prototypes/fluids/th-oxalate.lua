@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "th-oxalate",
     icon = "__pyalternativeenergygraphics__/graphics/icons/th-oxalate.png",
@@ -9,5 +9,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-thorium",
-    order = "c"
+    order = "c",
 }

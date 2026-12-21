@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "buffer-solution",
     categories = {"chemistry"},
@@ -16,7 +16,7 @@ RECIPE {
     --main_product = "buffer-solution",
 }:add_unlock("nanozymes")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "buffer-solution",
     icon = "__pyalternativeenergygraphics__/graphics/icons/buffer-solution.png",

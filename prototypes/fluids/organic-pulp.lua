@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "organic-pulp-01",
     categories = {"pulp"},
@@ -13,7 +13,7 @@ RECIPE {
     main_product = "organic-pulp",
 }:add_unlock("mof")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "organic-pulp-03",
     categories = {"pulp"},
@@ -28,7 +28,7 @@ RECIPE {
     main_product = "organic-pulp",
 }:add_unlock("mof")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "organic-pulp-02",
     categories = {"pulp"},
@@ -44,7 +44,7 @@ RECIPE {
     main_product = "organic-pulp",
 }:add_unlock("mof")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "organic-pulp",
     icon = "__pyalternativeenergygraphics__/graphics/icons/organic-pulp.png",

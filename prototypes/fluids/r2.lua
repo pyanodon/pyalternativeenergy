@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "r2",
     categories = {"carbonfilter"},
@@ -9,13 +9,13 @@ RECIPE {
         {type = "fluid", name = "r1",               amount = 50},
     },
     results = {
-        {type = "fluid", name = "r2",                amount = 50},
+        {type = "fluid", name = "r2",       amount = 50},
         {type = "fluid", name = "tailings", amount = 50},
     },
     main_product = "r2",
 }:add_unlock("lithium-processing")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "r2",
     icon = "__pyalternativeenergygraphics__/graphics/icons/r2.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alternativeenergy-lithium-processing",
-    order = "r2"
+    order = "r2",
 }

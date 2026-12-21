@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "he-01",
     categories = {"heat-exchanger"},
@@ -10,12 +10,12 @@ RECIPE {
     },
     results = {
         {type = "fluid", name = "molten-salt",     amount = 200, autotech_is_not_primary_source = true},
-        {type = "fluid", name = "pressured-steam", amount = 75, temperature = 1000},
+        {type = "fluid", name = "pressured-steam", amount = 75,  temperature = 1000},
     },
     main_product = "pressured-steam",
 }:add_unlock("coalplant-mk01"):add_unlock("oilplant-mk01"):add_unlock("biomassplant-mk01"):add_unlock("gasplant-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "he-02",
     categories = {"heat-exchanger"},
@@ -27,12 +27,12 @@ RECIPE {
     },
     results = {
         {type = "fluid", name = "molten-salt",     amount = 100, autotech_is_not_primary_source = true},
-        {type = "fluid", name = "pressured-steam", amount = 75, temperature = 2000},
+        {type = "fluid", name = "pressured-steam", amount = 75,  temperature = 2000},
     },
     main_product = "pressured-steam",
 }:add_unlock("coalplant-mk02"):add_unlock("oilplant-mk02"):add_unlock("biomassplant-mk02"):add_unlock("gasplant-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "he-03",
     categories = {"heat-exchanger"},
@@ -44,12 +44,12 @@ RECIPE {
     },
     results = {
         {type = "fluid", name = "molten-salt",     amount = 100, autotech_is_not_primary_source = true},
-        {type = "fluid", name = "pressured-steam", amount = 75, temperature = 3000},
+        {type = "fluid", name = "pressured-steam", amount = 75,  temperature = 3000},
     },
     main_product = "pressured-steam",
 }:add_unlock("coalplant-mk03"):add_unlock("oilplant-mk03"):add_unlock("biomassplant-mk03"):add_unlock("gasplant-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "he-04",
     categories = {"heat-exchanger"},
@@ -61,12 +61,12 @@ RECIPE {
     },
     results = {
         {type = "fluid", name = "molten-salt",     amount = 100, autotech_is_not_primary_source = true},
-        {type = "fluid", name = "pressured-steam", amount = 75, temperature = 4000},
+        {type = "fluid", name = "pressured-steam", amount = 75,  temperature = 4000},
     },
     main_product = "pressured-steam",
 }:add_unlock("coalplant-mk04"):add_unlock("oilplant-mk04"):add_unlock("biomassplant-mk04"):add_unlock("gasplant-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "he-05",
     categories = {"heat-exchanger"},
@@ -78,13 +78,13 @@ RECIPE {
     },
     results = {
         {type = "fluid", name = "molten-salt",     amount = 100, autotech_is_not_primary_source = true},
-        {type = "fluid", name = "pressured-steam", amount = 75, temperature = 5000},
+        {type = "fluid", name = "pressured-steam", amount = 75,  temperature = 5000},
     },
     main_product = "pressured-steam",
 }:add_unlock("nonrenewable-mk04")
 
 --Geothermal
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "geo-he-00",
     categories = {"rhe"},
@@ -99,7 +99,7 @@ RECIPE {
     main_product = "steam",
 }:add_unlock("geothermal-power-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "geo-he-01",
     categories = {"heat-exchanger"},
@@ -115,7 +115,7 @@ RECIPE {
     main_product = "pressured-steam",
 }:add_unlock("geothermal-power-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "geo-he-02",
     categories = {"heat-exchanger"},
@@ -131,7 +131,7 @@ RECIPE {
     main_product = "pressured-steam",
 }:add_unlock("geothermal-power-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "geo-he-03",
     categories = {"heat-exchanger"},

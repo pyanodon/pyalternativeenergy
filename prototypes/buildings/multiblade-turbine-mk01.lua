@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "multiblade-turbine-mk01",
     energy_required = 0.5,
@@ -12,11 +12,11 @@ RECIPE {
         {type = "item", name = "fish",                amount = 5},
     },
     results = {
-        {type = "item", name = "multiblade-turbine-mk01", amount = 1}
-    }
+        {type = "item", name = "multiblade-turbine-mk01", amount = 1},
+    },
 }:add_unlock("steel-processing")
 
-ITEM {
+ITEM{
     type = "item",
     name = "multiblade-turbine-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/multiblade-turbine-mk01.png",
@@ -25,10 +25,10 @@ ITEM {
     subgroup = "py-alternativeenergy-buildings-mk01",
     order = "z",
     place_result = "multiblade-turbine-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-local proto = ENTITY {
+local proto = ENTITY{
     type = "solar-panel",
     name = "multiblade-turbine-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/multiblade-turbine-mk01.png",
@@ -47,7 +47,7 @@ local proto = ENTITY {
         type = "electric",
         usage_priority = "solar",
         buffer_capacity = "550kJ",
-        render_no_power_icon = false
+        render_no_power_icon = false,
     },
     production = "20kW",
     solar_coefficient_property = "py-wind-speed",
@@ -72,22 +72,22 @@ local proto = ENTITY {
                 width = 288,
                 height = 352,
                 shift = util.by_pixel(0, -64),
-                draw_as_shadow = true
+                draw_as_shadow = true,
             },
-        }
+        },
     },
     localised_name = {"entity-name.multiblade-turbine-mk01"},
-    localised_description = {"entity-description.multiblade-turbine-mk01"}
+    localised_description = {"entity-description.multiblade-turbine-mk01"},
 }
 
 -- Make a copy with only the base animation
 local new_proto = proto:copy()
 new_proto.name = proto.name .. "-blank"
-new_proto.picture = table.deepcopy(proto.picture--[[@cast -?]].layers--[[@cast -?]][1])
+new_proto.picture = table.deepcopy(proto.picture --[[@cast -?]].layers --[[@cast -?]][1])
 new_proto.factoriopedia_alternative = proto.name
 new_proto:extend()
 
-data:extend {{
+data:extend{{
     type = "simple-entity-with-force",
     name = "multiblade-turbine-mk01-collision",
     render_layer = "ground-layer-1",
@@ -109,8 +109,8 @@ data:extend {{
             type = "instant",
             target_effects = {{
                 type = "script",
-                effect_id = "turbine-area"
-            }}
-        }
-    }
+                effect_id = "turbine-area",
+            }},
+        },
+    },
 }}

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "lithium-processing",
     icon = "__pyalternativeenergygraphics__/graphics/technology/lithium-processing.png",
@@ -16,6 +16,6 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             --{'py-science-pack-3', 1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

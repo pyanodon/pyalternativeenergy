@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nuclear-molten-salt-01",
     categories = {"nuclear-fission"},
@@ -14,7 +14,7 @@ RECIPE {
     main_product = "reactor-waste-1",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nuclear-molten-salt-02",
     categories = {"nuclear-fission-2"},
@@ -32,10 +32,10 @@ RECIPE {
     {
         {icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/reactor-waste-1.png"},
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png"},
-    }
+    },
 }:add_unlock("nuclear-power-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nuclear-molten-salt-03",
     categories = {"nuclear-fission-3"},
@@ -53,10 +53,10 @@ RECIPE {
     {
         {icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/reactor-waste-1.png"},
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png"},
-    }
+    },
 }:add_unlock("nuclear-power-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nuclear-molten-salt-04",
     categories = {"nuclear-fission-4"},
@@ -74,10 +74,10 @@ RECIPE {
     {
         {icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/reactor-waste-1.png"},
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png"},
-    }
+    },
 }:add_unlock("nuclear-power-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mox-molten-salt-01",
     categories = {"nuclear-mox-fission"},
@@ -93,7 +93,7 @@ RECIPE {
     main_product = "reactor-waste-2",
 }:add_unlock("nuclear-power")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mox-molten-salt-02",
     categories = {"nuclear-mox-fission-2"},
@@ -111,10 +111,10 @@ RECIPE {
     {
         {icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/reactor-waste-2.png"},
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk02.png"},
-    }
+    },
 }:add_unlock("nuclear-power-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mox-molten-salt-03",
     categories = {"nuclear-mox-fission-3"},
@@ -132,10 +132,10 @@ RECIPE {
     {
         {icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/reactor-waste-2.png"},
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk03.png"},
-    }
+    },
 }:add_unlock("nuclear-power-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mox-molten-salt-04",
     categories = {"nuclear-mox-fission-4"},
@@ -153,10 +153,10 @@ RECIPE {
     {
         {icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/reactor-waste-2.png"},
         {icon = "__pyalienlifegraphics__/graphics/icons/over-mk04.png"},
-    }
+    },
 }:add_unlock("nuclear-power-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "thermal-neutron",
     categories = {"neutron-moderator"},
@@ -168,5 +168,5 @@ RECIPE {
     results = {
         {type = "fluid", name = "neutron", amount = 200, temperature = 1000, ignored_by_stats = 200, ignored_by_productivity = 200},
     },
-    main_product = "neutron"
+    main_product = "neutron",
 }:add_unlock("nuclear-power")

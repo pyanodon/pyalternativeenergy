@@ -1,20 +1,20 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phosphorus-tricloride",
     ingredients =
     {
         {type = "item",  name = "powdered-phosphate-rock", amount = 10},
-        {type = "fluid", name = "chlorine",                amount = 60}
+        {type = "fluid", name = "chlorine",                amount = 60},
     },
     results =
     {
-        {type = "fluid", name = "phosphorus-tricloride", amount = 50}
+        {type = "fluid", name = "phosphorus-tricloride", amount = 50},
     },
     main_product = "phosphorus-tricloride",
-    categories = {"electrolyzer"}
+    categories = {"electrolyzer"},
 }:add_unlock("nuclear-power")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "phosphorus-tricloride",
     icon = "__pyalternativeenergygraphics__/graphics/icons/phosphorus-trichloride.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alternativeenergy-fluids",
-    order = "fa"
+    order = "fa",
 }

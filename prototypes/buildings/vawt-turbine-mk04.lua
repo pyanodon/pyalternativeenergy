@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "vawt-turbine-mk04",
     energy_required = 0.5,
@@ -20,11 +20,11 @@ RECIPE {
         {type = "item", name = "controler-mk04",          amount = 1},
     },
     results = {
-        {type = "item", name = "vawt-turbine-mk04", amount = 1}
-    }
+        {type = "item", name = "vawt-turbine-mk04", amount = 1},
+    },
 }:add_unlock("wind-mk04")
 
-ITEM {
+ITEM{
     type = "item",
     name = "vawt-turbine-mk04",
     icon = "__pyalternativeenergygraphics__/graphics/icons/vawt-turbine-mk04.png",
@@ -33,10 +33,10 @@ ITEM {
     subgroup = "py-alternativeenergy-buildings-mk04",
     order = "fd",
     place_result = "vawt-turbine-mk04",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "solar-panel",
     name = "vawt-turbine-mk04",
     icon = "__pyalternativeenergygraphics__/graphics/icons/vawt-turbine-mk04.png",
@@ -54,7 +54,7 @@ ENTITY {
         type = "electric",
         usage_priority = "solar",
         buffer_capacity = "85MJ",
-        render_no_power_icon = false
+        render_no_power_icon = false,
     },
     production = "4.5MW",
     solar_coefficient_property = "py-wind-speed",
@@ -77,7 +77,7 @@ ENTITY {
                     frame_count = 70,
                     shift = util.by_pixel(0, 16),
                     animation_speed = 0.2,
-                    variation_count = 1
+                    variation_count = 1,
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/vawt-turbine-mk04/r2.png",
@@ -87,7 +87,7 @@ ENTITY {
                     frame_count = 70,
                     shift = util.by_pixel(0, -176),
                     animation_speed = 0.2,
-                    variation_count = 1
+                    variation_count = 1,
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/vawt-turbine-mk04/r3.png",
@@ -97,7 +97,7 @@ ENTITY {
                     frame_count = 70,
                     shift = util.by_pixel(0, -368),
                     animation_speed = 0.2,
-                    variation_count = 1
+                    variation_count = 1,
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/vawt-turbine-mk04/r4.png",
@@ -107,7 +107,7 @@ ENTITY {
                     frame_count = 70,
                     shift = util.by_pixel(0, -496),
                     animation_speed = 0.2,
-                    variation_count = 1
+                    variation_count = 1,
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/vawt-turbine-mk04/a1.png",
@@ -117,7 +117,7 @@ ENTITY {
                     frame_count = 70,
                     shift = util.by_pixel(0, 16),
                     animation_speed = 0.2,
-                    variation_count = 1
+                    variation_count = 1,
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/vawt-turbine-mk04/a2.png",
@@ -127,7 +127,7 @@ ENTITY {
                     frame_count = 70,
                     shift = util.by_pixel(0, -176),
                     animation_speed = 0.2,
-                    variation_count = 1
+                    variation_count = 1,
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/vawt-turbine-mk04/a3.png",
@@ -137,7 +137,7 @@ ENTITY {
                     frame_count = 70,
                     shift = util.by_pixel(0, -368),
                     animation_speed = 0.2,
-                    variation_count = 1
+                    variation_count = 1,
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/vawt-turbine-mk04/a4.png",
@@ -148,7 +148,7 @@ ENTITY {
                     shift = util.by_pixel(0, -496),
                     animation_speed = 0.2,
                     run_mode = "backward",
-                    variation_count = 1
+                    variation_count = 1,
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/vawt-turbine-mk04/l1.png",
@@ -159,7 +159,7 @@ ENTITY {
                     shift = util.by_pixel(0, 16),
                     animation_speed = 0.2,
                     draw_as_glow = true,
-                    variation_count = 1
+                    variation_count = 1,
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/vawt-turbine-mk04/l2.png",
@@ -170,7 +170,7 @@ ENTITY {
                     shift = util.by_pixel(0, -176),
                     animation_speed = 0.2,
                     draw_as_glow = true,
-                    variation_count = 1
+                    variation_count = 1,
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/vawt-turbine-mk04/l3.png",
@@ -181,7 +181,7 @@ ENTITY {
                     shift = util.by_pixel(0, -368),
                     animation_speed = 0.2,
                     draw_as_glow = true,
-                    variation_count = 1
+                    variation_count = 1,
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/vawt-turbine-mk04/sh.png",
@@ -193,14 +193,14 @@ ENTITY {
                     animation_speed = 0.2,
                     draw_as_shadow = true,
                     variation_count = 1,
-                    frame_sequence = py.range(1, 70)
-                }
-            }
-        }
-    }
+                    frame_sequence = py.range(1, 70),
+                },
+            },
+        },
+    },
 }
 
-data:extend {{
+data:extend{{
     type = "simple-entity-with-force",
     name = "vawt-turbine-mk04-collision",
     render_layer = "wires-above",
@@ -226,8 +226,8 @@ data:extend {{
             type = "instant",
             target_effects = {{
                 type = "script",
-                effect_id = "turbine-area"
-            }}
-        }
-    }
+                effect_id = "turbine-area",
+            }},
+        },
+    },
 }}

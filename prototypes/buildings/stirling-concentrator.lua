@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "stirling-concentrator",
     energy_required = 0.5,
@@ -15,10 +15,10 @@ RECIPE {
         {type = "item",  name = "regenerator",             amount = 1},
         {type = "item",  name = "tower-mk02",              amount = 1},
     },
-    results = {{type = "item", name = "stirling-concentrator", amount = 1}}
+    results = {{type = "item", name = "stirling-concentrator", amount = 1}},
 }:add_unlock("thermal-mk02")
 
-ITEM {
+ITEM{
     type = "item",
     name = "stirling-concentrator",
     icon = "__pyalternativeenergygraphics__/graphics/icons/stirling-concentrator.png",
@@ -27,7 +27,7 @@ ITEM {
     subgroup = "py-alternativeenergy-thermosolar",
     order = "bb",
     place_result = "stirling-concentrator",
-    stack_size = 50
+    stack_size = 50,
 }
 
 local structure = {
@@ -39,7 +39,7 @@ local structure = {
             line_length = 5,
             frame_count = 10,
             shift = util.by_pixel(-16, -64),
-            animation_speed = 0.001
+            animation_speed = 0.001,
         },
         {
             filename = "__pyalternativeenergygraphics__/graphics/entity/solar-concentrator/sh-stirling.png",
@@ -49,9 +49,9 @@ local structure = {
             frame_count = 10,
             shift = util.by_pixel(32, -0),
             draw_as_shadow = true,
-            animation_speed = 0.001
-        }
-    }
+            animation_speed = 0.001,
+        },
+    },
 }
 
 local empty = {
@@ -59,10 +59,10 @@ local empty = {
     priority = "extra-high",
     frame_count = 1,
     width = 1,
-    height = 1
+    height = 1,
 }
 
-ENTITY {
+ENTITY{
     type = "boiler",
     name = "stirling-concentrator",
     icon = "__pyalternativeenergygraphics__/graphics/icons/stirling-concentrator.png",
@@ -87,14 +87,14 @@ ENTITY {
             {flow_direction = "input-output", position = {0, -2.0}, direction = defines.direction.north},
             {flow_direction = "input-output", position = {0, 2.0},  direction = defines.direction.south},
             {flow_direction = "input-output", position = {-2.0, 0}, direction = defines.direction.west},
-            {flow_direction = "input-output", position = {2.0, 0},  direction = defines.direction.east}
+            {flow_direction = "input-output", position = {2.0, 0},  direction = defines.direction.east},
         },
-        filter = "molten-salt"
+        filter = "molten-salt",
     },
     output_fluid_box = {
         volume = 100,
         pipe_connections = {},
-        production_type = "output"
+        production_type = "output",
     },
     impact_category = "metal-large",
     placeable_by = {item = "stirling-concentrator", count = 1},
@@ -119,5 +119,5 @@ ENTITY {
             fire = empty,
             fire_glow = empty,
         },
-    }
+    },
 }

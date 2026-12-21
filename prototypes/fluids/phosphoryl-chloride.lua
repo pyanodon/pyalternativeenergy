@@ -1,20 +1,20 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "phosphoryl-chloride",
     ingredients =
     {
         {type = "fluid", name = "phosphorus-tricloride", amount = 20},
-        {type = "fluid", name = "oxygen",                amount = 10}
+        {type = "fluid", name = "oxygen",                amount = 10},
     },
     results =
     {
-        {type = "fluid", name = "phosphoryl-chloride", amount = 40}
+        {type = "fluid", name = "phosphoryl-chloride", amount = 40},
     },
     main_product = "phosphoryl-chloride",
-    categories = {"electrolyzer"}
+    categories = {"electrolyzer"},
 }:add_unlock("nuclear-power")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "phosphoryl-chloride",
     icon = "__pyalternativeenergygraphics__/graphics/icons/phosphoryl-chloride.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-alternativeenergy-fluids",
-    order = "fb"
+    order = "fb",
 }

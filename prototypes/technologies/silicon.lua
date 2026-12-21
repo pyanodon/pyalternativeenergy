@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "silicon-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/technology/si-01.png",
@@ -13,11 +13,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "silicon-mk02",
     icon = "__pyalternativeenergygraphics__/graphics/technology/si-02.png",
@@ -32,11 +32,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "silicon-mk03",
     icon = "__pyalternativeenergygraphics__/graphics/technology/si-03.png",
@@ -52,8 +52,8 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
 -- TECHNOLOGY {

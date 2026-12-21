@@ -17,7 +17,7 @@
 --     main_product = "pocl3",
 -- }:add_unlock("lithium-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "acetaldehyde-1",
     categories = {"chemistry"},
@@ -36,7 +36,7 @@ RECIPE {
     --main_product = "dodecanoic-acid",
 }:add_unlock("tbp")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "acetaldehyde-2",
     categories = {"hpf"},
@@ -53,7 +53,7 @@ RECIPE {
     --main_product = "dodecanoic-acid",
 }:add_unlock("tbp")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pyridine",
     categories = {"fbreactor"},
@@ -73,7 +73,7 @@ RECIPE {
     --main_product = "dodecanoic-acid",
 }:add_unlock("tbp")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "tbp",
     categories = {"chemistry"},
@@ -93,7 +93,7 @@ RECIPE {
     --main_product = "dodecanoic-acid",
 }:add_unlock("tbp")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "sb-silicate",
     categories = {"evaporator"},
@@ -108,7 +108,7 @@ RECIPE {
     --main_product = "dodecanoic-acid",
 }:add_unlock("sb-silicate")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lithium-hydroxide",
     categories = {"chemistry"},
@@ -126,7 +126,7 @@ RECIPE {
     main_product = "lithium-hydroxide",
 }:add_unlock("lithium-processing")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lithium",
     categories = {"electrolyzer"},

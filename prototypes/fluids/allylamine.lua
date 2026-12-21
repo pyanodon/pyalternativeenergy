@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "allylamine",
     categories = {"chemistry"},
@@ -12,12 +12,12 @@ RECIPE {
     },
     results =
     {
-        {type = "fluid", name = "allylamine", amount = 50}
+        {type = "fluid", name = "allylamine", amount = 50},
     },
     --main_product = "butanol",
 }:add_unlock("biofet")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "allylamine",
     icon = "__pyalternativeenergygraphics__/graphics/icons/allylamine.png",
@@ -26,5 +26,5 @@ FLUID {
     base_color = {r = 1, g = 1, b = 1},
     flow_color = {r = 1, g = 1, b = 1},
     subgroup = "py-alternativeenergy-fluids",
-    order = "hb"
+    order = "hb",
 }

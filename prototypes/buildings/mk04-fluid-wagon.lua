@@ -1,6 +1,6 @@
 local sounds = require "__base__/prototypes/entity/sounds"
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mk04-fluid-wagon",
     energy_required = 0.5,
@@ -17,11 +17,11 @@ RECIPE {
         {type = "item", name = "low-density-structure",   amount = 20},
     },
     results = {
-        {type = "item", name = "mk04-fluid-wagon", amount = 1}
-    }
+        {type = "item", name = "mk04-fluid-wagon", amount = 1},
+    },
 }:add_unlock("railway-mk04")
 
-ITEM {
+ITEM{
     type = "item",
     name = "mk04-fluid-wagon",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mk04-fluid-wagon.png",
@@ -30,10 +30,10 @@ ITEM {
     subgroup = "py-trains",
     order = "de",
     place_result = "mk04-fluid-wagon",
-    stack_size = 5
+    stack_size = 5,
 }
 
-ENTITY {
+ENTITY{
     type = "fluid-wagon",
     name = "mk04-fluid-wagon",
     icon = "__pyalternativeenergygraphics__/graphics/icons/mk04-fluid-wagon.png",
@@ -69,28 +69,28 @@ ENTITY {
         {
             type = "fire",
             decrease = 15,
-            percent = 50
+            percent = 50,
         },
         {
             type = "physical",
             decrease = 30,
-            percent = 10
+            percent = 10,
         },
         {
             type = "impact",
             decrease = 60,
-            percent = 60
+            percent = 60,
         },
         {
             type = "explosion",
             decrease = 55,
-            percent = 30
+            percent = 30,
         },
         {
             type = "acid",
             decrease = 3,
-            percent = 90
-        }
+            percent = 90,
+        },
     },
     --back_light = rolling_stock_back_light(),
     -- stand_by_light = {
@@ -148,7 +148,7 @@ ENTITY {
                     line_length = 4,
                     lines_per_file = 4,
                     shift = util.by_pixel(0, -20),
-                    scale = 0.5
+                    scale = 0.5,
                 },
                 {
                     priority = "very-low",
@@ -182,28 +182,28 @@ ENTITY {
                     line_length = 4,
                     lines_per_file = 4,
                     shift = util.by_pixel(64, 10),
-                }
-            }
-        }
+                },
+            },
+        },
     },
     minimap_representation =
     {
         filename = "__pyalternativeenergygraphics__/graphics/entity/mk04-train/fluid-wagon/icon-map.png",
         flags = {"icon"},
         size = {20, 16},
-        scale = 1
+        scale = 1,
     },
     selected_minimap_representation =
     {
         filename = "__pyalternativeenergygraphics__/graphics/entity/mk04-train/fluid-wagon/icon-map-selected.png",
         flags = {"icon"},
         size = {20, 16},
-        scale = 1
+        scale = 1,
     },
     --wheels = standard_train_wheels,
     drive_over_tie_trigger = {
         type = "play-sound",
-        sound = sound_variations("__base__/sound/train-tie", 6, 0.4, {volume_multiplier("main-menu", 2.4), volume_multiplier("driving", 1.3)})
+        sound = sound_variations("__base__/sound/train-tie", 6, 0.4, {volume_multiplier("main-menu", 2.4), volume_multiplier("driving", 1.3)}),
     },
     tie_distance = 30,
     open_sound = sounds.cargo_wagon_open,
@@ -218,9 +218,9 @@ ENTITY {
             height = 52,
             shift = util.by_pixel(0, 40),
             variation_count = 1,
-            scale = 5
+            scale = 5,
         },
         rotate = true,
-        orientation_to_variation = false
+        orientation_to_variation = false,
     },
 }

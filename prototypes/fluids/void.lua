@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "void",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/photon.png",
@@ -12,5 +12,5 @@ FLUID {
     subgroup = "py-nuclear",
     order = "c",
     hidden = true,
-    auto_barrel = false
+    auto_barrel = false,
 }

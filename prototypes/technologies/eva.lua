@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "eva",
     icon = "__pyalternativeenergygraphics__/graphics/technology/eva.png",
@@ -14,6 +14,6 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

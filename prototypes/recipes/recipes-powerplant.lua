@@ -1,5 +1,5 @@
 for i = 1, 4 do
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "molten-salt-0" .. i,
         icons = {
@@ -10,7 +10,7 @@ for i = 1, 4 do
             {
                 icon = "__pyalienlifegraphics__/graphics/icons/over-mk0" .. i .. ".png",
                 icon_size = 64,
-            }
+            },
         },
         categories = {"powerplant-mk0" .. i},
         enabled = false,
@@ -20,14 +20,14 @@ for i = 1, 4 do
         },
         results = {
             {type = "fluid", name = "hot-molten-salt", amount = 400, temperature = i * 1000},
-        }
+        },
     }:add_unlock{"coalplant-mk0" .. i, "gasplant-mk0" .. i, "oilplant-mk0" .. i, not py.spoilage_enabled() and "biomassplant-mk0" .. i or nil}
 end
 
 if not py.spoilage_enabled() then return end
 
 for i = 1, 4 do
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "biomass-molten-salt-0" .. i,
         icons = {
@@ -38,17 +38,17 @@ for i = 1, 4 do
             {
                 icon = "__pyalienlifegraphics__/graphics/icons/over-mk0" .. i .. ".png",
                 icon_size = 64,
-            }
+            },
         },
         categories = {"powerplant-mk0" .. i},
         enabled = false,
         energy_required = 20,
         ingredients = {
-            {type = "item", name = "biocrud", amount = 1},
+            {type = "item",  name = "biocrud",     amount = 1},
             {type = "fluid", name = "molten-salt", amount = 400},
         },
         results = {
             {type = "fluid", name = "hot-molten-salt", amount = 400, temperature = i * 1000},
-        }
+        },
     }:add_unlock{"biomassplant-mk0" .. i}
 end

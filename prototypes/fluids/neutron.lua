@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "neutron",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/neutron.png",
@@ -11,5 +11,5 @@ FLUID {
     heat_capacity = "100kJ",
     subgroup = "py-nuclear",
     order = "c",
-    auto_barrel = false
+    auto_barrel = false,
 }

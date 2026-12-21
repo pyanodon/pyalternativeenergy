@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "thermal-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/technology/thermal-mk01.png",
@@ -13,11 +13,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "thermal-mk02",
     icon = "__pyalternativeenergygraphics__/graphics/technology/thermal-mk02.png",
@@ -32,13 +32,13 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"military-science-pack",   1},
             {"chemical-science-pack",   1},
-            {"production-science-pack", 1}
+            {"production-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "thermal-mk03",
     icon = "__pyalternativeenergygraphics__/graphics/technology/thermal-mk03.png",
@@ -57,11 +57,11 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "thermal-mk04",
     icon = "__pyalternativeenergygraphics__/graphics/technology/thermal-mk04.png",
@@ -79,6 +79,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"utility-science-pack",    1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

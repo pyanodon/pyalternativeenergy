@@ -1,6 +1,6 @@
 local factor = 100
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "steam-turbine-mk04",
     energy_required = 5,
@@ -25,11 +25,11 @@ RECIPE {
         {type = "item", name = "steam-turbine-mk03",      amount = 1},
     },
     results = {
-        {type = "item", name = "steam-turbine-mk04", amount = 1}
-    }
+        {type = "item", name = "steam-turbine-mk04", amount = 1},
+    },
 }:add_unlock("nonrenewable-mk04")
 
-ITEM {
+ITEM{
     type = "item",
     name = "steam-turbine-mk04",
     icon = "__pyalternativeenergygraphics__/graphics/icons/steam-turbine-mk04.png",
@@ -38,10 +38,10 @@ ITEM {
     subgroup = "py-alternativeenergy-buildings-mk04",
     order = "x",
     place_result = "steam-turbine-mk04",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "generator",
     name = "steam-turbine-mk04",
     icon = "__pyalternativeenergygraphics__/graphics/icons/steam-turbine-mk04.png",
@@ -58,8 +58,8 @@ ENTITY {
     resistances = {
         {
             type = "fire",
-            percent = 70
-        }
+            percent = 70,
+        },
     },
     collision_box = {{-2.6, -11}, {2.6, 11}},
     selection_box = {{-3.0, -11.5}, {3.0, 11.5}},
@@ -92,7 +92,7 @@ ENTITY {
             {flow_direction = "input-output", position = {-2.5, 5.5},  direction = defines.direction.west},
             {flow_direction = "input-output", position = {2.5, -5.5},  direction = defines.direction.east},
             {flow_direction = "input-output", position = {-2.5, -5.5}, direction = defines.direction.west},
-        }
+        },
     },
     energy_source = {
         type = "electric",
@@ -133,8 +133,8 @@ ENTITY {
                         animation_speed = 2.5,
                         draw_as_shadow = true,
                     },
-                }
-            }
+                },
+            },
         },
         east = {
             animation = {
@@ -168,10 +168,10 @@ ENTITY {
                         shift = util.by_pixel(32, -0),
                         animation_speed = 2.5,
                         draw_as_shadow = true,
-                    }
-                }
-            }
-        }
+                    },
+                },
+            },
+        },
     },
     smoke = {
         {
@@ -181,7 +181,7 @@ ENTITY {
             frequency = 5 / 16,
             starting_vertical_speed = 0.1,
             vertical_speed_slowdown = 0.6,
-            starting_frame_deviation = 60
+            starting_frame_deviation = 60,
         },
     },
     perceived_performance = {minimum = 0.1},
@@ -189,6 +189,6 @@ ENTITY {
     working_sound = {
         sound = {filename = "__pyalternativeenergygraphics__/sounds/steam-turbine-mk03.ogg"},
         idle_sound = {filename = "__pyalternativeenergygraphics__/sounds/steam-turbine-mk03.ogg", volume = 0.45},
-        activity_to_speed_modifiers = {multiplier = 0.3}
-    }
+        activity_to_speed_modifiers = {multiplier = 0.3},
+    },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "libr",
     categories = {"mixer"},
@@ -14,7 +14,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("nano-mesh")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hbr",
     categories = {"chemistry"},
@@ -35,7 +35,7 @@ RECIPE {
     main_product = "hbr",
 }:add_unlock("nano-mesh")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crude-salt",
     categories = {"evaporator"},
@@ -50,7 +50,7 @@ RECIPE {
     --main_product = "hbr",
 }:add_unlock("nano-mesh")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guhcl",
     categories = {"chemistry"},
@@ -62,13 +62,13 @@ RECIPE {
         {type = "item",  name = "ammonium-mixture", amount = 1},
     },
     results = {
-        {type = "item",  name = "guhcl",             amount = 1},
+        {type = "item",  name = "guhcl",        amount = 1},
         {type = "fluid", name = "muddy-sludge", amount = 100},
     },
     main_product = "guhcl",
 }:add_unlock("nano-mesh")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ammonium-mixture",
     categories = {"mixer"},
@@ -87,7 +87,7 @@ RECIPE {
     --main_product = "guhcl",
 }:add_unlock("aluminium-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hexafluoroacetone",
     categories = {"chemistry"},
@@ -106,7 +106,7 @@ RECIPE {
     main_product = "hexafluoroacetone",
 }:add_unlock("nano-mesh")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hfip",
     categories = {"chemistry"},
@@ -124,7 +124,7 @@ RECIPE {
     --main_product = "hexafluoroacetone",
 }:add_unlock("nano-mesh")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pre-fiber-1",
     categories = {"mixer"},
@@ -141,7 +141,7 @@ RECIPE {
     --main_product = "hexafluoroacetone",
 }:add_unlock("nano-mesh")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pre-fiber-2",
     categories = {"pan"},
@@ -157,7 +157,7 @@ RECIPE {
     --main_product = "hexafluoroacetone",
 }:add_unlock("nano-mesh")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pre-fiber-3",
     categories = {"mixer"},
@@ -174,7 +174,7 @@ RECIPE {
     --main_product = "hexafluoroacetone",
 }:add_unlock("nano-mesh")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rpc-mesh",
     categories = {"centrifuging"},
@@ -190,7 +190,7 @@ RECIPE {
     --main_product = "hexafluoroacetone",
 }:add_unlock("nano-mesh")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nano-mesh",
     categories = {"nmf"},

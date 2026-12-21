@@ -1,6 +1,6 @@
 --MK01 green level
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "eg-si",
     categories = {"advanced-foundry"},
@@ -17,7 +17,7 @@ RECIPE {
     main_product = "eg-si",
 }:add_unlock("silicon-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crucible",
     categories = {"hpf"},
@@ -34,7 +34,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("energy-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "polycrystalline-slab",
     categories = {"eaf"},
@@ -51,7 +51,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("silicon-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "polycrystalline-plate",
     categories = {"advanced-crafting"},
@@ -70,7 +70,7 @@ RECIPE {
 
 --MONO
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "quartz-crucible",
     categories = {"hpf"},
@@ -86,7 +86,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("silicon-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "monocrystalline-slab",
     categories = {"eaf"},
@@ -102,7 +102,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("silicon-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "monocrystalline-plate",
     categories = {"advanced-crafting"},
@@ -119,7 +119,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("silicon-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "silicon-wafer-3",
     categories = {"electronic"},
@@ -135,7 +135,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("silicon-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "silicon-wafer-2",
     categories = {"electronic"},

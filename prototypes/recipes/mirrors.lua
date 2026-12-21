@@ -1,6 +1,6 @@
 --MK01
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mirror-mk01",
     categories = {"advanced-foundry"},
@@ -21,7 +21,7 @@ RECIPE {
 
 --MK02
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cerium-oxide",
     categories = {"chemistry"},
@@ -40,7 +40,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("thermal-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "polishing-wheel",
     categories = {"crafting"},
@@ -57,7 +57,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("thermal-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "polished-glass-surface",
     categories = {"crafting"},
@@ -74,7 +74,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("thermal-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "clean-glass-sheet",
     categories = {"washer"},
@@ -87,16 +87,16 @@ RECIPE {
     },
     results = {
         {type = "item",  name = "clean-glass-sheet", amount = 1},
-        {type = "fluid", name = "muddy-sludge", amount = 100},
+        {type = "fluid", name = "muddy-sludge",      amount = 100},
     },
     main_product = "clean-glass-sheet",
     icon = "__pyalternativeenergygraphics__/graphics/icons/polished-glass-washer.png",
     icon_size = 64,
     subgroup = "py-washer",
-    order = "d"
+    order = "d",
 }:add_unlock("thermal-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "stannous-chloride",
     categories = {"chemistry"},
@@ -113,7 +113,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("thermal-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "silver-nitrate",
     categories = {"chemistry"},
@@ -131,7 +131,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("thermal-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "prepared-glass",
     categories = {"glassworks"},
@@ -147,7 +147,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("thermal-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crude-mirror",
     categories = {"glassworks"},
@@ -166,7 +166,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("thermal-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "crude-mirror-2",
     categories = {"glassworks"},
@@ -185,7 +185,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("thermal-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "axis-tracker",
     categories = {"advanced-crafting"},
@@ -208,7 +208,7 @@ RECIPE {
     --main_product = "eg-si",
 }:add_unlock("thermal-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mirror-mk02",
     categories = {"glassworks"},
@@ -228,7 +228,7 @@ RECIPE {
 
 --MK03
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "acrylic",
     categories = {"distilator"},
@@ -248,7 +248,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("acrylic")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mirror-mk03",
     categories = {"gas-separator"},
@@ -270,7 +270,7 @@ RECIPE {
 
 --MK04
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ometad",
     categories = {"chemistry"},
@@ -288,7 +288,7 @@ RECIPE {
     --main_product = "libr",
 }:add_unlock("thermal-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mirror-mk04",
     categories = {"nano"},

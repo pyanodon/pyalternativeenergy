@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "geothermal-water",
     icon = "__pyalternativeenergygraphics__/graphics/icons/geothermal-water.png",
@@ -10,5 +10,5 @@ FLUID {
     max_temperature = 3000,
     --gas_temperature = 15,
     subgroup = "py-alternativeenergy-fluids",
-    order = "a"
+    order = "a",
 }

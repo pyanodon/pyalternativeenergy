@@ -13,7 +13,7 @@ Wind.events = {}
 
 local managed_turbines = {}
 local base_names = {}
-for turbine, type in pairs {
+for turbine, type in pairs{
     ["hawt-turbine-mk01"] = "hawt",
     ["hawt-turbine-mk02"] = "hawt",
     ["hawt-turbine-mk03"] = "hawt",
@@ -23,7 +23,7 @@ for turbine, type in pairs {
     ["vawt-turbine-mk03"] = "vawt",
     ["vawt-turbine-mk04"] = "vawt",
     ["multiblade-turbine-mk01"] = "multiblade",
-    ["multiblade-turbine-mk03"] = "multiblade"
+    ["multiblade-turbine-mk03"] = "multiblade",
 } do
     managed_turbines[turbine] = type
     managed_turbines[turbine .. "-blank"] = type
@@ -33,7 +33,7 @@ end
 
 local animated_turbines = {
     ["hawt"] = true,
-    ["multiblade"] = true
+    ["multiblade"] = true,
 }
 
 -- TODO check animation changes
@@ -50,7 +50,7 @@ Wind.events.on_built = function(event)
     if not turbine_type then return end
 
     -- Invisible collision entity prevents nearby turbine placement
-    local collision = entity.surface.create_entity {
+    local collision = entity.surface.create_entity{
         name = base_names[entity.name] .. "-collision",
         position = entity.position,
         force = entity.force,
@@ -82,7 +82,7 @@ Wind.events.on_built = function(event)
 
         -- Otherwise just spill it
         if inserted == 0 and item_to_place then
-            surface.spill_item_stack {position = position, stack = item_to_place, enable_looted = true, force = entity.force_index, allow_belts = false}
+            surface.spill_item_stack{position = position, stack = item_to_place, enable_looted = true, force = entity.force_index, allow_belts = false}
         end
 
         local tick = game.tick
@@ -91,13 +91,13 @@ Wind.events.on_built = function(event)
             local cant_build_message = {
                 text = {
                     "cant-build-reason.entity-in-the-way",
-                    (storage._last_failed_airspace or "")
+                    (storage._last_failed_airspace or ""),
                 },
                 position = position,
-                create_at_cursor = not not player_index
+                create_at_cursor = not not player_index,
             }
             if player_index then
-                game.get_player(player_index)--[[@cast -?]].create_local_flying_text(cant_build_message)
+                game.get_player(player_index) --[[@cast -?]].create_local_flying_text(cant_build_message)
             else
                 for _, player in pairs(game.connected_players) do
                     player.create_local_flying_text(cant_build_message)
@@ -116,17 +116,17 @@ Wind.events.on_built = function(event)
         entity = entity,
         base_name = base_names[entity.name],
         collision = collision,
-        turbine_type = turbine_type
+        turbine_type = turbine_type,
     }
 
     -- Animated turbines are destroyed and replaced with a base graphic
     if animated_turbines[turbine_type] then
-        local replacement_entity = entity.surface.create_entity {
+        local replacement_entity = entity.surface.create_entity{
             name = base_names[entity.name] .. "-blank",
             position = entity.position,
             force = entity.force,
             create_build_effect_smoke = false,
-            player = entity.last_user
+            player = entity.last_user,
         }
         entity.destroy()
         entry.entity = replacement_entity
@@ -164,30 +164,30 @@ Wind.events.on_script_trigger_effect = function(event)
         local surface = target.surface
         local source_box, target_box = source.bounding_box, target.bounding_box
         local ttl = seconds(3)
-        rendering.draw_rectangle {
+        rendering.draw_rectangle{
             color = {255, 255, 0},
             width = 4,
             left_top = source_box.left_top,
             right_bottom = source_box.right_bottom,
             surface = surface,
-            time_to_live = ttl
+            time_to_live = ttl,
         }
-        rendering.draw_text {
+        rendering.draw_text{
             text = "!",
             color = {255, 0, 0},
             scale = 3,
             scale_with_zoom = true,
             surface = surface,
             target = target,
-            time_to_live = ttl
+            time_to_live = ttl,
         }
-        rendering.draw_rectangle {
+        rendering.draw_rectangle{
             color = {255, 0, 0},
             width = 4,
             left_top = target_box.left_top,
             right_bottom = target_box.right_bottom,
             surface = surface,
-            time_to_live = ttl
+            time_to_live = ttl,
         }
         source.destroy()
     end
@@ -208,9 +208,9 @@ py.on_event(py.events.on_init(), function(event)
     for _, planet in pairs(game.planets) do
         -- reset properties
         if planet.surface then
-            planet.surface.set_property("py-wind-speed-variance", planet.prototype.surface_properties--[[@cast -?]]["py-wind-speed-variance"] or planet.surface.get_property("py-wind-speed-variance"))
-            planet.surface.set_property("py-wind-speed-min", planet.prototype.surface_properties--[[@cast -?]]["py-wind-speed-min"] or planet.surface.get_property("py-wind-speed-min"))
-            planet.surface.set_property("py-wind-speed-max", planet.prototype.surface_properties--[[@cast -?]]["py-wind-speed-max"] or planet.surface.get_property("py-wind-speed-max"))
+            planet.surface.set_property("py-wind-speed-variance", planet.prototype.surface_properties --[[@cast -?]]["py-wind-speed-variance"] or planet.surface.get_property("py-wind-speed-variance"))
+            planet.surface.set_property("py-wind-speed-min", planet.prototype.surface_properties --[[@cast -?]]["py-wind-speed-min"] or planet.surface.get_property("py-wind-speed-min"))
+            planet.surface.set_property("py-wind-speed-max", planet.prototype.surface_properties --[[@cast -?]]["py-wind-speed-max"] or planet.surface.get_property("py-wind-speed-max"))
         end
     end
 end)
@@ -218,21 +218,21 @@ end)
 function Wind.draw_windmill(windmill_data, direction)
     local anim_id = windmill_data.anim_id
     if not anim_id then
-        windmill_data.anim_id = draw_animation {
+        windmill_data.anim_id = draw_animation{
             animation = windmill_data.base_name .. direction,
             surface = windmill_data.entity.surface,
             target = windmill_data.entity,
-            render_layer = "object"
+            render_layer = "object",
         }.id
     elseif windmill_data.direction ~= direction then
         windmill_data.direction = direction
         local animation = rendering.get_object_by_id(windmill_data.anim_id)
         if animation then animation.destroy() end
-        windmill_data.anim_id = draw_animation {
+        windmill_data.anim_id = draw_animation{
             animation = windmill_data.base_name .. direction,
             surface = windmill_data.entity.surface,
             target = windmill_data.entity,
-            render_layer = "object"
+            render_layer = "object",
         }.id
     end
 end

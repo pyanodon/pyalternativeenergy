@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "acrylonitrile",
     categories = {"fbreactor"},
@@ -18,7 +18,7 @@ RECIPE {
     main_product = "acrylonitrile",
 }:add_unlock("acrylic")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "acrylonitrile-2",
     categories = {"biofactory"},
@@ -38,7 +38,7 @@ RECIPE {
     main_product = "acrylonitrile",
 }:add_unlock("acrylic")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "acrylonitrile-3",
     categories = {"chemistry"},
@@ -58,7 +58,7 @@ RECIPE {
     main_product = "acrylonitrile",
 }:add_unlock("acrylic")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "methyl-acrylate-2",
     categories = {"methanol"},
@@ -68,15 +68,15 @@ RECIPE {
         {type = "item",  name = "cobalt-oxide",   amount = 2},
         {type = "fluid", name = "acetylene",      amount = 100},
         {type = "fluid", name = "carbon-dioxide", amount = 100},
-        {type = "fluid", name = "methanol",       amount = 100}
+        {type = "fluid", name = "methanol",       amount = 100},
     },
     results = {
-        {type = "item", name = "methyl-acrylate", amount = 1}
+        {type = "item", name = "methyl-acrylate", amount = 1},
     },
 }:add_unlock("acrylic")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pan",
     categories = {"centrifuging"},
@@ -92,7 +92,7 @@ RECIPE {
     --main_product = "acrylonitrile",
 }:add_unlock("carbon-fiber")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "oxidized-pan-fiber",
     categories = {"hpf"},
@@ -108,7 +108,7 @@ RECIPE {
     --main_product = "acrylonitrile",
 }:add_unlock("carbon-fiber")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "pre-carbon-fiber",
     categories = {"advanced-foundry"},
@@ -125,7 +125,7 @@ RECIPE {
     --main_product = "acrylonitrile",
 }:add_unlock("carbon-fiber")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cf1",
     categories = {"electrolyzer"},
@@ -143,7 +143,7 @@ RECIPE {
     --main_product = "acrylonitrile",
 }:add_unlock("carbon-fiber")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cf2",
     categories = {"washer"},
@@ -154,13 +154,13 @@ RECIPE {
         {type = "fluid", name = "water", amount = 100},
     },
     results = {
-        {type = "item",  name = "cf2",               amount = 1},
+        {type = "item",  name = "cf2",      amount = 1},
         {type = "fluid", name = "tailings", amount = 50},
     },
     main_product = "cf2",
 }:add_unlock("carbon-fiber")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dry-cf",
     categories = {"evaporator"},
@@ -176,7 +176,7 @@ RECIPE {
     --main_product = "cf2",
 }:add_unlock("carbon-fiber")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cf",
     categories = {"chemistry"},

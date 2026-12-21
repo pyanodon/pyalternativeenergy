@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "anti-solar",
     energy_required = 5,
@@ -18,11 +18,11 @@ RECIPE {
         {type = "item", name = "mechanical-parts-04", amount = 4},
     },
     results = {
-        {type = "item", name = "anti-solar", amount = 5}
-    }
+        {type = "item", name = "anti-solar", amount = 5},
+    },
 }:add_unlock("anti-solar")
 
-ITEM {
+ITEM{
     type = "item",
     name = "anti-solar",
     icon = "__pyalternativeenergygraphics__/graphics/icons/anti-solar.png",
@@ -31,10 +31,10 @@ ITEM {
     subgroup = "py-alternativeenergy-special-buildings",
     order = "g",
     place_result = "anti-solar",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "solar-panel",
     name = "anti-solar",
     performance_at_day = 0,
@@ -53,7 +53,7 @@ ENTITY {
         usage_priority = "solar",
         buffer_capacity = "100MJ",
         render_no_power_icon = false,
-        input_flow_limit = "0W"
+        input_flow_limit = "0W",
     },
     production = "100MW",
     draw_stateless_visualisations_in_ghost = true,
@@ -67,7 +67,7 @@ ENTITY {
                     frame_count = 70,
                     line_length = 10,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(0, -0)
+                    shift = util.by_pixel(0, -0),
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/anti-solar/ao.png",
@@ -76,7 +76,7 @@ ENTITY {
                     frame_count = 70,
                     line_length = 10,
                     animation_speed = 0.3,
-                    shift = util.by_pixel(0, -0)
+                    shift = util.by_pixel(0, -0),
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/anti-solar/l.png",
@@ -86,7 +86,7 @@ ENTITY {
                     line_length = 10,
                     animation_speed = 0.3,
                     draw_as_glow = true,
-                    shift = util.by_pixel(0, -16)
+                    shift = util.by_pixel(0, -16),
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/anti-solar/sh.png",
@@ -96,10 +96,10 @@ ENTITY {
                     line_length = 10,
                     animation_speed = 0.3,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(16, -0)
-                }
-            }
-        }
+                    shift = util.by_pixel(16, -0),
+                },
+            },
+        },
     },
     impact_category = "metal",
 }

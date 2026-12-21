@@ -1,4 +1,4 @@
-FLUID {
+FLUID{
     type = "fluid",
     name = "plutonium-peroxide",
     icon = "__pyalternativeenergygraphics__/graphics/icons/nuclear-fluids/pu-peroxide.png",
@@ -10,5 +10,5 @@ FLUID {
     max_temperature = 1000,
     --gas_temperature = 15,
     subgroup = "py-nuclear-waste-fluids",
-    order = "aa"
+    order = "aa",
 }

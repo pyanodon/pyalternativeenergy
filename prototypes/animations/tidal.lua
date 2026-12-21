@@ -31,8 +31,8 @@ data:extend{
                 animation_speed = 1 / 5,
                 draw_as_glow = true,
                 shift = util.by_pixel(-2, -90),
-            }
-        }
+            },
+        },
     },
     {
         name = "tidal-animation-east",
@@ -65,8 +65,8 @@ data:extend{
                 draw_as_glow = true,
                 animation_speed = 1 / 5,
                 shift = util.by_pixel(96, -6),
-            }
-        }
+            },
+        },
     },
     {
         name = "tidal-animation-south",
@@ -103,8 +103,8 @@ data:extend{
                 animation_speed = 1 / 5,
                 draw_as_glow = true,
                 shift = util.by_pixel(0, 70),
-            }
-        }
+            },
+        },
     },
     {
         name = "tidal-animation-west",
@@ -137,7 +137,7 @@ data:extend{
                 draw_as_glow = true,
                 animation_speed = 1 / 5,
                 shift = util.by_pixel(-96, 10),
-            }
-        }
-    }
+            },
+        },
+    },
 }

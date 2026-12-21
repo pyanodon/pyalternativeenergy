@@ -1,8 +1,8 @@
 {
-    "entity": [
-        [
-            "nexelit-substation",
-            "nexelit-substation-legacy"
-        ]
+  "entity": [
+    [
+      "nexelit-substation",
+      "nexelit-substation-legacy"
     ]
+  ]
 }

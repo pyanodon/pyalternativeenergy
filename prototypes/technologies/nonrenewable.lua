@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "nonrenewable-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/technology/non-renewable-mk01.png",
@@ -12,11 +12,11 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"py-science-pack-1",       1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "nonrenewable-mk02",
     icon = "__pyalternativeenergygraphics__/graphics/technology/non-renewable-mk02.png",
@@ -31,11 +31,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"py-science-pack-2",       1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "nonrenewable-mk03",
     icon = "__pyalternativeenergygraphics__/graphics/technology/non-renewable-mk03.png",
@@ -53,11 +53,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"py-science-pack-3",       1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "nonrenewable-mk04",
     icon = "__pyalternativeenergygraphics__/graphics/technology/non-renewable-mk04.png",
@@ -78,6 +78,6 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

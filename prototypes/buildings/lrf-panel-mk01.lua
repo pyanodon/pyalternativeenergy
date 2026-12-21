@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "lrf-panel-mk01",
     energy_required = 1,
@@ -14,11 +14,11 @@ RECIPE {
         {type = "item", name = "electronic-circuit", amount = 5},
     },
     results = {
-        {type = "item", name = "lrf-panel-mk01", amount = 1}
-    }
+        {type = "item", name = "lrf-panel-mk01", amount = 1},
+    },
 }:add_unlock("thermal-mk01")
 
-ITEM {
+ITEM{
     type = "item",
     name = "lrf-panel-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/lrf-panel-mk01.png",
@@ -27,7 +27,7 @@ ITEM {
     subgroup = "py-alternativeenergy-thermosolar",
     order = "ab",
     place_result = "lrf-panel-mk01",
-    stack_size = 50
+    stack_size = 50,
 }
 
 local north_south = {
@@ -37,7 +37,7 @@ local north_south = {
             width = 160,
             height = 416,
             frame_count = 1,
-            shift = util.by_pixel(0, -16)
+            shift = util.by_pixel(0, -16),
         },
         {
             filename = "__pyalternativeenergygraphics__/graphics/entity/lrf/panel-v-r2-mask.png",
@@ -45,7 +45,7 @@ local north_south = {
             height = 416,
             frame_count = 1,
             tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
-            shift = util.by_pixel(0, -16)
+            shift = util.by_pixel(0, -16),
         },
         {
             filename = "__pyalternativeenergygraphics__/graphics/entity/lrf/panel-v-sh2.png",
@@ -54,8 +54,8 @@ local north_south = {
             frame_count = 1,
             shift = util.by_pixel(18, 32),
             draw_as_shadow = true,
-        }
-    }
+        },
+    },
 }
 
 local east_west = {
@@ -66,7 +66,7 @@ local east_west = {
             width = 320,
             height = 160,
             frame_count = 1,
-            shift = util.by_pixel(0, -0)
+            shift = util.by_pixel(0, -0),
         },
         {
             filename = "__pyalternativeenergygraphics__/graphics/entity/lrf/panel-h-r-mask.png",
@@ -74,7 +74,7 @@ local east_west = {
             height = 160,
             frame_count = 1,
             tint = {r = 1.0, g = 1.0, b = 0.0, a = 1.0},
-            shift = util.by_pixel(0, -0)
+            shift = util.by_pixel(0, -0),
         },
         {
             filename = "__pyalternativeenergygraphics__/graphics/entity/lrf/panel-h-sh.png",
@@ -83,8 +83,8 @@ local east_west = {
             frame_count = 1,
             shift = util.by_pixel(16, 16),
             draw_as_shadow = true,
-        }
-    }
+        },
+    },
 }
 
 local empty = {
@@ -92,10 +92,10 @@ local empty = {
     priority = "extra-high",
     frame_count = 1,
     width = 1,
-    height = 1
+    height = 1,
 }
 
-ENTITY {
+ENTITY{
     type = "boiler",
     name = "lrf-panel-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/lrf-panel-mk01.png",
@@ -120,7 +120,7 @@ ENTITY {
             {flow_direction = "input-output", position = {0, -4.5}, direction = defines.direction.north},
             {flow_direction = "input-output", position = {0, 4.5},  direction = defines.direction.south},
         },
-        filter = "molten-salt"
+        filter = "molten-salt",
     },
     output_fluid_box = {
         pipe_connections = {},
@@ -150,5 +150,5 @@ ENTITY {
             fire = empty,
             fire_glow = empty,
         },
-    }
+    },
 }

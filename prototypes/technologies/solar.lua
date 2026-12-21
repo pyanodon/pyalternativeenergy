@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "solar-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/technology/solar-mk01.png",
@@ -13,11 +13,11 @@ TECHNOLOGY {
             {"logistic-science-pack",   1},
             {"chemical-science-pack",   1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "solar-mk02",
     icon = "__pyalternativeenergygraphics__/graphics/technology/solar-mk02.png",
@@ -33,11 +33,11 @@ TECHNOLOGY {
             {"chemical-science-pack",   1},
             {"production-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "solar-mk03",
     icon = "__pyalternativeenergygraphics__/graphics/technology/solar-mk03.png",
@@ -55,11 +55,11 @@ TECHNOLOGY {
             {"production-science-pack", 1},
             {"py-science-pack-4",       1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "solar-mk04",
     icon = "__pyalternativeenergygraphics__/graphics/technology/solar-mk04.png",
@@ -79,6 +79,6 @@ TECHNOLOGY {
             {"py-science-pack-4",       1},
             {"utility-science-pack",    1},
         },
-        time = 60
-    }
+        time = 60,
+    },
 }

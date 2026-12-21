@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "hydrofluoric-acid",
     categories = {"mixer"},
@@ -10,12 +10,12 @@ RECIPE {
         {type = "fluid", name = "prepared-quartz",         amount = 50},
     },
     results = {
-        {type = "fluid", name = "hydrofluoric-acid", amount = 200}
+        {type = "fluid", name = "hydrofluoric-acid", amount = 200},
     },
     main_product = "hydrofluoric-acid",
 }:add_unlock("uranium-mk01")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "hydrofluoric-acid",
     icon = "__pyalternativeenergygraphics__/graphics/icons/hydrogen-fluoride.png",
@@ -26,5 +26,5 @@ FLUID {
     max_temperature = 100,
     gas_temperature = 15,
     subgroup = "py-rawores-uranium",
-    order = "ca"
+    order = "ca",
 }

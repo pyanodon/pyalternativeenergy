@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "geothermal-plant-mk01",
     energy_required = 15,
@@ -10,11 +10,11 @@ RECIPE {
         {type = "item", name = "engine-unit",           amount = 10},
     },
     results = {
-        {type = "item", name = "geothermal-plant-mk01", amount = 1}
-    }
+        {type = "item", name = "geothermal-plant-mk01", amount = 1},
+    },
 }:add_unlock("geothermal-power-mk01")
 
-ITEM {
+ITEM{
     type = "item",
     name = "geothermal-plant-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/geothermal-plant-mk01.png",
@@ -23,10 +23,10 @@ ITEM {
     subgroup = "py-alternativeenergy-special-buildings",
     order = "b",
     place_result = "geothermal-plant-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "mining-drill",
     name = "geothermal-plant-mk01",
     icon = "__pyalternativeenergygraphics__/graphics/icons/geothermal-plant-mk01.png",
@@ -42,7 +42,7 @@ ENTITY {
     energy_source =
     {
         type = "electric",
-        usage_priority = "secondary-input"
+        usage_priority = "secondary-input",
     },
     input_fluid_box = {
         pipe_picture = require("__base__.prototypes.entity.assembler-pictures").assembler2pipepictures,
@@ -60,7 +60,7 @@ ENTITY {
         volume = 1000,
         pipe_covers = py.pipe_covers(false, true, true, true),
         pipe_connections = {
-            {flow_direction = "output", position = {0, -5.0}, direction = defines.direction.north}
+            {flow_direction = "output", position = {0, -5.0}, direction = defines.direction.north},
         },
         production_type = "output",
     },
@@ -72,7 +72,7 @@ ENTITY {
     {
         filename = "__base__/graphics/entity/pumpjack/pumpjack-radius-visualization.png",
         width = 12,
-        height = 12
+        height = 12,
     },
     monitor_visualization_tint = {r = 78, g = 173, b = 255},
     --base_render_layer = "lower-object-above-shadow",
@@ -89,7 +89,7 @@ ENTITY {
                     line_length = 1,
                     frame_count = 1,
                     animation_speed = 0.25,
-                    shift = util.by_pixel(-112, -80)
+                    shift = util.by_pixel(-112, -80),
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/geothermal-plant/left-l.png",
@@ -100,7 +100,7 @@ ENTITY {
                     frame_count = 1,
                     animation_speed = 0.25,
                     draw_as_glow = true,
-                    shift = util.by_pixel(-112, -80)
+                    shift = util.by_pixel(-112, -80),
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/geothermal-plant/mid-raw.png",
@@ -109,7 +109,7 @@ ENTITY {
                     line_length = 16,
                     frame_count = 50,
                     animation_speed = 0.25,
-                    shift = util.by_pixel(16, -80)
+                    shift = util.by_pixel(16, -80),
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/geothermal-plant/mid-l.png",
@@ -119,7 +119,7 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.25,
                     draw_as_glow = true,
-                    shift = util.by_pixel(16, -80)
+                    shift = util.by_pixel(16, -80),
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/geothermal-plant/right-raw.png",
@@ -128,7 +128,7 @@ ENTITY {
                     line_length = 16,
                     frame_count = 50,
                     animation_speed = 0.25,
-                    shift = util.by_pixel(128, -80)
+                    shift = util.by_pixel(128, -80),
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/geothermal-plant/right-l.png",
@@ -138,7 +138,7 @@ ENTITY {
                     frame_count = 50,
                     animation_speed = 0.25,
                     draw_as_glow = true,
-                    shift = util.by_pixel(128, -80)
+                    shift = util.by_pixel(128, -80),
                 },
                 {
                     filename = "__pyalternativeenergygraphics__/graphics/entity/geothermal-plant/sh.png",
@@ -149,7 +149,7 @@ ENTITY {
                     frame_count = 1,
                     animation_speed = 0.25,
                     draw_as_shadow = true,
-                    shift = util.by_pixel(32, 16)
+                    shift = util.by_pixel(32, 16),
                 },
             },
         },

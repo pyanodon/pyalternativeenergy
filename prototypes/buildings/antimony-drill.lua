@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "antimony-drill-mk01",
     energy_required = 0.5,
@@ -11,11 +11,11 @@ RECIPE {
         {type = "item", name = "engine-unit",           amount = 2},
     },
     results = {
-        {type = "item", name = "antimony-drill-mk01", amount = 1}
-    }
+        {type = "item", name = "antimony-drill-mk01", amount = 1},
+    },
 }:add_unlock("antimony-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "antimony-drill-mk02",
     energy_required = 0.5,
@@ -32,11 +32,11 @@ RECIPE {
         {type = "item", name = "mechanical-parts-02",     amount = 1},
     },
     results = {
-        {type = "item", name = "antimony-drill-mk02", amount = 1}
-    }
+        {type = "item", name = "antimony-drill-mk02", amount = 1},
+    },
 }:add_unlock("machines-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "antimony-drill-mk03",
     energy_required = 0.5,
@@ -53,11 +53,11 @@ RECIPE {
         {type = "item", name = "mechanical-parts-03",  amount = 1},
     },
     results = {
-        {type = "item", name = "antimony-drill-mk03", amount = 1}
-    }
+        {type = "item", name = "antimony-drill-mk03", amount = 1},
+    },
 }:add_unlock("machines-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "antimony-drill-mk04",
     energy_required = 0.5,
@@ -77,8 +77,8 @@ RECIPE {
         {type = "item", name = "mechanical-parts-04",           amount = 1},
     },
     results = {
-        {type = "item", name = "antimony-drill-mk04", amount = 1}
-    }
+        {type = "item", name = "antimony-drill-mk04", amount = 1},
+    },
 }:add_unlock("machines-mk05")
 
 local function old_energy_source()
@@ -90,7 +90,7 @@ local function old_energy_source()
         fuel_inventory_size = 1,
         burnt_inventory_size = 1,
         emissions_per_minute = {
-            pollution = 20
+            pollution = 20,
         },
     }
 end
@@ -107,7 +107,7 @@ for i = 1, 4 do
     local icon = "__pyalternativeenergygraphics__/graphics/icons/antimonium-drill-mk0" .. i .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -116,10 +116,10 @@ for i = 1, 4 do
         subgroup = "py-alternativeenergy-buildings-mk0" .. i,
         order = "a",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    local entity = ENTITY {
+    local entity = ENTITY{
         type = "mining-drill",
         name = name,
         icon = icon,
@@ -131,7 +131,7 @@ for i = 1, 4 do
         max_health = 700 * i,
         resource_categories = {"antimonium"},
         corpse = "big-remnants",
-		
+
         dying_explosion = "big-explosion",
         collision_box = {{-3.3, -3.3}, {3.3, 3.3}},
         selection_box = {{-3.5, -3.5}, {3.5, 3.5}},
@@ -153,13 +153,13 @@ for i = 1, 4 do
             fluid_box = {
                 volume = 100,
                 pipe_connections = {
-                    {flow_direction = "input", position = {0, 3.0}, direction = defines.direction.south}
+                    {flow_direction = "input", position = {0, 3.0}, direction = defines.direction.south},
                 },
                 pipe_covers = table.deepcopy(data.raw["pipe-to-ground"]["ht-pipes-to-ground"].fluid_box.pipe_covers),
                 production_type = "input",
             },
             emissions_per_minute = {
-                pollution = 2
+                pollution = 2,
             },
             smoke = {
                 {
@@ -171,9 +171,9 @@ for i = 1, 4 do
                     east_position = {0, -11.5},
                     west_position = {0, -11.5},
                     starting_vertical_speed = 0.08,
-                    starting_frame_deviation = 60
-                }
-            }
+                    starting_frame_deviation = 60,
+                },
+            },
         },
         energy_usage = power_usage_by_tier[i],
         resource_searching_radius = 4.49 + ((i - 1) * 3),
@@ -182,7 +182,7 @@ for i = 1, 4 do
         radius_visualisation_picture = {
             filename = "__base__/graphics/entity/electric-mining-drill/electric-mining-drill-radius-visualization.png",
             width = 12,
-            height = 12
+            height = 12,
         },
         circuit_connector = circuit_connector_definitions["antimony-drill-mkxx"],
         circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
@@ -258,14 +258,14 @@ for i = 1, 4 do
                         animation_speed = 0.3,
                         shift = util.by_pixel(-0, -128),
                     },
-                }
+                },
             },
         },
         impact_category = "metal-large",
         working_sound = {
             sound = {filename = "__pyalternativeenergygraphics__/sounds/antimonium-drill.ogg", volume = 0.55},
             idle_sound = {filename = "__pyalternativeenergygraphics__/sounds/antimonium-drill.ogg", volume = 0.1},
-        }
+        },
     }
 
     if not mods["pystellarexpedition"] then

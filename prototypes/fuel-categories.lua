@@ -2,14 +2,14 @@ data:extend
 {
     {
         type = "fuel-category",
-        name = "control-rod"
+        name = "control-rod",
     },
     {
         type = "fuel-category",
-        name = "quantum"
+        name = "quantum",
     },
     {
         type = "fuel-category",
-        name = "nuke"
-    }
+        name = "nuke",
+    },
 }

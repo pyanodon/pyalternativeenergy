@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-oil-powerplant-mk01",
     energy_required = 5,
@@ -16,11 +16,11 @@ RECIPE {
         {type = "item", name = "mechanical-parts-01", amount = 3},
     },
     results = {
-        {type = "item", name = "py-oil-powerplant-mk01", amount = 1}
-    }
+        {type = "item", name = "py-oil-powerplant-mk01", amount = 1},
+    },
 }:add_unlock("oilplant-mk01")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-oil-powerplant-mk02",
     energy_required = 5,
@@ -38,11 +38,11 @@ RECIPE {
         {type = "item", name = "mechanical-parts-02",     amount = 5},
     },
     results = {
-        {type = "item", name = "py-oil-powerplant-mk02", amount = 1}
-    }
+        {type = "item", name = "py-oil-powerplant-mk02", amount = 1},
+    },
 }:add_unlock("oilplant-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-oil-powerplant-mk03",
     energy_required = 5,
@@ -61,11 +61,11 @@ RECIPE {
         {type = "item", name = "mechanical-parts-03",    amount = 5},
     },
     results = {
-        {type = "item", name = "py-oil-powerplant-mk03", amount = 1}
-    }
+        {type = "item", name = "py-oil-powerplant-mk03", amount = 1},
+    },
 }:add_unlock("oilplant-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-oil-powerplant-mk04",
     energy_required = 5,
@@ -84,8 +84,8 @@ RECIPE {
         {type = "item", name = "mechanical-parts-04",           amount = 5},
     },
     results = {
-        {type = "item", name = "py-oil-powerplant-mk04", amount = 1}
-    }
+        {type = "item", name = "py-oil-powerplant-mk04", amount = 1},
+    },
 }:add_unlock("oilplant-mk04")
 
 for i = 1, 4 do
@@ -93,7 +93,7 @@ for i = 1, 4 do
     local icon = "__pyalternativeenergygraphics__/graphics/icons/oil-powerplant-mk0" .. i .. ".png"
     local icon_size = 64
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icon = icon,
@@ -102,10 +102,10 @@ for i = 1, 4 do
         subgroup = "py-alternativeenergy-buildings-mk0" .. i,
         order = "db",
         place_result = name,
-        stack_size = 10
+        stack_size = 10,
     }
 
-    ENTITY {
+    ENTITY{
         type = "assembling-machine",
         name = name,
         icon = icon,
@@ -127,18 +127,18 @@ for i = 1, 4 do
         energy_source = {
             type = "fluid",
             emissions_per_minute = {
-                pollution = 15 * i
+                pollution = 15 * i,
             },
             destroy_non_fuel_fluid = false,
             fluid_box = {
                 volume = 200 * i,
                 pipe_connections = {
-                    {flow_direction = "input", position = {0, 6.0}, direction = defines.direction.south}
+                    {flow_direction = "input", position = {0, 6.0}, direction = defines.direction.south},
                 },
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 production_type = "input",
-                filter = ({"kerosene", "fuel-oil", "diesel", "gasoline"})[i]
+                filter = ({"kerosene", "fuel-oil", "diesel", "gasoline"})[i],
             },
             effectivity = 1,
             burns_fluid = true,
@@ -159,9 +159,9 @@ for i = 1, 4 do
                     frequency = 25,
                     vertical_speed_slowdown = 0.1,
                     starting_vertical_speed = 0.16,
-                    starting_frame_deviation = 10
+                    starting_frame_deviation = 10,
                 },
-            }
+            },
         },
         energy_usage = ({"10MW", "20MW", "30MW", "40MW"})[i],
         tall = true,
@@ -181,7 +181,7 @@ for i = 1, 4 do
                         repeat_count = 2,
                         animation_speed = 1 / 3,
                         draw_as_glow = true,
-                    }
+                    },
                 },
                 {
                     north_position = util.by_pixel(-128, -64),
@@ -195,7 +195,7 @@ for i = 1, 4 do
                         width = 160,
                         height = 96,
                         animation_speed = 1 / 3,
-                    }
+                    },
                 },
                 {
                     north_position = util.by_pixel(-128, -160),
@@ -209,7 +209,7 @@ for i = 1, 4 do
                         width = 160,
                         height = 96,
                         animation_speed = 1 / 3,
-                    }
+                    },
                 },
                 {
                     north_position = util.by_pixel(-128, -272),
@@ -223,7 +223,7 @@ for i = 1, 4 do
                         width = 160,
                         height = 128,
                         animation_speed = 1 / 3,
-                    }
+                    },
                 },
                 {
                     north_position = util.by_pixel(128, -160),
@@ -237,7 +237,7 @@ for i = 1, 4 do
                         width = 160,
                         height = 96,
                         animation_speed = 1 / 3,
-                    }
+                    },
                 },
                 {
                     north_position = util.by_pixel(128, -272),
@@ -251,7 +251,7 @@ for i = 1, 4 do
                         width = 160,
                         height = 128,
                         animation_speed = 1 / 3,
-                    }
+                    },
                 },
                 {
                     north_position = util.by_pixel(-64, -384),
@@ -265,7 +265,7 @@ for i = 1, 4 do
                         width = 64,
                         height = 64,
                         animation_speed = 1 / 3,
-                    }
+                    },
                 },
                 {
                     north_position = util.by_pixel(-32, -320),
@@ -279,7 +279,7 @@ for i = 1, 4 do
                         width = 64,
                         height = 64,
                         animation_speed = 1 / 3,
-                    }
+                    },
                 },
                 {
                     north_position = util.by_pixel(-96, -256),
@@ -293,7 +293,7 @@ for i = 1, 4 do
                         width = 96,
                         height = 96,
                         animation_speed = 1 / 3,
-                    }
+                    },
                 },
                 {
                     north_position = util.by_pixel(48, -144),
@@ -307,7 +307,7 @@ for i = 1, 4 do
                         width = 128,
                         height = 128,
                         animation_speed = 1 / 4,
-                    }
+                    },
                 },
             },
             animation = {
@@ -361,7 +361,7 @@ for i = 1, 4 do
                         draw_as_glow = true,
                         shift = util.by_pixel(0, -176),
                     },
-                }
+                },
             },
         },
         fluid_boxes_off_when_no_fluid_recipe = true,
@@ -372,35 +372,35 @@ for i = 1, 4 do
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {-3.0, 6.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {-3.0, 6.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "input",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "input", position = {3.0, 6.0}, direction = defines.direction.south}}
+                pipe_connections = {{flow_direction = "input", position = {3.0, 6.0}, direction = defines.direction.south}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {0.0, -6.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {0.0, -6.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {3.0, -6.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {3.0, -6.0}, direction = defines.direction.north}},
             },
             {
                 production_type = "output",
                 pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
                 pipe_covers = py.pipe_covers(false, true, true, true),
                 volume = 100,
-                pipe_connections = {{flow_direction = "output", position = {-3.0, -6.0}, direction = defines.direction.north}}
+                pipe_connections = {{flow_direction = "output", position = {-3.0, -6.0}, direction = defines.direction.north}},
             },
         },
         impact_category = "metal-large",
@@ -408,6 +408,6 @@ for i = 1, 4 do
             sound = {filename = "__pyalternativeenergygraphics__/sounds/oil-powerplant.ogg", volume = 0.8},
             idle_sound = {filename = "__pyalternativeenergygraphics__/sounds/oil-powerplant.ogg", volume = 0.1},
         },
-        fast_replaceable_group = "oil-power"
+        fast_replaceable_group = "oil-power",
     }
 end

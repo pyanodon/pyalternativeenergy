@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mova-washing",
     categories = {"washer"},
@@ -6,20 +6,20 @@ RECIPE {
     energy_required = 5,
     ingredients = {
         {type = "fluid", name = "water", amount = 200},
-        {type = "item",  name = "mova",  amount = 10}
+        {type = "item",  name = "mova",  amount = 10},
     },
     results = {
-        {type = "item",  name = "washed-mova",       amount = 10},
-        {type = "fluid", name = "muddy-sludge", amount = 100}
+        {type = "item",  name = "washed-mova",  amount = 10},
+        {type = "fluid", name = "muddy-sludge", amount = 100},
     },
     main_product = "washed-mova",
     icon = "__pyalternativeenergygraphics__/graphics/icons/wash-mova.png",
     icon_size = 64,
     subgroup = "py-washer",
-    order = "d"
+    order = "d",
 }:add_unlock("nanozymes")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guaiacol",
     categories = {"agitator"},
@@ -37,7 +37,7 @@ RECIPE {
     --main_product = "hexafluoroacetone",
 }:add_unlock("nanozymes")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ammonium-sulfate",
     categories = {"mixer"},
@@ -54,7 +54,7 @@ RECIPE {
     --main_product = "hexafluoroacetone",
 }:add_unlock("mega-farm")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mpa",
     categories = {"genlab"},
@@ -73,7 +73,7 @@ RECIPE {
     --main_product = "hexafluoroacetone",
 }:add_unlock("nanozymes")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "nanozymes",
     categories = {"nmf"},

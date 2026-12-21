@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "dcm",
     categories = {"fbreactor"}, --chemical plant later
@@ -15,7 +15,7 @@ RECIPE {
     main_product = "dcm",
 }:add_unlock("battery-mk04")
 
-FLUID {
+FLUID{
     type = "fluid",
     name = "dcm",
     icon = "__pyalternativeenergygraphics__/graphics/icons/dcm.png",
