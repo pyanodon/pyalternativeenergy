@@ -8,6 +8,7 @@ Date: ???
     - Sorted the alternative energy tab (thanks, Spunk42!)
     - Hid certain entities for internal mechanics
     - Updated alternative factoriopedia for some entities
+    - Removed fuel bonuses nuclear fuel. Resolves https://github.com/pyanodon/pybugreports/issues/1655
 ---------------------------------------------------------------------------------------------------
 Version: 3.2.12
 Date: 2026-11-16
