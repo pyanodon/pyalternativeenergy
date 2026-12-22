@@ -202,8 +202,6 @@ ITEM{
     },
     fuel_categories = {"nuke"},
     fuel_value = "1.21GJ",
-    fuel_acceleration_multiplier = 2.5,
-    fuel_top_speed_multiplier = 2,
     -- fuel_glow_color = {r = 0.1, g = 1, b = 0.1},
     subgroup = "intermediate-product",
     order = "q[uranium-rocket-fuel]",
